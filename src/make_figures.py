@@ -7,7 +7,7 @@ directly from experiments/results/ and is skipped if fewer than four are
 present.
 
 Usage:
-    python make_figures.py --distill experiments/results/distill_fixed.json \
+    python make_figures.py --distill experiments/results/distill.json \
                            --speed experiments/results/speed.json \
                            --outdir ../paper/assets
 """
