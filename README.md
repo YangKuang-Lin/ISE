@@ -77,7 +77,7 @@ code/
         └── utils.py              seeds, environment logging, aggregation, result IO
 ```
 
-## Reproducing the paper
+## Reproducing the Paper
 
 ```bash
 pip install -r requirements.txt
@@ -91,11 +91,11 @@ python run_all.py cells_ssm_mamba2   # e.g. one of the linear-time update cells
 
 Results are written to `src/experiments/results/*.json`, checkpoints to `src/experiments/results/ckpt/`, logs to `src/experiments/results/logs/`, and figures to `../paper/assets/` relative to `src/` (created on first run; pass `--outdir` to `make_figures.py` to put them elsewhere). Every trained configuration runs for seeds 41-43; downstream evaluations are run once per seed checkpoint and averaged. Each stage log opens with the Python, PyTorch, CUDA, GPU and dependency versions that stage ran under, so a re-run can be compared against the configuration recorded in `requirements.txt`.
 
-## Published results and logs
+## Published Results and Logs
 
 `results/` holds the outputs of the runs reported in the paper: 75 result files in `results/json/`, 82 stage logs in `results/logs/` and the 95 trained checkpoints (about 2.2 GB) in `results/ckpt/`. `results/README.md` maps each file to the `run_all.py` stage that wrote it. They sit outside `src/experiments/results/` because `run_all.py` skips any stage whose output already exists; a fresh clone therefore re-runs everything, and each file a re-run writes to `src/experiments/results/` can be compared with its namesake in `results/json/`. The environment line was added to the stage scripts partway through the project: 19 of the published logs carry it, all with the same configuration, and the older ones do not. The tested versions are also listed in `requirements.txt`. To evaluate a published checkpoint without retraining, pass it to a stage script's `--ckpt` option, e.g. `python wow.py --ckpt ../results/ckpt/gated_film_unroll1_seed41.pt ../results/ckpt/gated_film_unroll1_seed42.pt ../results/ckpt/gated_film_unroll1_seed43.pt`.
 
-## Data and hardware
+## Data and Hardware
 
 All corpora and model weights are fetched automatically on first use (Hugging Face `datasets` / `sentence-transformers`, and a direct download for Wizard of Wikipedia), so no manual data preparation is needed.
 
