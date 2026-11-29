@@ -534,7 +534,7 @@ def build_stages(cfg: Config) -> dict[str, tuple[Stage, list[str]]]:
         "bottleneck": (
             Stage("bottleneck", "State-bottleneck probes: aux / token window / position vs baseline",
                   "~2 h", [RESULTS / "bottleneck.json"], requires_key='"pos"'),
-            [PY, "bottleneck.py", "--seeds", *cfg.seeds,
+            [PY, "bottleneck_probe.py", "--seeds", *cfg.seeds,
              "--out", str(RESULTS / "bottleneck.json")],
         ),
         # 6c. Third teacher: gte-large (1024-d), turning the two-point teacher
@@ -666,7 +666,7 @@ def build_stages(cfg: Config) -> dict[str, tuple[Stage, list[str]]]:
             Stage("bottleneck_mpnet", "Aux / token-window / position probes under mpnet",
                   "~3 h", [RESULTS / "bottleneck_mpnet.json"],
                   requires_key='"pos"'),
-            [PY, "bottleneck.py", "--seeds", *cfg.seeds,
+            [PY, "bottleneck_probe.py", "--seeds", *cfg.seeds,
              "--teacher", "all-mpnet-base-v2",
              "--out", str(RESULTS / "bottleneck_mpnet.json")],
         ),
