@@ -10,6 +10,11 @@ Transformer sentence encoders recompute the *entire* prefix whenever a token is 
 code/
 ├── README.md                     this file
 ├── requirements.txt              dependency bounds + the exact tested versions
+├── results/                      the paper's result files, run logs and checkpoints
+│   │                             (see results/README.md)
+│   ├── json/                     one JSON per run_all.py stage output, as written
+│   ├── logs/                     the stage logs, with terminal noise removed
+│   └── ckpt/                     the trained cells and students
 └── src/
     ├── run_all.py                orchestrates every stage (resumable, logged)
     ├── make_figures.py           renders the four vector-PDF figures
@@ -50,7 +55,7 @@ code/
     │                             the conditioning-vs-architecture control
     ├── student_rnn.py            seeded recurrent (GRU) students (~1M, ~4M): the O(1)
     │                             competitor in the cell's own cost class
-    ├── bottleneck.py             state-bottleneck probes (aux state, windowed input,
+    ├── bottleneck_probe.py       state-bottleneck probes (aux state, windowed input,
     │                             wider FiLM), also under mpnet (--teacher)
     ├── linear.py                 closed-form ridge shift predictor under full rollout
     ├── drift_position.py         drift vs absolute prefix position (fresh-start control)
@@ -85,6 +90,12 @@ python run_all.py cells_ssm_mamba2   # e.g. one of the linear-time update cells
 ```
 
 Results are written to `src/experiments/results/*.json`, checkpoints to `src/experiments/results/ckpt/`, logs to `src/experiments/results/logs/`, and figures to `../paper/assets/` relative to `src/` (created on first run; pass `--outdir` to `make_figures.py` to put them elsewhere). Every trained configuration runs for seeds 41-43; downstream evaluations are run once per seed checkpoint and averaged. Each stage log opens with the Python, PyTorch, CUDA, GPU and dependency versions that stage ran under, so a re-run can be compared against the configuration recorded in `requirements.txt`.
+
+## Published results and logs
+
+`results/` holds the outputs of the runs reported in the paper: 75 result files in `results/json/`, 82 stage logs in `results/logs/` and the 95 trained checkpoints (about 2.2 GB) in `results/ckpt/`. `results/README.md` maps each file to the `run_all.py` stage that wrote it. They sit outside `src/experiments/results/` because `run_all.py` skips any stage whose output already exists; a fresh clone therefore re-runs everything, and each file a re-run writes to `src/experiments/results/` can be compared with its namesake in `results/json/`. The environment line was added to the stage scripts partway through the project: 19 of the published logs carry it, all with the same configuration, and the older ones do not. The tested versions are also listed in `requirements.txt`. To evaluate a published checkpoint without retraining, pass it to a stage script's `--ckpt` option, e.g. `python wow.py --ckpt ../results/ckpt/gated_film_unroll1_seed41.pt ../results/ckpt/gated_film_unroll1_seed42.pt ../results/ckpt/gated_film_unroll1_seed43.pt`.
+
+## Data and hardware
 
 All corpora and model weights are fetched automatically on first use (Hugging Face `datasets` / `sentence-transformers`, and a direct download for Wizard of Wikipedia), so no manual data preparation is needed.
 
