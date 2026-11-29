@@ -1,12 +1,12 @@
-# Results, logs and checkpoints
+# Results, Logs and Checkpoints
 
-The result files, run logs and checkpoints behind the paper's tables, figures and reported numbers, as produced by `src/run_all.py` on the hardware described in the top-level README.
+The outputs of the runs reported in the paper, as produced by `src/run_all.py`.
 
-- `json/`: one file per `run_all.py` stage output. These files are unmodified copies of what the stages wrote.
-- `logs/`: the console log of each stage, as `run_all.py` teed it. Terminal noise has been removed (progress-bar redraws, ANSI colour codes, Hugging Face HTTP request lines), and local absolute paths in warning messages are shortened to paths relative to the repository or to `site-packages\`. No line that reports a result was changed or dropped.
-- `ckpt/`: the 95 trained models (about 2.2 GB) as PyTorch `state_dict` files, unmodified. Files starting with `gated_film` or `gru` are update cells and files starting with `student_` are the student baselines; `_seed<N>` gives the seed, and the middle of the name gives the teacher or variant (e.g. `bge`, `dom`, `qwen3_4b`, `u4full`) and the unroll length. A cell file without a seed suffix is the copy of seed 41 that `distill.py` also writes, which `run_all.py` uses as the default checkpoint. Five files exceed 100 MB (the four `gated_film_qwen3_4b_unroll1*.pt` and `gated_film_mpnetXL_unroll1.pt`).
+- `json/`: one result file per stage output, unmodified.
+- `logs/`: the console log of each stage, with terminal noise (progress bars, ANSI codes, HTTP request lines) removed and local paths shortened; no result line was changed or dropped.
+- `ckpt/`: 90 trained models as PyTorch `state_dict` files. Names starting with `gated_film` or `gru` are update cells and names starting with `student_` are student baselines; `_seed<N>` gives the seed, and the middle of the name gives the teacher or variant (e.g. `bge`, `dom`, `e5`, `u4full`) and the unroll length. A cell without a seed suffix is the seed-41 copy that `run_all.py` uses as the default checkpoint. The five cells over 100 MB (`gated_film_mpnetXL_unroll1.pt` and the four `gated_film_qwen3_4b_unroll1*.pt`) are not included.
 
-These files live outside `src/experiments/results/` on purpose. `run_all.py` treats a stage as done when its output file exists, so a fresh clone still runs every stage. To check a re-run against the paper, compare `src/experiments/results/<file>` with `results/json/<file>`.
+`run_all.py` treats a stage as done when its output exists, so these files are kept outside `src/experiments/results/`. To check a re-run, compare `src/experiments/results/<file>` with `json/<file>`.
 
 ## Files
 
@@ -90,13 +90,13 @@ Stage names and descriptions are taken from `src/run_all.py` (`python run_all.py
 | `unroll_downstream.json` | `unroll_downstream` | `unroll_downstream.log` | U=4 (canonical) with retrieval/STS + ckpts |
 | `wow.json` | `wow` | `wow.log` | Wizard-of-Wikipedia streaming knowledge selection |
 
-## Other logs
+## Other Logs
 
 These logs come from runs started outside `run_all.py`: re-runs, supplementary seed sweeps and an earlier distillation run. They are kept for completeness; the files in `json/` are the stage outputs.
 
 `broader_3seed.log`, `distill_fixed.log`, `distill_v2.log`, `downstream_3seed.log`, `streaming_clean.log`, `streaming_cpu_clean.log`, `teacher2_small.log`
 
-## Stages without a result file
+## Stages Without a Result File
 
 - `arguana_gte`: interrupted after the first seed (see `logs/arguana_gte.log`); not reported in the paper.
 - `students_arguana`, `trainfree_updates`: not run for the paper.

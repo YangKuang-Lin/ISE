@@ -11,7 +11,7 @@ code/
 ├── README.md                     this file
 ├── requirements.txt              dependency bounds + the exact tested versions
 ├── results/                      the paper's result files, run logs and checkpoints
-│   │                             (see results/README.md)
+│   ├── README.md                 maps each file to the run_all.py stage that wrote it
 │   ├── json/                     one JSON per run_all.py stage output, as written
 │   ├── logs/                     the stage logs, with terminal noise removed
 │   └── ckpt/                     the trained cells and students
@@ -79,6 +79,8 @@ code/
 
 ## Reproducing the Paper
 
+Install the dependencies and run the stages from `src/`. `run_all.py` runs every stage the paper needs in order, skips any stage whose output already exists, and can also run a single stage by name:
+
 ```bash
 pip install -r requirements.txt
 cd src
@@ -89,18 +91,32 @@ python run_all.py wow    # a single stage
 python run_all.py cells_ssm_mamba2   # e.g. one of the linear-time update cells
 ```
 
-Results are written to `src/experiments/results/*.json`, checkpoints to `src/experiments/results/ckpt/`, logs to `src/experiments/results/logs/`, and figures to `../paper/assets/` relative to `src/` (created on first run; pass `--outdir` to `make_figures.py` to put them elsewhere). Every trained configuration runs for seeds 41-43; downstream evaluations are run once per seed checkpoint and averaged. Each stage log opens with the Python, PyTorch, CUDA, GPU and dependency versions that stage ran under, so a re-run can be compared against the configuration recorded in `requirements.txt`.
+- **Outputs:** results go to `src/experiments/results/*.json`, logs to `src/experiments/results/logs/`, checkpoints to `src/experiments/results/ckpt/`, and figures to `paper/assets/` at the repository root (pass `--outdir` to `make_figures.py` to change this).
+- **Seeds:** every trained configuration runs for seeds 41, 42 and 43; downstream evaluations run once per seed checkpoint and are averaged.
 
 ## Published Results and Logs
 
-`results/` holds the outputs of the runs reported in the paper: 75 result files in `results/json/`, 82 stage logs in `results/logs/` and the 95 trained checkpoints (about 2.2 GB) in `results/ckpt/`. `results/README.md` maps each file to the `run_all.py` stage that wrote it. They sit outside `src/experiments/results/` because `run_all.py` skips any stage whose output already exists; a fresh clone therefore re-runs everything, and each file a re-run writes to `src/experiments/results/` can be compared with its namesake in `results/json/`. The environment line was added to the stage scripts partway through the project: 19 of the published logs carry it, all with the same configuration, and the older ones do not. The tested versions are also listed in `requirements.txt`. To evaluate a published checkpoint without retraining, pass it to a stage script's `--ckpt` option, e.g. `python wow.py --ckpt ../results/ckpt/gated_film_unroll1_seed41.pt ../results/ckpt/gated_film_unroll1_seed42.pt ../results/ckpt/gated_film_unroll1_seed43.pt`.
+`results/` holds the outputs of the runs reported in the paper, and `results/README.md` maps each file to the `run_all.py` stage that wrote it.
+
+- `results/json/`: the 75 result files.
+- `results/logs/`: the 82 stage logs. 19 of them record the Python, PyTorch, CUDA, GPU and package versions, all identical to the tested versions in `requirements.txt`.
+- `results/ckpt/`: 90 trained checkpoints (about 1.5 GB). The five cells over 100 MB (`gated_film_mpnetXL_unroll1.pt` and the four `gated_film_qwen3_4b_unroll1*.pt`) are not included.
+
+`run_all.py` skips any stage whose output already exists, so these files are kept outside `src/experiments/results/`: a fresh clone re-runs every stage, and each file it writes can be compared with its namesake in `results/json/`. To evaluate a published checkpoint without retraining, pass it to a stage script's `--ckpt` option:
+
+```bash
+cd src
+python wow.py --ckpt ../results/ckpt/gated_film_unroll1_seed41.pt \
+    ../results/ckpt/gated_film_unroll1_seed42.pt \
+    ../results/ckpt/gated_film_unroll1_seed43.pt
+```
 
 ## Data and Hardware
 
-All corpora and model weights are fetched automatically on first use (Hugging Face `datasets` / `sentence-transformers`, and a direct download for Wizard of Wikipedia), so no manual data preparation is needed.
-
-Target hardware: a single 12 GB GPU and roughly 64 GB of system RAM. All results in the paper were produced on an RTX 4070 Ti with an Intel Core i7-13700K (16 cores / 24 threads); the CPU streaming latencies depend on that CPU and on PyTorch's default thread count, both of which each stage log records. `run_all.py` is stage-resumable, so an interrupted run continues where it stopped.
-
+- **Data:** all corpora and model weights are downloaded on first use (Hugging Face `datasets` and `sentence-transformers`; Wizard of Wikipedia by direct download), no manual preparation is needed.
+- **Target hardware:** a single 12 GB GPU and about 64 GB of system RAM.
+- **Hardware used for the paper:** an RTX 4070 Ti with an Intel Core i7-13700K (16 cores, 24 threads).
+- **Interrupted runs:** `run_all.py` is stage-resumable, an interrupted run continues where it stopped.
 
 ## Citation
 
