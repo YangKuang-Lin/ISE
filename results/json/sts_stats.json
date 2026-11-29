@@ -1,0 +1,69 @@
+{
+  "teacher": "all-MiniLM-L6-v2",
+  "limit": 0,
+  "per_task": {
+    "STS12": {
+      "n_sentences": 6216,
+      "median": 12.0,
+      "mean": 13.858268983268983,
+      "p90": 25.0
+    },
+    "STS13": {
+      "n_sentences": 3000,
+      "median": 8.0,
+      "mean": 10.731666666666667,
+      "p90": 15.0
+    },
+    "STS14": {
+      "n_sentences": 7500,
+      "median": 10.0,
+      "mean": 11.426266666666667,
+      "p90": 18.0
+    },
+    "STS15": {
+      "n_sentences": 6000,
+      "median": 11.0,
+      "mean": 12.24,
+      "p90": 20.0
+    },
+    "STS16": {
+      "n_sentences": 2372,
+      "median": 12.0,
+      "mean": 13.88406408094435,
+      "p90": 21.0
+    },
+    "STS-B": {
+      "n_sentences": 2758,
+      "median": 10.0,
+      "mean": 12.150833937635968,
+      "p90": 22.0
+    },
+    "SICK-R": {
+      "n_sentences": 19854,
+      "median": 9.0,
+      "mean": 10.020650750478493,
+      "p90": 15.0
+    }
+  },
+  "overall": {
+    "median": 10.0,
+    "mean": 11.380922431865828,
+    "n_sentences": 47700
+  },
+  "schedules": {
+    "n0=4,K=8": {
+      "first_reset_at_token": 12,
+      "frac_reaching_first_reset": 0.3621174004192872,
+      "second_reset_at_token": 20,
+      "frac_reaching_second_reset": 0.08259958071278826,
+      "mean_incremental_steps": 7.385010482180293
+    },
+    "n0=10,K=8": {
+      "first_reset_at_token": 18,
+      "frac_reaching_first_reset": 0.1179874213836478,
+      "second_reset_at_token": 26,
+      "frac_reaching_second_reset": 0.03220125786163522,
+      "mean_incremental_steps": 2.697882599580713
+    }
+  }
+}

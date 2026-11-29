@@ -1,0 +1,208 @@
+{
+  "teacher": "all-MiniLM-L6-v2",
+  "ckpt": [
+    "experiments\\results\\ckpt\\gated_film_unroll1_seed41.pt",
+    "experiments\\results\\ckpt\\gated_film_unroll1_seed42.pt",
+    "experiments\\results\\ckpt\\gated_film_unroll1_seed43.pt"
+  ],
+  "n_ckpt": 3,
+  "rollout_k": 64,
+  "rows": [
+    {
+      "reencode_every": 0.0,
+      "stale_mean_cos": 0.701438792021945,
+      "cell_mean_cos": 0.8495783319106947,
+      "teacher_call_fraction": 0.015384615384615384
+    },
+    {
+      "reencode_every": 8.0,
+      "stale_mean_cos": 0.9614685564967139,
+      "cell_mean_cos": 0.9772418238329035,
+      "teacher_call_fraction": 0.1384615384615384
+    },
+    {
+      "reencode_every": 12.0,
+      "stale_mean_cos": 0.9421656806590194,
+      "cell_mean_cos": 0.9672346422396138,
+      "teacher_call_fraction": 0.0923076923076923
+    },
+    {
+      "reencode_every": 16.0,
+      "stale_mean_cos": 0.9241089231073856,
+      "cell_mean_cos": 0.9568726213110819,
+      "teacher_call_fraction": 0.0769230769230769
+    },
+    {
+      "reencode_every": 24.0,
+      "stale_mean_cos": 0.8915932906683414,
+      "cell_mean_cos": 0.9407536408914031,
+      "teacher_call_fraction": 0.04615384615384615
+    },
+    {
+      "reencode_every": 32.0,
+      "stale_mean_cos": 0.8523598906349753,
+      "cell_mean_cos": 0.9213972618150453,
+      "teacher_call_fraction": 0.04615384615384615
+    }
+  ],
+  "rows_std": [
+    {
+      "reencode_every": 0.0,
+      "stale_mean_cos": 1.1102230246251565e-16,
+      "cell_mean_cos": 0.0011961207032659855,
+      "teacher_call_fraction": 0.0
+    },
+    {
+      "reencode_every": 0.0,
+      "stale_mean_cos": 0.0,
+      "cell_mean_cos": 0.0001311251196694346,
+      "teacher_call_fraction": 0.0
+    },
+    {
+      "reencode_every": 0.0,
+      "stale_mean_cos": 0.0,
+      "cell_mean_cos": 0.0002454245506257306,
+      "teacher_call_fraction": 0.0
+    },
+    {
+      "reencode_every": 0.0,
+      "stale_mean_cos": 0.0,
+      "cell_mean_cos": 0.0003053659109013083,
+      "teacher_call_fraction": 0.0
+    },
+    {
+      "reencode_every": 0.0,
+      "stale_mean_cos": 0.0,
+      "cell_mean_cos": 0.000451362253489194,
+      "teacher_call_fraction": 0.0
+    },
+    {
+      "reencode_every": 0.0,
+      "stale_mean_cos": 0.0,
+      "cell_mean_cos": 0.0006786857087353526,
+      "teacher_call_fraction": 0.0
+    }
+  ],
+  "per_ckpt": [
+    {
+      "rows": [
+        {
+          "reencode_every": 0,
+          "stale_mean_cos": 0.7014387920219451,
+          "cell_mean_cos": 0.8486827729456127,
+          "teacher_call_fraction": 0.015384615384615384
+        },
+        {
+          "reencode_every": 8,
+          "stale_mean_cos": 0.9614685564967139,
+          "cell_mean_cos": 0.9770960465392895,
+          "teacher_call_fraction": 0.1384615384615384
+        },
+        {
+          "reencode_every": 12,
+          "stale_mean_cos": 0.9421656806590194,
+          "cell_mean_cos": 0.966961754257396,
+          "teacher_call_fraction": 0.0923076923076923
+        },
+        {
+          "reencode_every": 16,
+          "stale_mean_cos": 0.9241089231073856,
+          "cell_mean_cos": 0.9565017311275007,
+          "teacher_call_fraction": 0.0769230769230769
+        },
+        {
+          "reencode_every": 24,
+          "stale_mean_cos": 0.8915932906683414,
+          "cell_mean_cos": 0.9402760184676415,
+          "teacher_call_fraction": 0.04615384615384615
+        },
+        {
+          "reencode_every": 32,
+          "stale_mean_cos": 0.8523598906349753,
+          "cell_mean_cos": 0.9208288074116551,
+          "teacher_call_fraction": 0.04615384615384615
+        }
+      ]
+    },
+    {
+      "rows": [
+        {
+          "reencode_every": 0,
+          "stale_mean_cos": 0.7014387920219451,
+          "cell_mean_cos": 0.8512689057085663,
+          "teacher_call_fraction": 0.015384615384615384
+        },
+        {
+          "reencode_every": 8,
+          "stale_mean_cos": 0.9614685564967139,
+          "cell_mean_cos": 0.977413971892425,
+          "teacher_call_fraction": 0.1384615384615384
+        },
+        {
+          "reencode_every": 12,
+          "stale_mean_cos": 0.9421656806590194,
+          "cell_mean_cos": 0.9675568250983448,
+          "teacher_call_fraction": 0.0923076923076923
+        },
+        {
+          "reencode_every": 16,
+          "stale_mean_cos": 0.9241089231073856,
+          "cell_mean_cos": 0.957249646315972,
+          "teacher_call_fraction": 0.0769230769230769
+        },
+        {
+          "reencode_every": 24,
+          "stale_mean_cos": 0.8915932906683414,
+          "cell_mean_cos": 0.9413591937576571,
+          "teacher_call_fraction": 0.04615384615384615
+        },
+        {
+          "reencode_every": 32,
+          "stale_mean_cos": 0.8523598906349753,
+          "cell_mean_cos": 0.9223512398139121,
+          "teacher_call_fraction": 0.04615384615384615
+        }
+      ]
+    },
+    {
+      "rows": [
+        {
+          "reencode_every": 0,
+          "stale_mean_cos": 0.7014387920219451,
+          "cell_mean_cos": 0.8487833170779049,
+          "teacher_call_fraction": 0.015384615384615384
+        },
+        {
+          "reencode_every": 8,
+          "stale_mean_cos": 0.9614685564967139,
+          "cell_mean_cos": 0.9772154530669961,
+          "teacher_call_fraction": 0.1384615384615384
+        },
+        {
+          "reencode_every": 12,
+          "stale_mean_cos": 0.9421656806590194,
+          "cell_mean_cos": 0.9671853473631002,
+          "teacher_call_fraction": 0.0923076923076923
+        },
+        {
+          "reencode_every": 16,
+          "stale_mean_cos": 0.9241089231073856,
+          "cell_mean_cos": 0.9568664864897728,
+          "teacher_call_fraction": 0.0769230769230769
+        },
+        {
+          "reencode_every": 24,
+          "stale_mean_cos": 0.8915932906683414,
+          "cell_mean_cos": 0.940625710448911,
+          "teacher_call_fraction": 0.04615384615384615
+        },
+        {
+          "reencode_every": 32,
+          "stale_mean_cos": 0.8523598906349753,
+          "cell_mean_cos": 0.9210117382195687,
+          "teacher_call_fraction": 0.04615384615384615
+        }
+      ]
+    }
+  ]
+}

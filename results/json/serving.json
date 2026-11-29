@@ -1,0 +1,58 @@
+{
+  "prefix_tokens": 74,
+  "rho": 5.0,
+  "teacher_throughput": {
+    "1": 366.20709583555464,
+    "8": 1298.461526278558,
+    "32": 3624.583741071891,
+    "128": 4461.593704086294,
+    "256": 5045.617511205156
+  },
+  "cell_throughput": {
+    "1": 1339.177938327599,
+    "256": 568296.9181868968,
+    "2048": 1675872.5201886822,
+    "8192": 837020.1576495474
+  },
+  "teacher_capacity": 5045.617511205156,
+  "cell_capacity": 1675872.5201886822,
+  "policies": {
+    "per_token": {
+      "f_call": 1.0,
+      "f_cell": 0.0,
+      "streams": 1009.1235022410312,
+      "bound": "teacher"
+    },
+    "stale4": {
+      "f_call": 0.25,
+      "f_cell": 0.0,
+      "streams": 4036.494008964125,
+      "bound": "teacher"
+    },
+    "stale8": {
+      "f_call": 0.125,
+      "f_cell": 0.0,
+      "streams": 8072.98801792825,
+      "bound": "teacher"
+    },
+    "hybrid8": {
+      "f_call": 0.125,
+      "f_cell": 0.875,
+      "streams": 8072.98801792825,
+      "bound": "teacher"
+    },
+    "ise": {
+      "f_call": 0.015625,
+      "f_cell": 0.984375,
+      "streams": 64583.904143426,
+      "bound": "teacher"
+    }
+  },
+  "streams_multiplier_stale8": 8.0,
+  "streams_multiplier_hybrid8": 8.0,
+  "closed_loop": {
+    "streams": 4036,
+    "predicted_utilization": 0.5,
+    "measured_utilization": 0.5113479000283405
+  }
+}

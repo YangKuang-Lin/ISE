@@ -1,0 +1,3305 @@
+{
+  "teacher": "all-MiniLM-L6-v2",
+  "ckpt": [
+    "experiments\\results\\ckpt\\gated_film_unroll1_seed41.pt",
+    "experiments\\results\\ckpt\\gated_film_unroll1_seed42.pt",
+    "experiments\\results\\ckpt\\gated_film_unroll1_seed43.pt"
+  ],
+  "n_ckpt": 3,
+  "taus": [
+    0.15,
+    0.25,
+    0.4,
+    0.6,
+    0.9,
+    1.4
+  ],
+  "by_length": {
+    "32": {
+      "adaptive": [
+        {
+          "tau": 0.15,
+          "min_k": 0.0,
+          "mean_cos": 0.9862724800407886,
+          "teacher_call_fraction": 0.40616161616161617,
+          "path_vs_drift_spearman": -0.7514889567430729
+        },
+        {
+          "tau": 0.25,
+          "min_k": 0.0,
+          "mean_cos": 0.982063840292394,
+          "teacher_call_fraction": 0.29373737373737374,
+          "path_vs_drift_spearman": -0.7330090636137148
+        },
+        {
+          "tau": 0.4000000000000001,
+          "min_k": 0.0,
+          "mean_cos": 0.975671385973692,
+          "teacher_call_fraction": 0.20686868686868684,
+          "path_vs_drift_spearman": -0.7207191980235131
+        },
+        {
+          "tau": 0.6,
+          "min_k": 0.0,
+          "mean_cos": 0.9684167985680202,
+          "teacher_call_fraction": 0.15131313131313134,
+          "path_vs_drift_spearman": -0.7374596663104235
+        },
+        {
+          "tau": 0.9,
+          "min_k": 0.0,
+          "mean_cos": 0.9568545493545632,
+          "teacher_call_fraction": 0.1112121212121212,
+          "path_vs_drift_spearman": -0.7262439637441824
+        },
+        {
+          "tau": 1.3999999999999997,
+          "min_k": 0.0,
+          "mean_cos": 0.941249451227486,
+          "teacher_call_fraction": 0.08,
+          "path_vs_drift_spearman": -0.738868410187934
+        }
+      ],
+      "by_min_k": {
+        "0": [
+          {
+            "tau": 0.15,
+            "min_k": 0.0,
+            "mean_cos": 0.9862724800407886,
+            "teacher_call_fraction": 0.40616161616161617,
+            "path_vs_drift_spearman": -0.7514889567430729
+          },
+          {
+            "tau": 0.25,
+            "min_k": 0.0,
+            "mean_cos": 0.982063840292394,
+            "teacher_call_fraction": 0.29373737373737374,
+            "path_vs_drift_spearman": -0.7330090636137148
+          },
+          {
+            "tau": 0.4000000000000001,
+            "min_k": 0.0,
+            "mean_cos": 0.975671385973692,
+            "teacher_call_fraction": 0.20686868686868684,
+            "path_vs_drift_spearman": -0.7207191980235131
+          },
+          {
+            "tau": 0.6,
+            "min_k": 0.0,
+            "mean_cos": 0.9684167985680202,
+            "teacher_call_fraction": 0.15131313131313134,
+            "path_vs_drift_spearman": -0.7374596663104235
+          },
+          {
+            "tau": 0.9,
+            "min_k": 0.0,
+            "mean_cos": 0.9568545493545632,
+            "teacher_call_fraction": 0.1112121212121212,
+            "path_vs_drift_spearman": -0.7262439637441824
+          },
+          {
+            "tau": 1.3999999999999997,
+            "min_k": 0.0,
+            "mean_cos": 0.941249451227486,
+            "teacher_call_fraction": 0.08,
+            "path_vs_drift_spearman": -0.738868410187934
+          }
+        ],
+        "4": [
+          {
+            "tau": 0.15,
+            "min_k": 4.0,
+            "mean_cos": 0.9780071276985108,
+            "teacher_call_fraction": 0.26131313131313133,
+            "path_vs_drift_spearman": -0.7946422887299014
+          },
+          {
+            "tau": 0.25,
+            "min_k": 4.0,
+            "mean_cos": 0.977314790294816,
+            "teacher_call_fraction": 0.23373737373737366,
+            "path_vs_drift_spearman": -0.7798617213710197
+          },
+          {
+            "tau": 0.4000000000000001,
+            "min_k": 4.0,
+            "mean_cos": 0.9738843455662329,
+            "teacher_call_fraction": 0.19292929292929295,
+            "path_vs_drift_spearman": -0.7432313634684
+          },
+          {
+            "tau": 0.6,
+            "min_k": 4.0,
+            "mean_cos": 0.9677021397960682,
+            "teacher_call_fraction": 0.148989898989899,
+            "path_vs_drift_spearman": -0.7497705802460288
+          },
+          {
+            "tau": 0.9,
+            "min_k": 4.0,
+            "mean_cos": 0.9565272613180179,
+            "teacher_call_fraction": 0.1102020202020202,
+            "path_vs_drift_spearman": -0.7261485107980302
+          },
+          {
+            "tau": 1.3999999999999997,
+            "min_k": 4.0,
+            "mean_cos": 0.9412042516221603,
+            "teacher_call_fraction": 0.08,
+            "path_vs_drift_spearman": -0.7388283401766843
+          }
+        ],
+        "8": [
+          {
+            "tau": 0.15,
+            "min_k": 8.0,
+            "mean_cos": 0.9625498446015021,
+            "teacher_call_fraction": 0.15151515151515157,
+            "path_vs_drift_spearman": -0.7825792829847856
+          },
+          {
+            "tau": 0.25,
+            "min_k": 8.0,
+            "mean_cos": 0.9625475626935561,
+            "teacher_call_fraction": 0.15050505050505056,
+            "path_vs_drift_spearman": -0.7825382495334962
+          },
+          {
+            "tau": 0.4000000000000001,
+            "min_k": 8.0,
+            "mean_cos": 0.9626714349724352,
+            "teacher_call_fraction": 0.14141414141414144,
+            "path_vs_drift_spearman": -0.7894242694216073
+          },
+          {
+            "tau": 0.6,
+            "min_k": 8.0,
+            "mean_cos": 0.9607188257823388,
+            "teacher_call_fraction": 0.123030303030303,
+            "path_vs_drift_spearman": -0.7865883761493656
+          },
+          {
+            "tau": 0.9,
+            "min_k": 8.0,
+            "mean_cos": 0.9532974660831193,
+            "teacher_call_fraction": 0.10444444444444444,
+            "path_vs_drift_spearman": -0.751182964067216
+          },
+          {
+            "tau": 1.3999999999999997,
+            "min_k": 8.0,
+            "mean_cos": 0.940676130267481,
+            "teacher_call_fraction": 0.07929292929292929,
+            "path_vs_drift_spearman": -0.7452964177908169
+          }
+        ]
+      },
+      "fixed": [
+        {
+          "reencode_every": 0.0,
+          "mean_cos": 0.8815840712127586,
+          "pre_reset_cos": 0.8815840712127586,
+          "teacher_call_fraction": 0.030303030303030293
+        },
+        {
+          "reencode_every": 8.0,
+          "mean_cos": 0.965362995451405,
+          "pre_reset_cos": 0.9473858331640562,
+          "teacher_call_fraction": 0.15151515151515157
+        },
+        {
+          "reencode_every": 12.0,
+          "mean_cos": 0.9512036277982924,
+          "pre_reset_cos": 0.9142824279268583,
+          "teacher_call_fraction": 0.09090909090909095
+        },
+        {
+          "reencode_every": 16.0,
+          "mean_cos": 0.9339214538998074,
+          "pre_reset_cos": 0.9024947404861451,
+          "teacher_call_fraction": 0.09090909090909095
+        },
+        {
+          "reencode_every": 24.0,
+          "mean_cos": 0.9167498833646057,
+          "pre_reset_cos": 0.8594777099291484,
+          "teacher_call_fraction": 0.06060606060606059
+        },
+        {
+          "reencode_every": 32.0,
+          "mean_cos": 0.8829204620340819,
+          "pre_reset_cos": 0.842738721370697,
+          "teacher_call_fraction": 0.06060606060606059
+        }
+      ]
+    },
+    "64": {
+      "adaptive": [
+        {
+          "tau": 0.15,
+          "min_k": 0.0,
+          "mean_cos": 0.989976579832534,
+          "teacher_call_fraction": 0.3454871794871795,
+          "path_vs_drift_spearman": -0.7283082787822068
+        },
+        {
+          "tau": 0.25,
+          "min_k": 0.0,
+          "mean_cos": 0.9865537314179043,
+          "teacher_call_fraction": 0.24123076923076922,
+          "path_vs_drift_spearman": -0.7183788847789057
+        },
+        {
+          "tau": 0.4000000000000001,
+          "min_k": 0.0,
+          "mean_cos": 0.981462930686151,
+          "teacher_call_fraction": 0.1665128205128205,
+          "path_vs_drift_spearman": -0.7134014979535196
+        },
+        {
+          "tau": 0.6,
+          "min_k": 0.0,
+          "mean_cos": 0.975121442542101,
+          "teacher_call_fraction": 0.11989743589743589,
+          "path_vs_drift_spearman": -0.7183185707587478
+        },
+        {
+          "tau": 0.9,
+          "min_k": 0.0,
+          "mean_cos": 0.9657821513433009,
+          "teacher_call_fraction": 0.08605128205128204,
+          "path_vs_drift_spearman": -0.7224050667927746
+        },
+        {
+          "tau": 1.3999999999999997,
+          "min_k": 0.0,
+          "mean_cos": 0.9526990312462051,
+          "teacher_call_fraction": 0.06,
+          "path_vs_drift_spearman": -0.7392493247396469
+        }
+      ],
+      "by_min_k": {
+        "0": [
+          {
+            "tau": 0.15,
+            "min_k": 0.0,
+            "mean_cos": 0.989976579832534,
+            "teacher_call_fraction": 0.3454871794871795,
+            "path_vs_drift_spearman": -0.7283082787822068
+          },
+          {
+            "tau": 0.25,
+            "min_k": 0.0,
+            "mean_cos": 0.9865537314179043,
+            "teacher_call_fraction": 0.24123076923076922,
+            "path_vs_drift_spearman": -0.7183788847789057
+          },
+          {
+            "tau": 0.4000000000000001,
+            "min_k": 0.0,
+            "mean_cos": 0.981462930686151,
+            "teacher_call_fraction": 0.1665128205128205,
+            "path_vs_drift_spearman": -0.7134014979535196
+          },
+          {
+            "tau": 0.6,
+            "min_k": 0.0,
+            "mean_cos": 0.975121442542101,
+            "teacher_call_fraction": 0.11989743589743589,
+            "path_vs_drift_spearman": -0.7183185707587478
+          },
+          {
+            "tau": 0.9,
+            "min_k": 0.0,
+            "mean_cos": 0.9657821513433009,
+            "teacher_call_fraction": 0.08605128205128204,
+            "path_vs_drift_spearman": -0.7224050667927746
+          },
+          {
+            "tau": 1.3999999999999997,
+            "min_k": 0.0,
+            "mean_cos": 0.9526990312462051,
+            "teacher_call_fraction": 0.06,
+            "path_vs_drift_spearman": -0.7392493247396469
+          }
+        ],
+        "4": [
+          {
+            "tau": 0.15,
+            "min_k": 4.0,
+            "mean_cos": 0.9849512070572625,
+            "teacher_call_fraction": 0.24317948717948715,
+            "path_vs_drift_spearman": -0.7954829861712248
+          },
+          {
+            "tau": 0.25,
+            "min_k": 4.0,
+            "mean_cos": 0.9839096376796563,
+            "teacher_call_fraction": 0.20620512820512818,
+            "path_vs_drift_spearman": -0.7672318391951229
+          },
+          {
+            "tau": 0.4000000000000001,
+            "min_k": 4.0,
+            "mean_cos": 0.9805237131472677,
+            "teacher_call_fraction": 0.15866666666666665,
+            "path_vs_drift_spearman": -0.7320819446360174
+          },
+          {
+            "tau": 0.6,
+            "min_k": 4.0,
+            "mean_cos": 0.9748374513536692,
+            "teacher_call_fraction": 0.11866666666666666,
+            "path_vs_drift_spearman": -0.7285669453577407
+          },
+          {
+            "tau": 0.9,
+            "min_k": 4.0,
+            "mean_cos": 0.9655967701040208,
+            "teacher_call_fraction": 0.08553846153846152,
+            "path_vs_drift_spearman": -0.7223987088359732
+          },
+          {
+            "tau": 1.3999999999999997,
+            "min_k": 4.0,
+            "mean_cos": 0.9526764314435422,
+            "teacher_call_fraction": 0.06,
+            "path_vs_drift_spearman": -0.7392213634581378
+          }
+        ],
+        "8": [
+          {
+            "tau": 0.15,
+            "min_k": 8.0,
+            "mean_cos": 0.9746476018397758,
+            "teacher_call_fraction": 0.1384615384615384,
+            "path_vs_drift_spearman": -0.8036432827696668
+          },
+          {
+            "tau": 0.25,
+            "min_k": 8.0,
+            "mean_cos": 0.974603604869917,
+            "teacher_call_fraction": 0.13425641025641022,
+            "path_vs_drift_spearman": -0.8024709761885477
+          },
+          {
+            "tau": 0.4000000000000001,
+            "min_k": 8.0,
+            "mean_cos": 0.973998436635981,
+            "teacher_call_fraction": 0.12194871794871794,
+            "path_vs_drift_spearman": -0.7867978188943942
+          },
+          {
+            "tau": 0.6,
+            "min_k": 8.0,
+            "mean_cos": 0.9711094779831667,
+            "teacher_call_fraction": 0.10415384615384615,
+            "path_vs_drift_spearman": -0.7698852076125043
+          },
+          {
+            "tau": 0.9,
+            "min_k": 8.0,
+            "mean_cos": 0.9642119739484042,
+            "teacher_call_fraction": 0.08169230769230768,
+            "path_vs_drift_spearman": -0.7435561406031189
+          },
+          {
+            "tau": 1.3999999999999997,
+            "min_k": 8.0,
+            "mean_cos": 0.9524154878438761,
+            "teacher_call_fraction": 0.05938461538461539,
+            "path_vs_drift_spearman": -0.7443560773016702
+          }
+        ]
+      },
+      "fixed": [
+        {
+          "reencode_every": 0.0,
+          "mean_cos": 0.8514541349280625,
+          "pre_reset_cos": 0.8514541349280625,
+          "teacher_call_fraction": 0.015384615384615384
+        },
+        {
+          "reencode_every": 8.0,
+          "mean_cos": 0.9765796825112333,
+          "pre_reset_cos": 0.9640506182114285,
+          "teacher_call_fraction": 0.1384615384615384
+        },
+        {
+          "reencode_every": 12.0,
+          "mean_cos": 0.9663792041365037,
+          "pre_reset_cos": 0.9456973754962285,
+          "teacher_call_fraction": 0.0923076923076923
+        },
+        {
+          "reencode_every": 16.0,
+          "mean_cos": 0.9556330575082037,
+          "pre_reset_cos": 0.932369974354903,
+          "teacher_call_fraction": 0.0769230769230769
+        },
+        {
+          "reencode_every": 24.0,
+          "mean_cos": 0.9396877771583938,
+          "pre_reset_cos": 0.895081666012605,
+          "teacher_call_fraction": 0.04615384615384615
+        },
+        {
+          "reencode_every": 32.0,
+          "mean_cos": 0.9208507905884455,
+          "pre_reset_cos": 0.8865832318862279,
+          "teacher_call_fraction": 0.04615384615384615
+        }
+      ]
+    },
+    "128": {
+      "adaptive": [
+        {
+          "tau": 0.15,
+          "min_k": 0.0,
+          "mean_cos": 0.9928920537652447,
+          "teacher_call_fraction": 0.3128423772609819,
+          "path_vs_drift_spearman": -0.7347711593012903
+        },
+        {
+          "tau": 0.25,
+          "min_k": 0.0,
+          "mean_cos": 0.9904043410671876,
+          "teacher_call_fraction": 0.21359173126614986,
+          "path_vs_drift_spearman": -0.7355254998146065
+        },
+        {
+          "tau": 0.4000000000000001,
+          "min_k": 0.0,
+          "mean_cos": 0.9865921994562571,
+          "teacher_call_fraction": 0.1437467700258398,
+          "path_vs_drift_spearman": -0.7347079390458644
+        },
+        {
+          "tau": 0.6,
+          "min_k": 0.0,
+          "mean_cos": 0.9816504270412648,
+          "teacher_call_fraction": 0.1009043927648579,
+          "path_vs_drift_spearman": -0.7395007434368527
+        },
+        {
+          "tau": 0.9,
+          "min_k": 0.0,
+          "mean_cos": 0.9741675918083638,
+          "teacher_call_fraction": 0.07041343669250645,
+          "path_vs_drift_spearman": -0.748691608669552
+        },
+        {
+          "tau": 1.3999999999999997,
+          "min_k": 0.0,
+          "mean_cos": 0.9625238243443892,
+          "teacher_call_fraction": 0.047364341085271315,
+          "path_vs_drift_spearman": -0.7591189734312751
+        }
+      ],
+      "by_min_k": {
+        "0": [
+          {
+            "tau": 0.15,
+            "min_k": 0.0,
+            "mean_cos": 0.9928920537652447,
+            "teacher_call_fraction": 0.3128423772609819,
+            "path_vs_drift_spearman": -0.7347711593012903
+          },
+          {
+            "tau": 0.25,
+            "min_k": 0.0,
+            "mean_cos": 0.9904043410671876,
+            "teacher_call_fraction": 0.21359173126614986,
+            "path_vs_drift_spearman": -0.7355254998146065
+          },
+          {
+            "tau": 0.4000000000000001,
+            "min_k": 0.0,
+            "mean_cos": 0.9865921994562571,
+            "teacher_call_fraction": 0.1437467700258398,
+            "path_vs_drift_spearman": -0.7347079390458644
+          },
+          {
+            "tau": 0.6,
+            "min_k": 0.0,
+            "mean_cos": 0.9816504270412648,
+            "teacher_call_fraction": 0.1009043927648579,
+            "path_vs_drift_spearman": -0.7395007434368527
+          },
+          {
+            "tau": 0.9,
+            "min_k": 0.0,
+            "mean_cos": 0.9741675918083638,
+            "teacher_call_fraction": 0.07041343669250645,
+            "path_vs_drift_spearman": -0.748691608669552
+          },
+          {
+            "tau": 1.3999999999999997,
+            "min_k": 0.0,
+            "mean_cos": 0.9625238243443892,
+            "teacher_call_fraction": 0.047364341085271315,
+            "path_vs_drift_spearman": -0.7591189734312751
+          }
+        ],
+        "4": [
+          {
+            "tau": 0.15,
+            "min_k": 4.0,
+            "mean_cos": 0.9897659312235191,
+            "teacher_call_fraction": 0.23465116279069761,
+            "path_vs_drift_spearman": -0.8105658513336705
+          },
+          {
+            "tau": 0.25,
+            "min_k": 4.0,
+            "mean_cos": 0.9888459064702814,
+            "teacher_call_fraction": 0.19105943152454777,
+            "path_vs_drift_spearman": -0.7754149274189048
+          },
+          {
+            "tau": 0.4000000000000001,
+            "min_k": 4.0,
+            "mean_cos": 0.9860886816432078,
+            "teacher_call_fraction": 0.13976744186046514,
+            "path_vs_drift_spearman": -0.7468472059041695
+          },
+          {
+            "tau": 0.6,
+            "min_k": 4.0,
+            "mean_cos": 0.9814932128383468,
+            "teacher_call_fraction": 0.10036175710594315,
+            "path_vs_drift_spearman": -0.7457409742864821
+          },
+          {
+            "tau": 0.9,
+            "min_k": 4.0,
+            "mean_cos": 0.9740775017471363,
+            "teacher_call_fraction": 0.07012919896640828,
+            "path_vs_drift_spearman": -0.7493792495853128
+          },
+          {
+            "tau": 1.3999999999999997,
+            "min_k": 4.0,
+            "mean_cos": 0.9625125244430577,
+            "teacher_call_fraction": 0.047364341085271315,
+            "path_vs_drift_spearman": -0.7590994485574208
+          }
+        ],
+        "8": [
+          {
+            "tau": 0.15,
+            "min_k": 8.0,
+            "mean_cos": 0.9828376873380815,
+            "teacher_call_fraction": 0.13178294573643412,
+            "path_vs_drift_spearman": -0.8304474101228941
+          },
+          {
+            "tau": 0.25,
+            "min_k": 8.0,
+            "mean_cos": 0.9828230052456881,
+            "teacher_call_fraction": 0.1281653746770026,
+            "path_vs_drift_spearman": -0.8277967209519979
+          },
+          {
+            "tau": 0.4000000000000001,
+            "min_k": 8.0,
+            "mean_cos": 0.9821675616937379,
+            "teacher_call_fraction": 0.1137984496124031,
+            "path_vs_drift_spearman": -0.8020675432988024
+          },
+          {
+            "tau": 0.6,
+            "min_k": 8.0,
+            "mean_cos": 0.979523560310093,
+            "teacher_call_fraction": 0.09253229974160206,
+            "path_vs_drift_spearman": -0.778381265304735
+          },
+          {
+            "tau": 0.9,
+            "min_k": 8.0,
+            "mean_cos": 0.9733991792937742,
+            "teacher_call_fraction": 0.06832041343669253,
+            "path_vs_drift_spearman": -0.7629174937555171
+          },
+          {
+            "tau": 1.3999999999999997,
+            "min_k": 8.0,
+            "mean_cos": 0.9624891210688898,
+            "teacher_call_fraction": 0.047054263565891465,
+            "path_vs_drift_spearman": -0.7630354693555269
+          }
+        ]
+      },
+      "fixed": [
+        {
+          "reencode_every": 0.0,
+          "mean_cos": 0.8147112159244717,
+          "pre_reset_cos": 0.8147112159244717,
+          "teacher_call_fraction": 0.007751937984496125
+        },
+        {
+          "reencode_every": 8.0,
+          "mean_cos": 0.984248980157787,
+          "pre_reset_cos": 0.9753352297221621,
+          "teacher_call_fraction": 0.13178294573643412
+        },
+        {
+          "reencode_every": 12.0,
+          "mean_cos": 0.9773674219627839,
+          "pre_reset_cos": 0.9626918823719025,
+          "teacher_call_fraction": 0.08527131782945739
+        },
+        {
+          "reencode_every": 16.0,
+          "mean_cos": 0.9702787450932794,
+          "pre_reset_cos": 0.953126379797856,
+          "teacher_call_fraction": 0.06976744186046513
+        },
+        {
+          "reencode_every": 24.0,
+          "mean_cos": 0.9587436582628627,
+          "pre_reset_cos": 0.9331285550594329,
+          "teacher_call_fraction": 0.04651162790697674
+        },
+        {
+          "reencode_every": 32.0,
+          "mean_cos": 0.9466724044052505,
+          "pre_reset_cos": 0.9187601086000602,
+          "teacher_call_fraction": 0.038759689922480633
+        }
+      ]
+    }
+  },
+  "by_length_std": {
+    "32": {
+      "adaptive": [
+        {
+          "tau": 0.0,
+          "min_k": 0.0,
+          "mean_cos": 9.154874321758564e-05,
+          "teacher_call_fraction": 0.0013627007639628412,
+          "path_vs_drift_spearman": 0.0029492859177132195
+        },
+        {
+          "tau": 0.0,
+          "min_k": 0.0,
+          "mean_cos": 0.00016349164141227367,
+          "teacher_call_fraction": 0.0022450616940295734,
+          "path_vs_drift_spearman": 0.002268950717477105
+        },
+        {
+          "tau": 5.551115123125783e-17,
+          "min_k": 0.0,
+          "mean_cos": 0.0003654573464688836,
+          "teacher_call_fraction": 0.0011156930320391017,
+          "path_vs_drift_spearman": 0.008285664978100392
+        },
+        {
+          "tau": 0.0,
+          "min_k": 0.0,
+          "mean_cos": 0.0003456363693743006,
+          "teacher_call_fraction": 0.0012696772818158073,
+          "path_vs_drift_spearman": 0.007320214331343552
+        },
+        {
+          "tau": 0.0,
+          "min_k": 0.0,
+          "mean_cos": 0.0005156593850695238,
+          "teacher_call_fraction": 0.0008920970572048372,
+          "path_vs_drift_spearman": 0.010926631192311602
+        },
+        {
+          "tau": 2.220446049250313e-16,
+          "min_k": 0.0,
+          "mean_cos": 0.0004717355238044499,
+          "teacher_call_fraction": 0.0006546202725664547,
+          "path_vs_drift_spearman": 0.0042798064065127355
+        }
+      ],
+      "by_min_k": {
+        "0": [
+          {
+            "tau": 0.0,
+            "min_k": 0.0,
+            "mean_cos": 9.154874321758564e-05,
+            "teacher_call_fraction": 0.0013627007639628412,
+            "path_vs_drift_spearman": 0.0029492859177132195
+          },
+          {
+            "tau": 0.0,
+            "min_k": 0.0,
+            "mean_cos": 0.00016349164141227367,
+            "teacher_call_fraction": 0.0022450616940295734,
+            "path_vs_drift_spearman": 0.002268950717477105
+          },
+          {
+            "tau": 5.551115123125783e-17,
+            "min_k": 0.0,
+            "mean_cos": 0.0003654573464688836,
+            "teacher_call_fraction": 0.0011156930320391017,
+            "path_vs_drift_spearman": 0.008285664978100392
+          },
+          {
+            "tau": 0.0,
+            "min_k": 0.0,
+            "mean_cos": 0.0003456363693743006,
+            "teacher_call_fraction": 0.0012696772818158073,
+            "path_vs_drift_spearman": 0.007320214331343552
+          },
+          {
+            "tau": 0.0,
+            "min_k": 0.0,
+            "mean_cos": 0.0005156593850695238,
+            "teacher_call_fraction": 0.0008920970572048372,
+            "path_vs_drift_spearman": 0.010926631192311602
+          },
+          {
+            "tau": 2.220446049250313e-16,
+            "min_k": 0.0,
+            "mean_cos": 0.0004717355238044499,
+            "teacher_call_fraction": 0.0006546202725664547,
+            "path_vs_drift_spearman": 0.0042798064065127355
+          }
+        ],
+        "4": [
+          {
+            "tau": 0.0,
+            "min_k": 0.0,
+            "mean_cos": 5.5724493276963496e-05,
+            "teacher_call_fraction": 0.0006226680811079815,
+            "path_vs_drift_spearman": 0.0027718952231733855
+          },
+          {
+            "tau": 0.0,
+            "min_k": 0.0,
+            "mean_cos": 6.476089526970433e-05,
+            "teacher_call_fraction": 0.000622668081107971,
+            "path_vs_drift_spearman": 0.005878289443596758
+          },
+          {
+            "tau": 5.551115123125783e-17,
+            "min_k": 0.0,
+            "mean_cos": 0.0002832205735639005,
+            "teacher_call_fraction": 0.0008689217441457051,
+            "path_vs_drift_spearman": 0.007230580228895384
+          },
+          {
+            "tau": 0.0,
+            "min_k": 0.0,
+            "mean_cos": 0.00020389301153082945,
+            "teacher_call_fraction": 0.0011427988382812831,
+            "path_vs_drift_spearman": 0.003617871741304146
+          },
+          {
+            "tau": 0.0,
+            "min_k": 0.0,
+            "mean_cos": 0.00046692993369581873,
+            "teacher_call_fraction": 0.0009367291409591654,
+            "path_vs_drift_spearman": 0.00990822050252738
+          },
+          {
+            "tau": 2.220446049250313e-16,
+            "min_k": 0.0,
+            "mean_cos": 0.0004712926493299071,
+            "teacher_call_fraction": 0.0006546202725664547,
+            "path_vs_drift_spearman": 0.004267327838773694
+          }
+        ],
+        "8": [
+          {
+            "tau": 0.0,
+            "min_k": 0.0,
+            "mean_cos": 0.000157564832391494,
+            "teacher_call_fraction": 0.0,
+            "path_vs_drift_spearman": 0.003294423579939523
+          },
+          {
+            "tau": 0.0,
+            "min_k": 0.0,
+            "mean_cos": 0.0001573656972363843,
+            "teacher_call_fraction": 0.00014284985478516205,
+            "path_vs_drift_spearman": 0.0032834395912205426
+          },
+          {
+            "tau": 5.551115123125783e-17,
+            "min_k": 0.0,
+            "mean_cos": 0.00015773713006202628,
+            "teacher_call_fraction": 0.0007558903811664576,
+            "path_vs_drift_spearman": 0.0028212300236310143
+          },
+          {
+            "tau": 0.0,
+            "min_k": 0.0,
+            "mean_cos": 0.0002646122423156835,
+            "teacher_call_fraction": 0.0006546202725664441,
+            "path_vs_drift_spearman": 0.0016126629558394447
+          },
+          {
+            "tau": 0.0,
+            "min_k": 0.0,
+            "mean_cos": 0.00023854872941895034,
+            "teacher_call_fraction": 0.0007142492739258101,
+            "path_vs_drift_spearman": 0.009130972553528844
+          },
+          {
+            "tau": 2.220446049250313e-16,
+            "min_k": 0.0,
+            "mean_cos": 0.00037323999174474577,
+            "teacher_call_fraction": 0.0007558903811664527,
+            "path_vs_drift_spearman": 0.005103268809689704
+          }
+        ]
+      },
+      "fixed": [
+        {
+          "reencode_every": 0.0,
+          "mean_cos": 0.0012844031726202054,
+          "pre_reset_cos": 0.0012844031726202054,
+          "teacher_call_fraction": 0.0
+        },
+        {
+          "reencode_every": 0.0,
+          "mean_cos": 0.00013804870127294704,
+          "pre_reset_cos": 0.00034680191190273474,
+          "teacher_call_fraction": 0.0
+        },
+        {
+          "reencode_every": 0.0,
+          "mean_cos": 0.0004149537651084083,
+          "pre_reset_cos": 0.0009390535596780614,
+          "teacher_call_fraction": 0.0
+        },
+        {
+          "reencode_every": 0.0,
+          "mean_cos": 0.0004317244898604346,
+          "pre_reset_cos": 0.0007285429037861911,
+          "teacher_call_fraction": 0.0
+        },
+        {
+          "reencode_every": 0.0,
+          "mean_cos": 0.0008666131900228952,
+          "pre_reset_cos": 0.0015461273969245813,
+          "teacher_call_fraction": 0.0
+        },
+        {
+          "reencode_every": 0.0,
+          "mean_cos": 0.0012620110063858553,
+          "pre_reset_cos": 0.0017191295643810458,
+          "teacher_call_fraction": 0.0
+        }
+      ]
+    },
+    "64": {
+      "adaptive": [
+        {
+          "tau": 0.0,
+          "min_k": 0.0,
+          "mean_cos": 5.530497799800891e-05,
+          "teacher_call_fraction": 0.0017146926663898063,
+          "path_vs_drift_spearman": 0.003721919623942764
+        },
+        {
+          "tau": 0.0,
+          "min_k": 0.0,
+          "mean_cos": 0.00020429130484772963,
+          "teacher_call_fraction": 0.0022329785699566375,
+          "path_vs_drift_spearman": 0.005546473475489632
+        },
+        {
+          "tau": 5.551115123125783e-17,
+          "min_k": 0.0,
+          "mean_cos": 0.00010678480883132536,
+          "teacher_call_fraction": 0.0005229763603684895,
+          "path_vs_drift_spearman": 0.005941869338486765
+        },
+        {
+          "tau": 0.0,
+          "min_k": 0.0,
+          "mean_cos": 0.00032265680320353054,
+          "teacher_call_fraction": 0.0015955229934465707,
+          "path_vs_drift_spearman": 0.008994885067589196
+        },
+        {
+          "tau": 0.0,
+          "min_k": 0.0,
+          "mean_cos": 0.00040540876352248016,
+          "teacher_call_fraction": 0.0010683418797948667,
+          "path_vs_drift_spearman": 0.013692305672672345
+        },
+        {
+          "tau": 2.220446049250313e-16,
+          "min_k": 0.0,
+          "mean_cos": 0.0003694697519114938,
+          "teacher_call_fraction": 0.0006527139518645032,
+          "path_vs_drift_spearman": 0.0027165810026947477
+        }
+      ],
+      "by_min_k": {
+        "0": [
+          {
+            "tau": 0.0,
+            "min_k": 0.0,
+            "mean_cos": 5.530497799800891e-05,
+            "teacher_call_fraction": 0.0017146926663898063,
+            "path_vs_drift_spearman": 0.003721919623942764
+          },
+          {
+            "tau": 0.0,
+            "min_k": 0.0,
+            "mean_cos": 0.00020429130484772963,
+            "teacher_call_fraction": 0.0022329785699566375,
+            "path_vs_drift_spearman": 0.005546473475489632
+          },
+          {
+            "tau": 5.551115123125783e-17,
+            "min_k": 0.0,
+            "mean_cos": 0.00010678480883132536,
+            "teacher_call_fraction": 0.0005229763603684895,
+            "path_vs_drift_spearman": 0.005941869338486765
+          },
+          {
+            "tau": 0.0,
+            "min_k": 0.0,
+            "mean_cos": 0.00032265680320353054,
+            "teacher_call_fraction": 0.0015955229934465707,
+            "path_vs_drift_spearman": 0.008994885067589196
+          },
+          {
+            "tau": 0.0,
+            "min_k": 0.0,
+            "mean_cos": 0.00040540876352248016,
+            "teacher_call_fraction": 0.0010683418797948667,
+            "path_vs_drift_spearman": 0.013692305672672345
+          },
+          {
+            "tau": 2.220446049250313e-16,
+            "min_k": 0.0,
+            "mean_cos": 0.0003694697519114938,
+            "teacher_call_fraction": 0.0006527139518645032,
+            "path_vs_drift_spearman": 0.0027165810026947477
+          }
+        ],
+        "4": [
+          {
+            "tau": 0.0,
+            "min_k": 0.0,
+            "mean_cos": 5.67943157424084e-05,
+            "teacher_call_fraction": 0.0005936326616815565,
+            "path_vs_drift_spearman": 0.0029989878575725545
+          },
+          {
+            "tau": 0.0,
+            "min_k": 0.0,
+            "mean_cos": 5.544048192331632e-05,
+            "teacher_call_fraction": 0.0007675194639536334,
+            "path_vs_drift_spearman": 0.007547786006361389
+          },
+          {
+            "tau": 5.551115123125783e-17,
+            "min_k": 0.0,
+            "mean_cos": 9.217561729821422e-05,
+            "teacher_call_fraction": 0.0012200386926533864,
+            "path_vs_drift_spearman": 0.008231245031248958
+          },
+          {
+            "tau": 0.0,
+            "min_k": 0.0,
+            "mean_cos": 0.00021773847525345026,
+            "teacher_call_fraction": 0.0010534686453422667,
+            "path_vs_drift_spearman": 0.006093197064517845
+          },
+          {
+            "tau": 0.0,
+            "min_k": 0.0,
+            "mean_cos": 0.00036091005285829336,
+            "teacher_call_fraction": 0.0007844645405527422,
+            "path_vs_drift_spearman": 0.012668524243646232
+          },
+          {
+            "tau": 2.220446049250313e-16,
+            "min_k": 0.0,
+            "mean_cos": 0.00036902775228755816,
+            "teacher_call_fraction": 0.0006527139518645032,
+            "path_vs_drift_spearman": 0.002708962724718909
+          }
+        ],
+        "8": [
+          {
+            "tau": 0.0,
+            "min_k": 0.0,
+            "mean_cos": 0.00013957162044621202,
+            "teacher_call_fraction": 0.0,
+            "path_vs_drift_spearman": 0.0022699889665398192
+          },
+          {
+            "tau": 0.0,
+            "min_k": 0.0,
+            "mean_cos": 0.0001377404735753154,
+            "teacher_call_fraction": 0.00031612379502405096,
+            "path_vs_drift_spearman": 0.002965466662553399
+          },
+          {
+            "tau": 5.551115123125783e-17,
+            "min_k": 0.0,
+            "mean_cos": 0.00014948313621557095,
+            "teacher_call_fraction": 0.0004755701792561898,
+            "path_vs_drift_spearman": 0.004303028543893873
+          },
+          {
+            "tau": 0.0,
+            "min_k": 0.0,
+            "mean_cos": 0.00010878465489971694,
+            "teacher_call_fraction": 0.00025122971720853654,
+            "path_vs_drift_spearman": 0.003900146065733196
+          },
+          {
+            "tau": 0.0,
+            "min_k": 0.0,
+            "mean_cos": 0.00029987050471216826,
+            "teacher_call_fraction": 0.00033234567684143804,
+            "path_vs_drift_spearman": 0.009903908467777809
+          },
+          {
+            "tau": 2.220446049250313e-16,
+            "min_k": 0.0,
+            "mean_cos": 0.0003531392785820539,
+            "teacher_call_fraction": 0.0006646913536828536,
+            "path_vs_drift_spearman": 0.001771201769709342
+          }
+        ]
+      },
+      "fixed": [
+        {
+          "reencode_every": 0.0,
+          "mean_cos": 0.0019206096416821638,
+          "pre_reset_cos": 0.0019206096416821638,
+          "teacher_call_fraction": 0.0
+        },
+        {
+          "reencode_every": 0.0,
+          "mean_cos": 0.00012014848243320524,
+          "pre_reset_cos": 0.00026926998030781126,
+          "teacher_call_fraction": 0.0
+        },
+        {
+          "reencode_every": 0.0,
+          "mean_cos": 0.00029407900803707615,
+          "pre_reset_cos": 0.000555428028415417,
+          "teacher_call_fraction": 0.0
+        },
+        {
+          "reencode_every": 0.0,
+          "mean_cos": 0.0003644964249997834,
+          "pre_reset_cos": 0.0005961438441891726,
+          "teacher_call_fraction": 0.0
+        },
+        {
+          "reencode_every": 0.0,
+          "mean_cos": 0.000573149215037291,
+          "pre_reset_cos": 0.0008473325820264606,
+          "teacher_call_fraction": 0.0
+        },
+        {
+          "reencode_every": 0.0,
+          "mean_cos": 0.0007773338057983958,
+          "pre_reset_cos": 0.0012335865161587824,
+          "teacher_call_fraction": 0.0
+        }
+      ]
+    },
+    "128": {
+      "adaptive": [
+        {
+          "tau": 0.0,
+          "min_k": 0.0,
+          "mean_cos": 3.684178176946945e-05,
+          "teacher_call_fraction": 0.0014658247652385467,
+          "path_vs_drift_spearman": 0.005438040070130179
+        },
+        {
+          "tau": 0.0,
+          "min_k": 0.0,
+          "mean_cos": 8.399710450353937e-05,
+          "teacher_call_fraction": 0.001237615505408604,
+          "path_vs_drift_spearman": 0.0032723745227294775
+        },
+        {
+          "tau": 5.551115123125783e-17,
+          "min_k": 0.0,
+          "mean_cos": 0.00010884176173827624,
+          "teacher_call_fraction": 0.00042143427468475795,
+          "path_vs_drift_spearman": 0.0055869166324786475
+        },
+        {
+          "tau": 0.0,
+          "min_k": 0.0,
+          "mean_cos": 0.00020304481263385503,
+          "teacher_call_fraction": 0.0010483443294625736,
+          "path_vs_drift_spearman": 0.008186676413178561
+        },
+        {
+          "tau": 0.0,
+          "min_k": 0.0,
+          "mean_cos": 0.00022729680165037126,
+          "teacher_call_fraction": 0.0007057622885657688,
+          "path_vs_drift_spearman": 0.008098250711861077
+        },
+        {
+          "tau": 2.220446049250313e-16,
+          "min_k": 0.0,
+          "mean_cos": 0.0003166708243325087,
+          "teacher_call_fraction": 0.000540786809727557,
+          "path_vs_drift_spearman": 0.0018071150730398734
+        }
+      ],
+      "by_min_k": {
+        "0": [
+          {
+            "tau": 0.0,
+            "min_k": 0.0,
+            "mean_cos": 3.684178176946945e-05,
+            "teacher_call_fraction": 0.0014658247652385467,
+            "path_vs_drift_spearman": 0.005438040070130179
+          },
+          {
+            "tau": 0.0,
+            "min_k": 0.0,
+            "mean_cos": 8.399710450353937e-05,
+            "teacher_call_fraction": 0.001237615505408604,
+            "path_vs_drift_spearman": 0.0032723745227294775
+          },
+          {
+            "tau": 5.551115123125783e-17,
+            "min_k": 0.0,
+            "mean_cos": 0.00010884176173827624,
+            "teacher_call_fraction": 0.00042143427468475795,
+            "path_vs_drift_spearman": 0.0055869166324786475
+          },
+          {
+            "tau": 0.0,
+            "min_k": 0.0,
+            "mean_cos": 0.00020304481263385503,
+            "teacher_call_fraction": 0.0010483443294625736,
+            "path_vs_drift_spearman": 0.008186676413178561
+          },
+          {
+            "tau": 0.0,
+            "min_k": 0.0,
+            "mean_cos": 0.00022729680165037126,
+            "teacher_call_fraction": 0.0007057622885657688,
+            "path_vs_drift_spearman": 0.008098250711861077
+          },
+          {
+            "tau": 2.220446049250313e-16,
+            "min_k": 0.0,
+            "mean_cos": 0.0003166708243325087,
+            "teacher_call_fraction": 0.000540786809727557,
+            "path_vs_drift_spearman": 0.0018071150730398734
+          }
+        ],
+        "4": [
+          {
+            "tau": 0.0,
+            "min_k": 0.0,
+            "mean_cos": 5.669095396648363e-05,
+            "teacher_call_fraction": 0.00029005096021504124,
+            "path_vs_drift_spearman": 0.002666474492724075
+          },
+          {
+            "tau": 0.0,
+            "min_k": 0.0,
+            "mean_cos": 1.8807559932471596e-05,
+            "teacher_call_fraction": 0.0010766235997932466,
+            "path_vs_drift_spearman": 0.0038360175015412705
+          },
+          {
+            "tau": 5.551115123125783e-17,
+            "min_k": 0.0,
+            "mean_cos": 7.909417778572126e-05,
+            "teacher_call_fraction": 0.00037976585159429227,
+            "path_vs_drift_spearman": 0.006574907476377631
+          },
+          {
+            "tau": 0.0,
+            "min_k": 0.0,
+            "mean_cos": 0.0001221072047068899,
+            "teacher_call_fraction": 0.0009223032711924971,
+            "path_vs_drift_spearman": 0.00555030665026074
+          },
+          {
+            "tau": 0.0,
+            "min_k": 0.0,
+            "mean_cos": 0.00019263407561913618,
+            "teacher_call_fraction": 0.0006826793185334847,
+            "path_vs_drift_spearman": 0.008294874610097319
+          },
+          {
+            "tau": 2.220446049250313e-16,
+            "min_k": 0.0,
+            "mean_cos": 0.0003164886756377556,
+            "teacher_call_fraction": 0.000540786809727557,
+            "path_vs_drift_spearman": 0.0018166829100129671
+          }
+        ],
+        "8": [
+          {
+            "tau": 0.0,
+            "min_k": 0.0,
+            "mean_cos": 9.555676920337576e-05,
+            "teacher_call_fraction": 0.0,
+            "path_vs_drift_spearman": 0.0014583044041350654
+          },
+          {
+            "tau": 0.0,
+            "min_k": 0.0,
+            "mean_cos": 0.00010073820353755729,
+            "teacher_call_fraction": 0.0001461719444313368,
+            "path_vs_drift_spearman": 0.0025117768447795483
+          },
+          {
+            "tau": 5.551115123125783e-17,
+            "min_k": 0.0,
+            "mean_cos": 7.816225040020131e-05,
+            "teacher_call_fraction": 0.0004385158332939842,
+            "path_vs_drift_spearman": 0.0027102186935326206
+          },
+          {
+            "tau": 0.0,
+            "min_k": 0.0,
+            "mean_cos": 9.957544419210516e-05,
+            "teacher_call_fraction": 0.00044904773118819154,
+            "path_vs_drift_spearman": 0.0024277138481714118
+          },
+          {
+            "tau": 0.0,
+            "min_k": 0.0,
+            "mean_cos": 9.814522341802817e-05,
+            "teacher_call_fraction": 0.0005881037042243378,
+            "path_vs_drift_spearman": 0.005861834433657887
+          },
+          {
+            "tau": 2.220446049250313e-16,
+            "min_k": 0.0,
+            "mean_cos": 0.00037529865312405764,
+            "teacher_call_fraction": 0.0005063544687923888,
+            "path_vs_drift_spearman": 0.003091234534132427
+          }
+        ]
+      },
+      "fixed": [
+        {
+          "reencode_every": 0.0,
+          "mean_cos": 0.002799930422841557,
+          "pre_reset_cos": 0.002799930422841557,
+          "teacher_call_fraction": 0.0
+        },
+        {
+          "reencode_every": 0.0,
+          "mean_cos": 8.453917102216693e-05,
+          "pre_reset_cos": 0.0001741353936091141,
+          "teacher_call_fraction": 0.0
+        },
+        {
+          "reencode_every": 0.0,
+          "mean_cos": 0.0001943322953576129,
+          "pre_reset_cos": 0.0003537937202950188,
+          "teacher_call_fraction": 0.0
+        },
+        {
+          "reencode_every": 0.0,
+          "mean_cos": 0.00022912106996897792,
+          "pre_reset_cos": 0.00038335041940903454,
+          "teacher_call_fraction": 0.0
+        },
+        {
+          "reencode_every": 0.0,
+          "mean_cos": 0.00038801576648765077,
+          "pre_reset_cos": 0.0006214325404020483,
+          "teacher_call_fraction": 0.0
+        },
+        {
+          "reencode_every": 0.0,
+          "mean_cos": 0.00044070020368559896,
+          "pre_reset_cos": 0.0007435524871608776,
+          "teacher_call_fraction": 0.0
+        }
+      ]
+    }
+  },
+  "per_ckpt": [
+    {
+      "by_length": {
+        "32": {
+          "adaptive": [
+            {
+              "tau": 0.15,
+              "min_k": 0,
+              "mean_cos": 0.9863906450755894,
+              "teacher_call_fraction": 0.4072727272727273,
+              "path_vs_drift_spearman": -0.7549074676701613
+            },
+            {
+              "tau": 0.25,
+              "min_k": 0,
+              "mean_cos": 0.9822884513065219,
+              "teacher_call_fraction": 0.29666666666666663,
+              "path_vs_drift_spearman": -0.735841485008789
+            },
+            {
+              "tau": 0.4,
+              "min_k": 0,
+              "mean_cos": 0.9761777026206255,
+              "teacher_call_fraction": 0.20818181818181813,
+              "path_vs_drift_spearman": -0.7324135944911996
+            },
+            {
+              "tau": 0.6,
+              "min_k": 0,
+              "mean_cos": 0.9686190677434205,
+              "teacher_call_fraction": 0.15303030303030304,
+              "path_vs_drift_spearman": -0.7420096489734197
+            },
+            {
+              "tau": 0.9,
+              "min_k": 0,
+              "mean_cos": 0.9575347105041147,
+              "teacher_call_fraction": 0.11242424242424243,
+              "path_vs_drift_spearman": -0.7396274833277428
+            },
+            {
+              "tau": 1.4,
+              "min_k": 0,
+              "mean_cos": 0.9417990919388831,
+              "teacher_call_fraction": 0.08090909090909092,
+              "path_vs_drift_spearman": -0.7414301232681049
+            }
+          ],
+          "by_min_k": {
+            "0": [
+              {
+                "tau": 0.15,
+                "min_k": 0,
+                "mean_cos": 0.9863906450755894,
+                "teacher_call_fraction": 0.4072727272727273,
+                "path_vs_drift_spearman": -0.7549074676701613
+              },
+              {
+                "tau": 0.25,
+                "min_k": 0,
+                "mean_cos": 0.9822884513065219,
+                "teacher_call_fraction": 0.29666666666666663,
+                "path_vs_drift_spearman": -0.735841485008789
+              },
+              {
+                "tau": 0.4,
+                "min_k": 0,
+                "mean_cos": 0.9761777026206255,
+                "teacher_call_fraction": 0.20818181818181813,
+                "path_vs_drift_spearman": -0.7324135944911996
+              },
+              {
+                "tau": 0.6,
+                "min_k": 0,
+                "mean_cos": 0.9686190677434205,
+                "teacher_call_fraction": 0.15303030303030304,
+                "path_vs_drift_spearman": -0.7420096489734197
+              },
+              {
+                "tau": 0.9,
+                "min_k": 0,
+                "mean_cos": 0.9575347105041147,
+                "teacher_call_fraction": 0.11242424242424243,
+                "path_vs_drift_spearman": -0.7396274833277428
+              },
+              {
+                "tau": 1.4,
+                "min_k": 0,
+                "mean_cos": 0.9417990919388831,
+                "teacher_call_fraction": 0.08090909090909092,
+                "path_vs_drift_spearman": -0.7414301232681049
+              }
+            ],
+            "4": [
+              {
+                "tau": 0.15,
+                "min_k": 4,
+                "mean_cos": 0.9779457050003111,
+                "teacher_call_fraction": 0.2621212121212121,
+                "path_vs_drift_spearman": -0.7984032730970022
+              },
+              {
+                "tau": 0.25,
+                "min_k": 4,
+                "mean_cos": 0.9774056296050548,
+                "teacher_call_fraction": 0.23454545454545447,
+                "path_vs_drift_spearman": -0.7881626871708394
+              },
+              {
+                "tau": 0.4,
+                "min_k": 4,
+                "mean_cos": 0.9742731218412518,
+                "teacher_call_fraction": 0.1939393939393939,
+                "path_vs_drift_spearman": -0.7534541181748958
+              },
+              {
+                "tau": 0.6,
+                "min_k": 4,
+                "mean_cos": 0.9678159528039396,
+                "teacher_call_fraction": 0.15060606060606063,
+                "path_vs_drift_spearman": -0.7513138564825471
+              },
+              {
+                "tau": 0.9,
+                "min_k": 4,
+                "mean_cos": 0.9571211503259838,
+                "teacher_call_fraction": 0.11151515151515153,
+                "path_vs_drift_spearman": -0.7376092607788374
+              },
+              {
+                "tau": 1.4,
+                "min_k": 4,
+                "mean_cos": 0.9417547955363988,
+                "teacher_call_fraction": 0.08090909090909092,
+                "path_vs_drift_spearman": -0.7414110473385024
+              }
+            ],
+            "8": [
+              {
+                "tau": 0.15,
+                "min_k": 8,
+                "mean_cos": 0.9623982445523143,
+                "teacher_call_fraction": 0.15151515151515157,
+                "path_vs_drift_spearman": -0.7872062314886948
+              },
+              {
+                "tau": 0.25,
+                "min_k": 8,
+                "mean_cos": 0.9623944785632194,
+                "teacher_call_fraction": 0.15060606060606066,
+                "path_vs_drift_spearman": -0.7871542289811705
+              },
+              {
+                "tau": 0.4,
+                "min_k": 8,
+                "mean_cos": 0.9625204842537641,
+                "teacher_call_fraction": 0.14242424242424245,
+                "path_vs_drift_spearman": -0.7934075000507949
+              },
+              {
+                "tau": 0.6,
+                "min_k": 8,
+                "mean_cos": 0.9605455694161356,
+                "teacher_call_fraction": 0.1239393939393939,
+                "path_vs_drift_spearman": -0.7886561746570933
+              },
+              {
+                "tau": 0.9,
+                "min_k": 8,
+                "mean_cos": 0.9536348108015954,
+                "teacher_call_fraction": 0.10545454545454545,
+                "path_vs_drift_spearman": -0.7613683347630337
+              },
+              {
+                "tau": 1.4,
+                "min_k": 8,
+                "mean_cos": 0.94119015770033,
+                "teacher_call_fraction": 0.0803030303030303,
+                "path_vs_drift_spearman": -0.749174273379524
+              }
+            ]
+          },
+          "fixed": [
+            {
+              "reencode_every": 0,
+              "mean_cos": 0.8803023571893572,
+              "pre_reset_cos": 0.8803023571893572,
+              "teacher_call_fraction": 0.030303030303030293
+            },
+            {
+              "reencode_every": 8,
+              "mean_cos": 0.9652448161372117,
+              "pre_reset_cos": 0.946996988505125,
+              "teacher_call_fraction": 0.15151515151515157
+            },
+            {
+              "reencode_every": 12,
+              "mean_cos": 0.950775087972482,
+              "pre_reset_cos": 0.9131400465965271,
+              "teacher_call_fraction": 0.09090909090909095
+            },
+            {
+              "reencode_every": 16,
+              "mean_cos": 0.9334609645605088,
+              "pre_reset_cos": 0.9016794088482857,
+              "teacher_call_fraction": 0.09090909090909095
+            },
+            {
+              "reencode_every": 24,
+              "mean_cos": 0.9159128941643622,
+              "pre_reset_cos": 0.8581362813711166,
+              "teacher_call_fraction": 0.06060606060606059
+            },
+            {
+              "reencode_every": 32,
+              "mean_cos": 0.8816657030774699,
+              "pre_reset_cos": 0.8408268284797669,
+              "teacher_call_fraction": 0.06060606060606059
+            }
+          ]
+        },
+        "64": {
+          "adaptive": [
+            {
+              "tau": 0.15,
+              "min_k": 0,
+              "mean_cos": 0.9900076227635145,
+              "teacher_call_fraction": 0.3473846153846154,
+              "path_vs_drift_spearman": -0.7327231683817775
+            },
+            {
+              "tau": 0.25,
+              "min_k": 0,
+              "mean_cos": 0.9868417950253934,
+              "teacher_call_fraction": 0.24430769230769228,
+              "path_vs_drift_spearman": -0.7258059745614949
+            },
+            {
+              "tau": 0.4,
+              "min_k": 0,
+              "mean_cos": 0.9815988955181092,
+              "teacher_call_fraction": 0.1672307692307692,
+              "path_vs_drift_spearman": -0.7216482971902928
+            },
+            {
+              "tau": 0.6,
+              "min_k": 0,
+              "mean_cos": 0.9753874889574945,
+              "teacher_call_fraction": 0.12215384615384614,
+              "path_vs_drift_spearman": -0.7231251141734939
+            },
+            {
+              "tau": 0.9,
+              "min_k": 0,
+              "mean_cos": 0.9663287994917482,
+              "teacher_call_fraction": 0.08753846153846155,
+              "path_vs_drift_spearman": -0.7368580091841764
+            },
+            {
+              "tau": 1.4,
+              "min_k": 0,
+              "mean_cos": 0.953039396526292,
+              "teacher_call_fraction": 0.06092307692307692,
+              "path_vs_drift_spearman": -0.7387654870877353
+            }
+          ],
+          "by_min_k": {
+            "0": [
+              {
+                "tau": 0.15,
+                "min_k": 0,
+                "mean_cos": 0.9900076227635145,
+                "teacher_call_fraction": 0.3473846153846154,
+                "path_vs_drift_spearman": -0.7327231683817775
+              },
+              {
+                "tau": 0.25,
+                "min_k": 0,
+                "mean_cos": 0.9868417950253934,
+                "teacher_call_fraction": 0.24430769230769228,
+                "path_vs_drift_spearman": -0.7258059745614949
+              },
+              {
+                "tau": 0.4,
+                "min_k": 0,
+                "mean_cos": 0.9815988955181092,
+                "teacher_call_fraction": 0.1672307692307692,
+                "path_vs_drift_spearman": -0.7216482971902928
+              },
+              {
+                "tau": 0.6,
+                "min_k": 0,
+                "mean_cos": 0.9753874889574945,
+                "teacher_call_fraction": 0.12215384615384614,
+                "path_vs_drift_spearman": -0.7231251141734939
+              },
+              {
+                "tau": 0.9,
+                "min_k": 0,
+                "mean_cos": 0.9663287994917482,
+                "teacher_call_fraction": 0.08753846153846155,
+                "path_vs_drift_spearman": -0.7368580091841764
+              },
+              {
+                "tau": 1.4,
+                "min_k": 0,
+                "mean_cos": 0.953039396526292,
+                "teacher_call_fraction": 0.06092307692307692,
+                "path_vs_drift_spearman": -0.7387654870877353
+              }
+            ],
+            "4": [
+              {
+                "tau": 0.15,
+                "min_k": 4,
+                "mean_cos": 0.984880935586989,
+                "teacher_call_fraction": 0.244,
+                "path_vs_drift_spearman": -0.7997240665702161
+              },
+              {
+                "tau": 0.25,
+                "min_k": 4,
+                "mean_cos": 0.9839869338925928,
+                "teacher_call_fraction": 0.20723076923076922,
+                "path_vs_drift_spearman": -0.7772340965190813
+              },
+              {
+                "tau": 0.4,
+                "min_k": 4,
+                "mean_cos": 0.9806533026974649,
+                "teacher_call_fraction": 0.16030769230769232,
+                "path_vs_drift_spearman": -0.7435143627915908
+              },
+              {
+                "tau": 0.6,
+                "min_k": 4,
+                "mean_cos": 0.9750558017101139,
+                "teacher_call_fraction": 0.12015384615384615,
+                "path_vs_drift_spearman": -0.7310419742390344
+              },
+              {
+                "tau": 0.9,
+                "min_k": 4,
+                "mean_cos": 0.9660923724994064,
+                "teacher_call_fraction": 0.08661538461538461,
+                "path_vs_drift_spearman": -0.7348889610229722
+              },
+              {
+                "tau": 1.4,
+                "min_k": 4,
+                "mean_cos": 0.9530172483250499,
+                "teacher_call_fraction": 0.06092307692307692,
+                "path_vs_drift_spearman": -0.7387527656289877
+              }
+            ],
+            "8": [
+              {
+                "tau": 0.15,
+                "min_k": 8,
+                "mean_cos": 0.9744756130967289,
+                "teacher_call_fraction": 0.1384615384615384,
+                "path_vs_drift_spearman": -0.8065263502753443
+              },
+              {
+                "tau": 0.25,
+                "min_k": 8,
+                "mean_cos": 0.9744396182708442,
+                "teacher_call_fraction": 0.13461538461538458,
+                "path_vs_drift_spearman": -0.8062450878216726
+              },
+              {
+                "tau": 0.4,
+                "min_k": 8,
+                "mean_cos": 0.9738724763412029,
+                "teacher_call_fraction": 0.12261538461538461,
+                "path_vs_drift_spearman": -0.79276146111956
+              },
+              {
+                "tau": 0.6,
+                "min_k": 8,
+                "mean_cos": 0.9710826062597334,
+                "teacher_call_fraction": 0.10446153846153847,
+                "path_vs_drift_spearman": -0.7753497331736958
+              },
+              {
+                "tau": 0.9,
+                "min_k": 8,
+                "mean_cos": 0.9646144129429013,
+                "teacher_call_fraction": 0.08199999999999999,
+                "path_vs_drift_spearman": -0.7553186688762302
+              },
+              {
+                "tau": 1.4,
+                "min_k": 8,
+                "mean_cos": 0.9527985278796405,
+                "teacher_call_fraction": 0.060307692307692305,
+                "path_vs_drift_spearman": -0.7466509778744721
+              }
+            ]
+          },
+          "fixed": [
+            {
+              "reencode_every": 0,
+              "mean_cos": 0.8492199202161282,
+              "pre_reset_cos": 0.8492199202161282,
+              "teacher_call_fraction": 0.015384615384615384
+            },
+            {
+              "reencode_every": 8,
+              "mean_cos": 0.9764371832992349,
+              "pre_reset_cos": 0.9637091392278672,
+              "teacher_call_fraction": 0.1384615384615384
+            },
+            {
+              "reencode_every": 12,
+              "mean_cos": 0.9660028267209814,
+              "pre_reset_cos": 0.9449441838264466,
+              "teacher_call_fraction": 0.0923076923076923
+            },
+            {
+              "reencode_every": 16,
+              "mean_cos": 0.955162367006143,
+              "pre_reset_cos": 0.9315999235212803,
+              "teacher_call_fraction": 0.0769230769230769
+            },
+            {
+              "reencode_every": 24,
+              "mean_cos": 0.9389795438801091,
+              "pre_reset_cos": 0.89416144490242,
+              "teacher_call_fraction": 0.04615384615384615
+            },
+            {
+              "reencode_every": 32,
+              "mean_cos": 0.9199708275352755,
+              "pre_reset_cos": 0.8850287967920303,
+              "teacher_call_fraction": 0.04615384615384615
+            }
+          ]
+        },
+        "128": {
+          "adaptive": [
+            {
+              "tau": 0.15,
+              "min_k": 0,
+              "mean_cos": 0.9928950513573364,
+              "teacher_call_fraction": 0.3143410852713178,
+              "path_vs_drift_spearman": -0.738161670828132
+            },
+            {
+              "tau": 0.25,
+              "min_k": 0,
+              "mean_cos": 0.99052188903559,
+              "teacher_call_fraction": 0.21527131782945738,
+              "path_vs_drift_spearman": -0.7399666094917492
+            },
+            {
+              "tau": 0.4,
+              "min_k": 0,
+              "mean_cos": 0.9867461241222918,
+              "teacher_call_fraction": 0.14418604651162792,
+              "path_vs_drift_spearman": -0.7426022311807624
+            },
+            {
+              "tau": 0.6,
+              "min_k": 0,
+              "mean_cos": 0.9818161095073447,
+              "teacher_call_fraction": 0.10224806201550388,
+              "path_vs_drift_spearman": -0.7442547857167787
+            },
+            {
+              "tau": 0.9,
+              "min_k": 0,
+              "mean_cos": 0.9744589383760467,
+              "teacher_call_fraction": 0.0713953488372093,
+              "path_vs_drift_spearman": -0.7522650930768078
+            },
+            {
+              "tau": 1.4,
+              "min_k": 0,
+              "mean_cos": 0.9628464763285592,
+              "teacher_call_fraction": 0.04806201550387597,
+              "path_vs_drift_spearman": -0.760269907601452
+            }
+          ],
+          "by_min_k": {
+            "0": [
+              {
+                "tau": 0.15,
+                "min_k": 0,
+                "mean_cos": 0.9928950513573364,
+                "teacher_call_fraction": 0.3143410852713178,
+                "path_vs_drift_spearman": -0.738161670828132
+              },
+              {
+                "tau": 0.25,
+                "min_k": 0,
+                "mean_cos": 0.99052188903559,
+                "teacher_call_fraction": 0.21527131782945738,
+                "path_vs_drift_spearman": -0.7399666094917492
+              },
+              {
+                "tau": 0.4,
+                "min_k": 0,
+                "mean_cos": 0.9867461241222918,
+                "teacher_call_fraction": 0.14418604651162792,
+                "path_vs_drift_spearman": -0.7426022311807624
+              },
+              {
+                "tau": 0.6,
+                "min_k": 0,
+                "mean_cos": 0.9818161095073447,
+                "teacher_call_fraction": 0.10224806201550388,
+                "path_vs_drift_spearman": -0.7442547857167787
+              },
+              {
+                "tau": 0.9,
+                "min_k": 0,
+                "mean_cos": 0.9744589383760467,
+                "teacher_call_fraction": 0.0713953488372093,
+                "path_vs_drift_spearman": -0.7522650930768078
+              },
+              {
+                "tau": 1.4,
+                "min_k": 0,
+                "mean_cos": 0.9628464763285592,
+                "teacher_call_fraction": 0.04806201550387597,
+                "path_vs_drift_spearman": -0.760269907601452
+              }
+            ],
+            "4": [
+              {
+                "tau": 0.15,
+                "min_k": 4,
+                "mean_cos": 0.9897140993084759,
+                "teacher_call_fraction": 0.23503875968992244,
+                "path_vs_drift_spearman": -0.8143244206837473
+              },
+              {
+                "tau": 0.25,
+                "min_k": 4,
+                "mean_cos": 0.9888406123779714,
+                "teacher_call_fraction": 0.19240310077519374,
+                "path_vs_drift_spearman": -0.7804758659277348
+              },
+              {
+                "tau": 0.4,
+                "min_k": 4,
+                "mean_cos": 0.9861977548152209,
+                "teacher_call_fraction": 0.1402325581395349,
+                "path_vs_drift_spearman": -0.7561432444983925
+              },
+              {
+                "tau": 0.6,
+                "min_k": 4,
+                "mean_cos": 0.9816155539127067,
+                "teacher_call_fraction": 0.10155038759689923,
+                "path_vs_drift_spearman": -0.7493506744342687
+              },
+              {
+                "tau": 0.9,
+                "min_k": 4,
+                "mean_cos": 0.9743326440174133,
+                "teacher_call_fraction": 0.07108527131782946,
+                "path_vs_drift_spearman": -0.7517420908940453
+              },
+              {
+                "tau": 1.4,
+                "min_k": 4,
+                "mean_cos": 0.9628354022279382,
+                "teacher_call_fraction": 0.04806201550387597,
+                "path_vs_drift_spearman": -0.7602645383310939
+              }
+            ],
+            "8": [
+              {
+                "tau": 0.15,
+                "min_k": 8,
+                "mean_cos": 0.9827106130681932,
+                "teacher_call_fraction": 0.13178294573643412,
+                "path_vs_drift_spearman": -0.8324175443909244
+              },
+              {
+                "tau": 0.25,
+                "min_k": 8,
+                "mean_cos": 0.9826956623326987,
+                "teacher_call_fraction": 0.12837209302325583,
+                "path_vs_drift_spearman": -0.8312060981072771
+              },
+              {
+                "tau": 0.4,
+                "min_k": 8,
+                "mean_cos": 0.9820802490785718,
+                "teacher_call_fraction": 0.11441860465116278,
+                "path_vs_drift_spearman": -0.8052888560735768
+              },
+              {
+                "tau": 0.6,
+                "min_k": 8,
+                "mean_cos": 0.9794592832075432,
+                "teacher_call_fraction": 0.09302325581395349,
+                "path_vs_drift_spearman": -0.7807091017784445
+              },
+              {
+                "tau": 0.9,
+                "min_k": 8,
+                "mean_cos": 0.9734975896170363,
+                "teacher_call_fraction": 0.06914728682170543,
+                "path_vs_drift_spearman": -0.7643629664741547
+              },
+              {
+                "tau": 1.4,
+                "min_k": 8,
+                "mean_cos": 0.9628518261760474,
+                "teacher_call_fraction": 0.04767441860465116,
+                "path_vs_drift_spearman": -0.7658474511526467
+              }
+            ]
+          },
+          "fixed": [
+            {
+              "reencode_every": 0,
+              "mean_cos": 0.8112494900869206,
+              "pre_reset_cos": 0.8112494900869206,
+              "teacher_call_fraction": 0.007751937984496125
+            },
+            {
+              "reencode_every": 8,
+              "mean_cos": 0.9841378078183957,
+              "pre_reset_cos": 0.9751033276319504,
+              "teacher_call_fraction": 0.13178294573643412
+            },
+            {
+              "reencode_every": 12,
+              "mean_cos": 0.9771142376428944,
+              "pre_reset_cos": 0.9622016542553904,
+              "teacher_call_fraction": 0.08527131782945739
+            },
+            {
+              "reencode_every": 16,
+              "mean_cos": 0.9699824379434189,
+              "pre_reset_cos": 0.9526333570480346,
+              "teacher_call_fraction": 0.06976744186046513
+            },
+            {
+              "reencode_every": 24,
+              "mean_cos": 0.9582499414197798,
+              "pre_reset_cos": 0.9323321955204009,
+              "teacher_call_fraction": 0.04651162790697674
+            },
+            {
+              "reencode_every": 32,
+              "mean_cos": 0.9461738631225403,
+              "pre_reset_cos": 0.917811024338007,
+              "teacher_call_fraction": 0.038759689922480633
+            }
+          ]
+        }
+      }
+    },
+    {
+      "by_length": {
+        "32": {
+          "adaptive": [
+            {
+              "tau": 0.15,
+              "min_k": 0,
+              "mean_cos": 0.9861675769276917,
+              "teacher_call_fraction": 0.40424242424242424,
+              "path_vs_drift_spearman": -0.7518491863405199
+            },
+            {
+              "tau": 0.25,
+              "min_k": 0,
+              "mean_cos": 0.9819990394636988,
+              "teacher_call_fraction": 0.2912121212121212,
+              "path_vs_drift_spearman": -0.7328987042928873
+            },
+            {
+              "tau": 0.4,
+              "min_k": 0,
+              "mean_cos": 0.9753283878043294,
+              "teacher_call_fraction": 0.20545454545454545,
+              "path_vs_drift_spearman": -0.7155116752045505
+            },
+            {
+              "tau": 0.6,
+              "min_k": 0,
+              "mean_cos": 0.9687010367028415,
+              "teacher_call_fraction": 0.15000000000000002,
+              "path_vs_drift_spearman": -0.7432377209933249
+            },
+            {
+              "tau": 0.9,
+              "min_k": 0,
+              "mean_cos": 0.9567422680556774,
+              "teacher_call_fraction": 0.11030303030303029,
+              "path_vs_drift_spearman": -0.7128628126133836
+            },
+            {
+              "tau": 1.4,
+              "min_k": 0,
+              "mean_cos": 0.9413020799867808,
+              "teacher_call_fraction": 0.0796969696969697,
+              "path_vs_drift_spearman": -0.7328385185998624
+            }
+          ],
+          "by_min_k": {
+            "0": [
+              {
+                "tau": 0.15,
+                "min_k": 0,
+                "mean_cos": 0.9861675769276917,
+                "teacher_call_fraction": 0.40424242424242424,
+                "path_vs_drift_spearman": -0.7518491863405199
+              },
+              {
+                "tau": 0.25,
+                "min_k": 0,
+                "mean_cos": 0.9819990394636988,
+                "teacher_call_fraction": 0.2912121212121212,
+                "path_vs_drift_spearman": -0.7328987042928873
+              },
+              {
+                "tau": 0.4,
+                "min_k": 0,
+                "mean_cos": 0.9753283878043294,
+                "teacher_call_fraction": 0.20545454545454545,
+                "path_vs_drift_spearman": -0.7155116752045505
+              },
+              {
+                "tau": 0.6,
+                "min_k": 0,
+                "mean_cos": 0.9687010367028415,
+                "teacher_call_fraction": 0.15000000000000002,
+                "path_vs_drift_spearman": -0.7432377209933249
+              },
+              {
+                "tau": 0.9,
+                "min_k": 0,
+                "mean_cos": 0.9567422680556774,
+                "teacher_call_fraction": 0.11030303030303029,
+                "path_vs_drift_spearman": -0.7128628126133836
+              },
+              {
+                "tau": 1.4,
+                "min_k": 0,
+                "mean_cos": 0.9413020799867808,
+                "teacher_call_fraction": 0.0796969696969697,
+                "path_vs_drift_spearman": -0.7328385185998624
+              }
+            ],
+            "4": [
+              {
+                "tau": 0.15,
+                "min_k": 4,
+                "mean_cos": 0.9780805972963571,
+                "teacher_call_fraction": 0.26060606060606056,
+                "path_vs_drift_spearman": -0.7918045337113916
+              },
+              {
+                "tau": 0.25,
+                "min_k": 4,
+                "mean_cos": 0.9772794763371349,
+                "teacher_call_fraction": 0.23303030303030298,
+                "path_vs_drift_spearman": -0.776100988733099
+              },
+              {
+                "tau": 0.4,
+                "min_k": 4,
+                "mean_cos": 0.9737733876146376,
+                "teacher_call_fraction": 0.19181818181818183,
+                "path_vs_drift_spearman": -0.7383283135685863
+              },
+              {
+                "tau": 0.6,
+                "min_k": 4,
+                "mean_cos": 0.9678746749833226,
+                "teacher_call_fraction": 0.14818181818181822,
+                "path_vs_drift_spearman": -0.753223538883454
+              },
+              {
+                "tau": 0.9,
+                "min_k": 4,
+                "mean_cos": 0.9564803312718868,
+                "teacher_call_fraction": 0.10939393939393939,
+                "path_vs_drift_spearman": -0.713436183523478
+              },
+              {
+                "tau": 1.4,
+                "min_k": 4,
+                "mean_cos": 0.9412543274648487,
+                "teacher_call_fraction": 0.0796969696969697,
+                "path_vs_drift_spearman": -0.7328133917663492
+              }
+            ],
+            "8": [
+              {
+                "tau": 0.15,
+                "min_k": 8,
+                "mean_cos": 0.9627670768834651,
+                "teacher_call_fraction": 0.15151515151515157,
+                "path_vs_drift_spearman": -0.7807384087145511
+              },
+              {
+                "tau": 0.25,
+                "min_k": 8,
+                "mean_cos": 0.9627639971487224,
+                "teacher_call_fraction": 0.15030303030303035,
+                "path_vs_drift_spearman": -0.780667310868207
+              },
+              {
+                "tau": 0.4,
+                "min_k": 8,
+                "mean_cos": 0.9628891492635012,
+                "teacher_call_fraction": 0.14121212121212123,
+                "path_vs_drift_spearman": -0.7876311826575602
+              },
+              {
+                "tau": 0.6,
+                "min_k": 8,
+                "mean_cos": 0.9610927101783454,
+                "teacher_call_fraction": 0.1227272727272727,
+                "path_vs_drift_spearman": -0.7847213024166051
+              },
+              {
+                "tau": 0.9,
+                "min_k": 8,
+                "mean_cos": 0.953126119747758,
+                "teacher_call_fraction": 0.10393939393939393,
+                "path_vs_drift_spearman": -0.7392160036665085
+              },
+              {
+                "tau": 1.4,
+                "min_k": 8,
+                "mean_cos": 0.9405230106599629,
+                "teacher_call_fraction": 0.07909090909090909,
+                "path_vs_drift_spearman": -0.7380861803071378
+              }
+            ]
+          },
+          "fixed": [
+            {
+              "reencode_every": 0,
+              "mean_cos": 0.8833395780064166,
+              "pre_reset_cos": 0.8833395780064166,
+              "teacher_call_fraction": 0.030303030303030293
+            },
+            {
+              "reencode_every": 8,
+              "mean_cos": 0.9655566637218,
+              "pre_reset_cos": 0.9478391130268574,
+              "teacher_call_fraction": 0.15151515151515157
+            },
+            {
+              "reencode_every": 12,
+              "mean_cos": 0.9517650938431421,
+              "pre_reset_cos": 0.9154400962591172,
+              "teacher_call_fraction": 0.09090909090909095
+            },
+            {
+              "reencode_every": 16,
+              "mean_cos": 0.9344988890488943,
+              "pre_reset_cos": 0.9034479224681854,
+              "teacher_call_fraction": 0.09090909090909095
+            },
+            {
+              "reencode_every": 24,
+              "mean_cos": 0.9179436936686115,
+              "pre_reset_cos": 0.861643814444542,
+              "teacher_call_fraction": 0.06060606060606059
+            },
+            {
+              "reencode_every": 32,
+              "mean_cos": 0.8846470196785466,
+              "pre_reset_cos": 0.8449952864646911,
+              "teacher_call_fraction": 0.06060606060606059
+            }
+          ]
+        },
+        "64": {
+          "adaptive": [
+            {
+              "tau": 0.15,
+              "min_k": 0,
+              "mean_cos": 0.9898988875281066,
+              "teacher_call_fraction": 0.34323076923076923,
+              "path_vs_drift_spearman": -0.7236187802162155
+            },
+            {
+              "tau": 0.25,
+              "min_k": 0,
+              "mean_cos": 0.9863905443437397,
+              "teacher_call_fraction": 0.23907692307692305,
+              "path_vs_drift_spearman": -0.7124804359898425
+            },
+            {
+              "tau": 0.4,
+              "min_k": 0,
+              "mean_cos": 0.9813380302023142,
+              "teacher_call_fraction": 0.16599999999999998,
+              "path_vs_drift_spearman": -0.7106750391408733
+            },
+            {
+              "tau": 0.6,
+              "min_k": 0,
+              "mean_cos": 0.975309473220259,
+              "teacher_call_fraction": 0.11876923076923075,
+              "path_vs_drift_spearman": -0.7261150437231952
+            },
+            {
+              "tau": 0.9,
+              "min_k": 0,
+              "mean_cos": 0.9653591066971421,
+              "teacher_call_fraction": 0.08507692307692306,
+              "path_vs_drift_spearman": -0.7040182553637314
+            },
+            {
+              "tau": 1.4,
+              "min_k": 0,
+              "mean_cos": 0.9528721785545349,
+              "teacher_call_fraction": 0.05953846153846154,
+              "path_vs_drift_spearman": -0.7361906156918115
+            }
+          ],
+          "by_min_k": {
+            "0": [
+              {
+                "tau": 0.15,
+                "min_k": 0,
+                "mean_cos": 0.9898988875281066,
+                "teacher_call_fraction": 0.34323076923076923,
+                "path_vs_drift_spearman": -0.7236187802162155
+              },
+              {
+                "tau": 0.25,
+                "min_k": 0,
+                "mean_cos": 0.9863905443437397,
+                "teacher_call_fraction": 0.23907692307692305,
+                "path_vs_drift_spearman": -0.7124804359898425
+              },
+              {
+                "tau": 0.4,
+                "min_k": 0,
+                "mean_cos": 0.9813380302023142,
+                "teacher_call_fraction": 0.16599999999999998,
+                "path_vs_drift_spearman": -0.7106750391408733
+              },
+              {
+                "tau": 0.6,
+                "min_k": 0,
+                "mean_cos": 0.975309473220259,
+                "teacher_call_fraction": 0.11876923076923075,
+                "path_vs_drift_spearman": -0.7261150437231952
+              },
+              {
+                "tau": 0.9,
+                "min_k": 0,
+                "mean_cos": 0.9653591066971421,
+                "teacher_call_fraction": 0.08507692307692306,
+                "path_vs_drift_spearman": -0.7040182553637314
+              },
+              {
+                "tau": 1.4,
+                "min_k": 0,
+                "mean_cos": 0.9528721785545349,
+                "teacher_call_fraction": 0.05953846153846154,
+                "path_vs_drift_spearman": -0.7361906156918115
+              }
+            ],
+            "4": [
+              {
+                "tau": 0.15,
+                "min_k": 4,
+                "mean_cos": 0.9850200300570577,
+                "teacher_call_fraction": 0.2426153846153846,
+                "path_vs_drift_spearman": -0.7933338096002825
+              },
+              {
+                "tau": 0.25,
+                "min_k": 4,
+                "mean_cos": 0.9838596123084425,
+                "teacher_call_fraction": 0.20538461538461536,
+                "path_vs_drift_spearman": -0.7590027472874222
+              },
+              {
+                "tau": 0.4,
+                "min_k": 4,
+                "mean_cos": 0.9804711424466223,
+                "teacher_call_fraction": 0.1583076923076923,
+                "path_vs_drift_spearman": -0.7282644070631988
+              },
+              {
+                "tau": 0.6,
+                "min_k": 4,
+                "mean_cos": 0.9749163118284195,
+                "teacher_call_fraction": 0.11784615384615384,
+                "path_vs_drift_spearman": -0.734477594998041
+              },
+              {
+                "tau": 0.9,
+                "min_k": 4,
+                "mean_cos": 0.9652432911004871,
+                "teacher_call_fraction": 0.08476923076923075,
+                "path_vs_drift_spearman": -0.7050300734042904
+              },
+              {
+                "tau": 1.4,
+                "min_k": 4,
+                "mean_cos": 0.9528483022935689,
+                "teacher_call_fraction": 0.05953846153846154,
+                "path_vs_drift_spearman": -0.7361627866353425
+              }
+            ],
+            "8": [
+              {
+                "tau": 0.15,
+                "min_k": 8,
+                "mean_cos": 0.9748174726683646,
+                "teacher_call_fraction": 0.1384615384615384,
+                "path_vs_drift_spearman": -0.8034245393425168
+              },
+              {
+                "tau": 0.25,
+                "min_k": 8,
+                "mean_cos": 0.9747766473516822,
+                "teacher_call_fraction": 0.1338461538461538,
+                "path_vs_drift_spearman": -0.8021676027345839
+              },
+              {
+                "tau": 0.4,
+                "min_k": 8,
+                "mean_cos": 0.9742084484640509,
+                "teacher_call_fraction": 0.12169230769230768,
+                "path_vs_drift_spearman": -0.7848649546598634
+              },
+              {
+                "tau": 0.6,
+                "min_k": 8,
+                "mean_cos": 0.9712540991511196,
+                "teacher_call_fraction": 0.10415384615384615,
+                "path_vs_drift_spearman": -0.7678017354717875
+              },
+              {
+                "tau": 0.9,
+                "min_k": 8,
+                "mean_cos": 0.9638949286285787,
+                "teacher_call_fraction": 0.08184615384615385,
+                "path_vs_drift_spearman": -0.7310897947756976
+              },
+              {
+                "tau": 1.4,
+                "min_k": 8,
+                "mean_cos": 0.9525014948938042,
+                "teacher_call_fraction": 0.058769230769230775,
+                "path_vs_drift_spearman": -0.7423392553546733
+              }
+            ]
+          },
+          "fixed": [
+            {
+              "reencode_every": 0,
+              "mean_cos": 0.8539088990259915,
+              "pre_reset_cos": 0.8539088990259915,
+              "teacher_call_fraction": 0.015384615384615384
+            },
+            {
+              "reencode_every": 8,
+              "mean_cos": 0.9767310817752566,
+              "pre_reset_cos": 0.9643673150986433,
+              "teacher_call_fraction": 0.1384615384615384
+            },
+            {
+              "reencode_every": 12,
+              "mean_cos": 0.966720620535188,
+              "pre_reset_cos": 0.9462670443058013,
+              "teacher_call_fraction": 0.0923076923076923
+            },
+            {
+              "reencode_every": 16,
+              "mean_cos": 0.9560504035949706,
+              "pre_reset_cos": 0.9330522328615188,
+              "teacher_call_fraction": 0.0769230769230769
+            },
+            {
+              "reencode_every": 24,
+              "mean_cos": 0.9403832942247391,
+              "pre_reset_cos": 0.8962064972519874,
+              "teacher_call_fraction": 0.04615384615384615
+            },
+            {
+              "reencode_every": 32,
+              "mean_cos": 0.9218614038152079,
+              "pre_reset_cos": 0.8880463081598282,
+              "teacher_call_fraction": 0.04615384615384615
+            }
+          ]
+        },
+        "128": {
+          "adaptive": [
+            {
+              "tau": 0.15,
+              "min_k": 0,
+              "mean_cos": 0.9928455079253763,
+              "teacher_call_fraction": 0.31085271317829455,
+              "path_vs_drift_spearman": -0.7270978818420007
+            },
+            {
+              "tau": 0.25,
+              "min_k": 0,
+              "mean_cos": 0.9903604037500918,
+              "teacher_call_fraction": 0.2123255813953488,
+              "path_vs_drift_spearman": -0.7321779750774995
+            },
+            {
+              "tau": 0.4,
+              "min_k": 0,
+              "mean_cos": 0.9865156747726723,
+              "teacher_call_fraction": 0.14317829457364342,
+              "path_vs_drift_spearman": -0.7310446414486709
+            },
+            {
+              "tau": 0.6,
+              "min_k": 0,
+              "mean_cos": 0.9817706936225296,
+              "teacher_call_fraction": 0.09968992248062016,
+              "path_vs_drift_spearman": -0.7462660314987076
+            },
+            {
+              "tau": 0.9,
+              "min_k": 0,
+              "mean_cos": 0.9739043020410463,
+              "teacher_call_fraction": 0.07007751937984497,
+              "path_vs_drift_spearman": -0.7374817484160658
+            },
+            {
+              "tau": 1.4,
+              "min_k": 0,
+              "mean_cos": 0.9626314637577161,
+              "teacher_call_fraction": 0.04674418604651162,
+              "path_vs_drift_spearman": -0.7605196162198404
+            }
+          ],
+          "by_min_k": {
+            "0": [
+              {
+                "tau": 0.15,
+                "min_k": 0,
+                "mean_cos": 0.9928455079253763,
+                "teacher_call_fraction": 0.31085271317829455,
+                "path_vs_drift_spearman": -0.7270978818420007
+              },
+              {
+                "tau": 0.25,
+                "min_k": 0,
+                "mean_cos": 0.9903604037500918,
+                "teacher_call_fraction": 0.2123255813953488,
+                "path_vs_drift_spearman": -0.7321779750774995
+              },
+              {
+                "tau": 0.4,
+                "min_k": 0,
+                "mean_cos": 0.9865156747726723,
+                "teacher_call_fraction": 0.14317829457364342,
+                "path_vs_drift_spearman": -0.7310446414486709
+              },
+              {
+                "tau": 0.6,
+                "min_k": 0,
+                "mean_cos": 0.9817706936225296,
+                "teacher_call_fraction": 0.09968992248062016,
+                "path_vs_drift_spearman": -0.7462660314987076
+              },
+              {
+                "tau": 0.9,
+                "min_k": 0,
+                "mean_cos": 0.9739043020410463,
+                "teacher_call_fraction": 0.07007751937984497,
+                "path_vs_drift_spearman": -0.7374817484160658
+              },
+              {
+                "tau": 1.4,
+                "min_k": 0,
+                "mean_cos": 0.9626314637577161,
+                "teacher_call_fraction": 0.04674418604651162,
+                "path_vs_drift_spearman": -0.7605196162198404
+              }
+            ],
+            "4": [
+              {
+                "tau": 0.15,
+                "min_k": 4,
+                "mean_cos": 0.9898448177939281,
+                "teacher_call_fraction": 0.23434108527131778,
+                "path_vs_drift_spearman": -0.8084219978376813
+              },
+              {
+                "tau": 0.25,
+                "min_k": 4,
+                "mean_cos": 0.9888711270829663,
+                "teacher_call_fraction": 0.1897674418604651,
+                "path_vs_drift_spearman": -0.7711925002851152
+              },
+              {
+                "tau": 0.4,
+                "min_k": 4,
+                "mean_cos": 0.986012671450153,
+                "teacher_call_fraction": 0.13930232558139535,
+                "path_vs_drift_spearman": -0.7423776868183393
+              },
+              {
+                "tau": 0.6,
+                "min_k": 4,
+                "mean_cos": 0.9815375873167068,
+                "teacher_call_fraction": 0.09930232558139535,
+                "path_vs_drift_spearman": -0.7499723817037991
+              },
+              {
+                "tau": 0.9,
+                "min_k": 4,
+                "mean_cos": 0.9738672344991938,
+                "teacher_call_fraction": 0.06976744186046512,
+                "path_vs_drift_spearman": -0.738246941889674
+              },
+              {
+                "tau": 1.4,
+                "min_k": 4,
+                "mean_cos": 0.9626195256272331,
+                "teacher_call_fraction": 0.04674418604651162,
+                "path_vs_drift_spearman": -0.7604999391109538
+              }
+            ],
+            "8": [
+              {
+                "tau": 0.15,
+                "min_k": 8,
+                "mean_cos": 0.9829410458449275,
+                "teacher_call_fraction": 0.13178294573643412,
+                "path_vs_drift_spearman": -0.8299904583428779
+              },
+              {
+                "tau": 0.25,
+                "min_k": 8,
+                "mean_cos": 0.9829419950116426,
+                "teacher_call_fraction": 0.12806201550387597,
+                "path_vs_drift_spearman": -0.8269555397204478
+              },
+              {
+                "tau": 0.4,
+                "min_k": 8,
+                "mean_cos": 0.9822699239337817,
+                "teacher_call_fraction": 0.11348837209302325,
+                "path_vs_drift_spearman": -0.798658196817078
+              },
+              {
+                "tau": 0.6,
+                "min_k": 8,
+                "mean_cos": 0.9796642080508172,
+                "teacher_call_fraction": 0.09193798449612402,
+                "path_vs_drift_spearman": -0.7794028847149261
+              },
+              {
+                "tau": 0.9,
+                "min_k": 8,
+                "mean_cos": 0.973265208080411,
+                "teacher_call_fraction": 0.0678294573643411,
+                "path_vs_drift_spearman": -0.7551254850958704
+              },
+              {
+                "tau": 1.4,
+                "min_k": 8,
+                "mean_cos": 0.9626433387352153,
+                "teacher_call_fraction": 0.04643410852713178,
+                "path_vs_drift_spearman": -0.7645282998031386
+              }
+            ]
+          },
+          "fixed": [
+            {
+              "reencode_every": 0,
+              "mean_cos": 0.8181069380650297,
+              "pre_reset_cos": 0.8181069380650297,
+              "teacher_call_fraction": 0.007751937984496125
+            },
+            {
+              "reencode_every": 8,
+              "mean_cos": 0.9843426562260303,
+              "pre_reset_cos": 0.9755229496210813,
+              "teacher_call_fraction": 0.13178294573643412
+            },
+            {
+              "reencode_every": 12,
+              "mean_cos": 0.9775865929359097,
+              "pre_reset_cos": 0.9630236698985098,
+              "teacher_call_fraction": 0.08527131782945739
+            },
+            {
+              "reencode_every": 16,
+              "mean_cos": 0.970540460333228,
+              "pre_reset_cos": 0.9535681672394276,
+              "teacher_call_fraction": 0.06976744186046513
+            },
+            {
+              "reencode_every": 24,
+              "mean_cos": 0.9591979223538221,
+              "pre_reset_cos": 0.9338486450910568,
+              "teacher_call_fraction": 0.04651162790697674
+            },
+            {
+              "reencode_every": 32,
+              "mean_cos": 0.9472455846734585,
+              "pre_reset_cos": 0.9196267409622669,
+              "teacher_call_fraction": 0.038759689922480633
+            }
+          ]
+        }
+      }
+    },
+    {
+      "by_length": {
+        "32": {
+          "adaptive": [
+            {
+              "tau": 0.15,
+              "min_k": 0,
+              "mean_cos": 0.9862592181190848,
+              "teacher_call_fraction": 0.406969696969697,
+              "path_vs_drift_spearman": -0.7477102162185376
+            },
+            {
+              "tau": 0.25,
+              "min_k": 0,
+              "mean_cos": 0.9819040301069617,
+              "teacher_call_fraction": 0.29333333333333333,
+              "path_vs_drift_spearman": -0.7302870015394681
+            },
+            {
+              "tau": 0.4,
+              "min_k": 0,
+              "mean_cos": 0.975508067496121,
+              "teacher_call_fraction": 0.20696969696969694,
+              "path_vs_drift_spearman": -0.7142323243747896
+            },
+            {
+              "tau": 0.6,
+              "min_k": 0,
+              "mean_cos": 0.9679302912577987,
+              "teacher_call_fraction": 0.15090909090909094,
+              "path_vs_drift_spearman": -0.7271316289645258
+            },
+            {
+              "tau": 0.9,
+              "min_k": 0,
+              "mean_cos": 0.9562866695038974,
+              "teacher_call_fraction": 0.11090909090909092,
+              "path_vs_drift_spearman": -0.726241595291421
+            },
+            {
+              "tau": 1.4,
+              "min_k": 0,
+              "mean_cos": 0.9406471817567944,
+              "teacher_call_fraction": 0.07939393939393939,
+              "path_vs_drift_spearman": -0.7423365886958351
+            }
+          ],
+          "by_min_k": {
+            "0": [
+              {
+                "tau": 0.15,
+                "min_k": 0,
+                "mean_cos": 0.9862592181190848,
+                "teacher_call_fraction": 0.406969696969697,
+                "path_vs_drift_spearman": -0.7477102162185376
+              },
+              {
+                "tau": 0.25,
+                "min_k": 0,
+                "mean_cos": 0.9819040301069617,
+                "teacher_call_fraction": 0.29333333333333333,
+                "path_vs_drift_spearman": -0.7302870015394681
+              },
+              {
+                "tau": 0.4,
+                "min_k": 0,
+                "mean_cos": 0.975508067496121,
+                "teacher_call_fraction": 0.20696969696969694,
+                "path_vs_drift_spearman": -0.7142323243747896
+              },
+              {
+                "tau": 0.6,
+                "min_k": 0,
+                "mean_cos": 0.9679302912577987,
+                "teacher_call_fraction": 0.15090909090909094,
+                "path_vs_drift_spearman": -0.7271316289645258
+              },
+              {
+                "tau": 0.9,
+                "min_k": 0,
+                "mean_cos": 0.9562866695038974,
+                "teacher_call_fraction": 0.11090909090909092,
+                "path_vs_drift_spearman": -0.726241595291421
+              },
+              {
+                "tau": 1.4,
+                "min_k": 0,
+                "mean_cos": 0.9406471817567944,
+                "teacher_call_fraction": 0.07939393939393939,
+                "path_vs_drift_spearman": -0.7423365886958351
+              }
+            ],
+            "4": [
+              {
+                "tau": 0.15,
+                "min_k": 4,
+                "mean_cos": 0.9779950807988643,
+                "teacher_call_fraction": 0.2612121212121212,
+                "path_vs_drift_spearman": -0.7937190593813103
+              },
+              {
+                "tau": 0.25,
+                "min_k": 4,
+                "mean_cos": 0.9772592649422586,
+                "teacher_call_fraction": 0.23363636363636356,
+                "path_vs_drift_spearman": -0.775321488209121
+              },
+              {
+                "tau": 0.4,
+                "min_k": 4,
+                "mean_cos": 0.9736065272428095,
+                "teacher_call_fraction": 0.19303030303030308,
+                "path_vs_drift_spearman": -0.7379116586617183
+              },
+              {
+                "tau": 0.6,
+                "min_k": 4,
+                "mean_cos": 0.9674157916009426,
+                "teacher_call_fraction": 0.14818181818181822,
+                "path_vs_drift_spearman": -0.7447743453720852
+              },
+              {
+                "tau": 0.9,
+                "min_k": 4,
+                "mean_cos": 0.9559803023561835,
+                "teacher_call_fraction": 0.10969696969696971,
+                "path_vs_drift_spearman": -0.7274000880917749
+              },
+              {
+                "tau": 1.4,
+                "min_k": 4,
+                "mean_cos": 0.9406036318652332,
+                "teacher_call_fraction": 0.07939393939393939,
+                "path_vs_drift_spearman": -0.742260581425201
+              }
+            ],
+            "8": [
+              {
+                "tau": 0.15,
+                "min_k": 8,
+                "mean_cos": 0.9624842123687267,
+                "teacher_call_fraction": 0.15151515151515157,
+                "path_vs_drift_spearman": -0.779793208751111
+              },
+              {
+                "tau": 0.25,
+                "min_k": 8,
+                "mean_cos": 0.9624842123687267,
+                "teacher_call_fraction": 0.15060606060606066,
+                "path_vs_drift_spearman": -0.779793208751111
+              },
+              {
+                "tau": 0.4,
+                "min_k": 8,
+                "mean_cos": 0.9626046714000404,
+                "teacher_call_fraction": 0.14060606060606062,
+                "path_vs_drift_spearman": -0.7872341255564669
+              },
+              {
+                "tau": 0.6,
+                "min_k": 8,
+                "mean_cos": 0.9605181977525353,
+                "teacher_call_fraction": 0.12242424242424241,
+                "path_vs_drift_spearman": -0.7863876513743988
+              },
+              {
+                "tau": 0.9,
+                "min_k": 8,
+                "mean_cos": 0.9531314677000046,
+                "teacher_call_fraction": 0.10393939393939393,
+                "path_vs_drift_spearman": -0.7529645537721057
+              },
+              {
+                "tau": 1.4,
+                "min_k": 8,
+                "mean_cos": 0.9403152224421502,
+                "teacher_call_fraction": 0.07848484848484849,
+                "path_vs_drift_spearman": -0.7486287996857889
+              }
+            ]
+          },
+          "fixed": [
+            {
+              "reencode_every": 0,
+              "mean_cos": 0.881110278442502,
+              "pre_reset_cos": 0.881110278442502,
+              "teacher_call_fraction": 0.030303030303030293
+            },
+            {
+              "reencode_every": 8,
+              "mean_cos": 0.9652875064952032,
+              "pre_reset_cos": 0.947321397960186,
+              "teacher_call_fraction": 0.15151515151515157
+            },
+            {
+              "reencode_every": 12,
+              "mean_cos": 0.9510707015792529,
+              "pre_reset_cos": 0.9142671409249306,
+              "teacher_call_fraction": 0.09090909090909095
+            },
+            {
+              "reencode_every": 16,
+              "mean_cos": 0.9338045080900192,
+              "pre_reset_cos": 0.902356890141964,
+              "teacher_call_fraction": 0.09090909090909095
+            },
+            {
+              "reencode_every": 24,
+              "mean_cos": 0.9163930622608433,
+              "pre_reset_cos": 0.8586530339717865,
+              "teacher_call_fraction": 0.06060606060606059
+            },
+            {
+              "reencode_every": 32,
+              "mean_cos": 0.8824486633462292,
+              "pre_reset_cos": 0.842394049167633,
+              "teacher_call_fraction": 0.06060606060606059
+            }
+          ]
+        },
+        "64": {
+          "adaptive": [
+            {
+              "tau": 0.15,
+              "min_k": 0,
+              "mean_cos": 0.9900232292059808,
+              "teacher_call_fraction": 0.3458461538461539,
+              "path_vs_drift_spearman": -0.7285828877486272
+            },
+            {
+              "tau": 0.25,
+              "min_k": 0,
+              "mean_cos": 0.9864288548845798,
+              "teacher_call_fraction": 0.2403076923076923,
+              "path_vs_drift_spearman": -0.7168502437853798
+            },
+            {
+              "tau": 0.4,
+              "min_k": 0,
+              "mean_cos": 0.9814518663380295,
+              "teacher_call_fraction": 0.1663076923076923,
+              "path_vs_drift_spearman": -0.7078811575293928
+            },
+            {
+              "tau": 0.6,
+              "min_k": 0,
+              "mean_cos": 0.9746673654485494,
+              "teacher_call_fraction": 0.11876923076923075,
+              "path_vs_drift_spearman": -0.7057155543795544
+            },
+            {
+              "tau": 0.9,
+              "min_k": 0,
+              "mean_cos": 0.9656585478410125,
+              "teacher_call_fraction": 0.08553846153846152,
+              "path_vs_drift_spearman": -0.7263389358304159
+            },
+            {
+              "tau": 1.4,
+              "min_k": 0,
+              "mean_cos": 0.9521855186577887,
+              "teacher_call_fraction": 0.05953846153846154,
+              "path_vs_drift_spearman": -0.742791871439394
+            }
+          ],
+          "by_min_k": {
+            "0": [
+              {
+                "tau": 0.15,
+                "min_k": 0,
+                "mean_cos": 0.9900232292059808,
+                "teacher_call_fraction": 0.3458461538461539,
+                "path_vs_drift_spearman": -0.7285828877486272
+              },
+              {
+                "tau": 0.25,
+                "min_k": 0,
+                "mean_cos": 0.9864288548845798,
+                "teacher_call_fraction": 0.2403076923076923,
+                "path_vs_drift_spearman": -0.7168502437853798
+              },
+              {
+                "tau": 0.4,
+                "min_k": 0,
+                "mean_cos": 0.9814518663380295,
+                "teacher_call_fraction": 0.1663076923076923,
+                "path_vs_drift_spearman": -0.7078811575293928
+              },
+              {
+                "tau": 0.6,
+                "min_k": 0,
+                "mean_cos": 0.9746673654485494,
+                "teacher_call_fraction": 0.11876923076923075,
+                "path_vs_drift_spearman": -0.7057155543795544
+              },
+              {
+                "tau": 0.9,
+                "min_k": 0,
+                "mean_cos": 0.9656585478410125,
+                "teacher_call_fraction": 0.08553846153846152,
+                "path_vs_drift_spearman": -0.7263389358304159
+              },
+              {
+                "tau": 1.4,
+                "min_k": 0,
+                "mean_cos": 0.9521855186577887,
+                "teacher_call_fraction": 0.05953846153846154,
+                "path_vs_drift_spearman": -0.742791871439394
+              }
+            ],
+            "4": [
+              {
+                "tau": 0.15,
+                "min_k": 4,
+                "mean_cos": 0.9849526555277407,
+                "teacher_call_fraction": 0.2429230769230769,
+                "path_vs_drift_spearman": -0.7933910823431755
+              },
+              {
+                "tau": 0.25,
+                "min_k": 4,
+                "mean_cos": 0.9838823668379336,
+                "teacher_call_fraction": 0.206,
+                "path_vs_drift_spearman": -0.7654586737788656
+              },
+              {
+                "tau": 0.4,
+                "min_k": 4,
+                "mean_cos": 0.980446694297716,
+                "teacher_call_fraction": 0.15738461538461535,
+                "path_vs_drift_spearman": -0.7244670640532626
+              },
+              {
+                "tau": 0.6,
+                "min_k": 4,
+                "mean_cos": 0.974540240522474,
+                "teacher_call_fraction": 0.118,
+                "path_vs_drift_spearman": -0.7201812668361465
+              },
+              {
+                "tau": 0.9,
+                "min_k": 4,
+                "mean_cos": 0.9654546467121691,
+                "teacher_call_fraction": 0.08523076923076921,
+                "path_vs_drift_spearman": -0.7272770920806574
+              },
+              {
+                "tau": 1.4,
+                "min_k": 4,
+                "mean_cos": 0.952163743712008,
+                "teacher_call_fraction": 0.05953846153846154,
+                "path_vs_drift_spearman": -0.742748538110083
+              }
+            ],
+            "8": [
+              {
+                "tau": 0.15,
+                "min_k": 8,
+                "mean_cos": 0.974649719754234,
+                "teacher_call_fraction": 0.1384615384615384,
+                "path_vs_drift_spearman": -0.800978958691139
+              },
+              {
+                "tau": 0.25,
+                "min_k": 8,
+                "mean_cos": 0.9745945489872248,
+                "teacher_call_fraction": 0.13430769230769227,
+                "path_vs_drift_spearman": -0.7990002380093864
+              },
+              {
+                "tau": 0.4,
+                "min_k": 8,
+                "mean_cos": 0.9739143851026892,
+                "teacher_call_fraction": 0.12153846153846154,
+                "path_vs_drift_spearman": -0.7827670409037593
+              },
+              {
+                "tau": 0.6,
+                "min_k": 8,
+                "mean_cos": 0.9709917285386473,
+                "teacher_call_fraction": 0.10384615384615384,
+                "path_vs_drift_spearman": -0.7665041541920296
+              },
+              {
+                "tau": 0.9,
+                "min_k": 8,
+                "mean_cos": 0.9641265802737325,
+                "teacher_call_fraction": 0.0812307692307692,
+                "path_vs_drift_spearman": -0.7442599581574287
+              },
+              {
+                "tau": 1.4,
+                "min_k": 8,
+                "mean_cos": 0.9519464407581836,
+                "teacher_call_fraction": 0.05907692307692308,
+                "path_vs_drift_spearman": -0.7440779986758653
+              }
+            ]
+          },
+          "fixed": [
+            {
+              "reencode_every": 0,
+              "mean_cos": 0.8512335855420678,
+              "pre_reset_cos": 0.8512335855420678,
+              "teacher_call_fraction": 0.015384615384615384
+            },
+            {
+              "reencode_every": 8,
+              "mean_cos": 0.9765707824592081,
+              "pre_reset_cos": 0.9640754003077745,
+              "teacher_call_fraction": 0.1384615384615384
+            },
+            {
+              "reencode_every": 12,
+              "mean_cos": 0.9664141651533419,
+              "pre_reset_cos": 0.9458808983564377,
+              "teacher_call_fraction": 0.0923076923076923
+            },
+            {
+              "reencode_every": 16,
+              "mean_cos": 0.9556864019234975,
+              "pre_reset_cos": 0.9324577666819096,
+              "teacher_call_fraction": 0.0769230769230769
+            },
+            {
+              "reencode_every": 24,
+              "mean_cos": 0.939700493370333,
+              "pre_reset_cos": 0.8948770558834076,
+              "teacher_call_fraction": 0.04615384615384615
+            },
+            {
+              "reencode_every": 32,
+              "mean_cos": 0.9207201404148532,
+              "pre_reset_cos": 0.8866745907068253,
+              "teacher_call_fraction": 0.04615384615384615
+            }
+          ]
+        },
+        "128": {
+          "adaptive": [
+            {
+              "tau": 0.15,
+              "min_k": 0,
+              "mean_cos": 0.9929356020130217,
+              "teacher_call_fraction": 0.31333333333333335,
+              "path_vs_drift_spearman": -0.7390539252337383
+            },
+            {
+              "tau": 0.25,
+              "min_k": 0,
+              "mean_cos": 0.9903307304158807,
+              "teacher_call_fraction": 0.21317829457364343,
+              "path_vs_drift_spearman": -0.7344319148745707
+            },
+            {
+              "tau": 0.4,
+              "min_k": 0,
+              "mean_cos": 0.9865147994738073,
+              "teacher_call_fraction": 0.14387596899224808,
+              "path_vs_drift_spearman": -0.7304769445081601
+            },
+            {
+              "tau": 0.6,
+              "min_k": 0,
+              "mean_cos": 0.9813644779939205,
+              "teacher_call_fraction": 0.10077519379844961,
+              "path_vs_drift_spearman": -0.7279814130950715
+            },
+            {
+              "tau": 0.9,
+              "min_k": 0,
+              "mean_cos": 0.9741395350079983,
+              "teacher_call_fraction": 0.06976744186046512,
+              "path_vs_drift_spearman": -0.7563279845157821
+            },
+            {
+              "tau": 1.4,
+              "min_k": 0,
+              "mean_cos": 0.962093532946892,
+              "teacher_call_fraction": 0.04728682170542635,
+              "path_vs_drift_spearman": -0.7565673964725331
+            }
+          ],
+          "by_min_k": {
+            "0": [
+              {
+                "tau": 0.15,
+                "min_k": 0,
+                "mean_cos": 0.9929356020130217,
+                "teacher_call_fraction": 0.31333333333333335,
+                "path_vs_drift_spearman": -0.7390539252337383
+              },
+              {
+                "tau": 0.25,
+                "min_k": 0,
+                "mean_cos": 0.9903307304158807,
+                "teacher_call_fraction": 0.21317829457364343,
+                "path_vs_drift_spearman": -0.7344319148745707
+              },
+              {
+                "tau": 0.4,
+                "min_k": 0,
+                "mean_cos": 0.9865147994738073,
+                "teacher_call_fraction": 0.14387596899224808,
+                "path_vs_drift_spearman": -0.7304769445081601
+              },
+              {
+                "tau": 0.6,
+                "min_k": 0,
+                "mean_cos": 0.9813644779939205,
+                "teacher_call_fraction": 0.10077519379844961,
+                "path_vs_drift_spearman": -0.7279814130950715
+              },
+              {
+                "tau": 0.9,
+                "min_k": 0,
+                "mean_cos": 0.9741395350079983,
+                "teacher_call_fraction": 0.06976744186046512,
+                "path_vs_drift_spearman": -0.7563279845157821
+              },
+              {
+                "tau": 1.4,
+                "min_k": 0,
+                "mean_cos": 0.962093532946892,
+                "teacher_call_fraction": 0.04728682170542635,
+                "path_vs_drift_spearman": -0.7565673964725331
+              }
+            ],
+            "4": [
+              {
+                "tau": 0.15,
+                "min_k": 4,
+                "mean_cos": 0.9897388765681535,
+                "teacher_call_fraction": 0.23457364341085263,
+                "path_vs_drift_spearman": -0.8089511354795828
+              },
+              {
+                "tau": 0.25,
+                "min_k": 4,
+                "mean_cos": 0.9888259799499065,
+                "teacher_call_fraction": 0.19100775193798444,
+                "path_vs_drift_spearman": -0.7745764160438644
+              },
+              {
+                "tau": 0.4,
+                "min_k": 4,
+                "mean_cos": 0.9860556186642497,
+                "teacher_call_fraction": 0.13976744186046514,
+                "path_vs_drift_spearman": -0.7420206863957769
+              },
+              {
+                "tau": 0.6,
+                "min_k": 4,
+                "mean_cos": 0.9813264972856268,
+                "teacher_call_fraction": 0.10023255813953488,
+                "path_vs_drift_spearman": -0.7378998667213782
+              },
+              {
+                "tau": 0.9,
+                "min_k": 4,
+                "mean_cos": 0.974032626724802,
+                "teacher_call_fraction": 0.06953488372093024,
+                "path_vs_drift_spearman": -0.7581487159722191
+              },
+              {
+                "tau": 1.4,
+                "min_k": 4,
+                "mean_cos": 0.9620826454740018,
+                "teacher_call_fraction": 0.04728682170542635,
+                "path_vs_drift_spearman": -0.7565338682302147
+              }
+            ],
+            "8": [
+              {
+                "tau": 0.15,
+                "min_k": 8,
+                "mean_cos": 0.9828614031011239,
+                "teacher_call_fraction": 0.13178294573643412,
+                "path_vs_drift_spearman": -0.8289342276348802
+              },
+              {
+                "tau": 0.25,
+                "min_k": 8,
+                "mean_cos": 0.982831358392723,
+                "teacher_call_fraction": 0.12806201550387597,
+                "path_vs_drift_spearman": -0.8252285250282685
+              },
+              {
+                "tau": 0.4,
+                "min_k": 8,
+                "mean_cos": 0.9821525120688602,
+                "teacher_call_fraction": 0.11348837209302325,
+                "path_vs_drift_spearman": -0.8022555770057522
+              },
+              {
+                "tau": 0.6,
+                "min_k": 8,
+                "mean_cos": 0.9794471896719188,
+                "teacher_call_fraction": 0.09263565891472869,
+                "path_vs_drift_spearman": -0.7750318094208342
+              },
+              {
+                "tau": 0.9,
+                "min_k": 8,
+                "mean_cos": 0.973434740183875,
+                "teacher_call_fraction": 0.06798449612403103,
+                "path_vs_drift_spearman": -0.769264029696526
+              },
+              {
+                "tau": 1.4,
+                "min_k": 8,
+                "mean_cos": 0.961972198295407,
+                "teacher_call_fraction": 0.047054263565891465,
+                "path_vs_drift_spearman": -0.7587306571107956
+              }
+            ]
+          },
+          "fixed": [
+            {
+              "reencode_every": 0,
+              "mean_cos": 0.8147772196214647,
+              "pre_reset_cos": 0.8147772196214647,
+              "teacher_call_fraction": 0.007751937984496125
+            },
+            {
+              "reencode_every": 8,
+              "mean_cos": 0.9842664764289346,
+              "pre_reset_cos": 0.9753794119134546,
+              "teacher_call_fraction": 0.13178294573643412
+            },
+            {
+              "reencode_every": 12,
+              "mean_cos": 0.9774014353095477,
+              "pre_reset_cos": 0.9628503229618072,
+              "teacher_call_fraction": 0.08527131782945739
+            },
+            {
+              "reencode_every": 16,
+              "mean_cos": 0.9703133370031911,
+              "pre_reset_cos": 0.9531776151061058,
+              "teacher_call_fraction": 0.06976744186046513
+            },
+            {
+              "reencode_every": 24,
+              "mean_cos": 0.9587831110149864,
+              "pre_reset_cos": 0.9332048245668411,
+              "teacher_call_fraction": 0.04651162790697674
+            },
+            {
+              "reencode_every": 32,
+              "mean_cos": 0.9465977654197525,
+              "pre_reset_cos": 0.9188425604999065,
+              "teacher_call_fraction": 0.038759689922480633
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

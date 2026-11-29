@@ -1,0 +1,1274 @@
+{
+  "steps": 64,
+  "n0": 10,
+  "resets": 3,
+  "n_ckpt": 3,
+  "policies": {
+    "adaptive": 0.9607970479765876,
+    "content": 0.9315134451656394,
+    "filler": 0.9323206310454614,
+    "teacher": 0.9284793062776816,
+    "even": 0.9570028123829534,
+    "random": 0.9374676453432101
+  },
+  "policies_std": {
+    "adaptive": 0.00016887293662357702,
+    "content": 0.0014321703730807833,
+    "filler": 0.0016575905641228017,
+    "teacher": 0.00044358444787266307,
+    "even": 0.00030739646855467556,
+    "random": 0.0004398187552789208
+  },
+  "adaptive_minus_even": 0.003794235593634232,
+  "content_minus_filler": -0.0008071858798219811,
+  "adaptive_minus_content": 0.029283602810948217,
+  "examples": [
+    {
+      "seed_tokens": [
+        "between",
+        "1900",
+        "and",
+        "the",
+        "1930s",
+        ",",
+        "the",
+        "number",
+        "of",
+        "runs"
+      ],
+      "sequence": [
+        {
+          "token": "scored",
+          "step": 1,
+          "delta": 0.1812,
+          "reset": false
+        },
+        {
+          "token": "by",
+          "step": 2,
+          "delta": 0.0273,
+          "reset": false
+        },
+        {
+          "token": "bats",
+          "step": 3,
+          "delta": 0.2463,
+          "reset": true
+        },
+        {
+          "token": "##men",
+          "step": 4,
+          "delta": 0.0828,
+          "reset": false
+        },
+        {
+          "token": ",",
+          "step": 5,
+          "delta": 0.0157,
+          "reset": false
+        },
+        {
+          "token": "and",
+          "step": 6,
+          "delta": 0.0236,
+          "reset": false
+        },
+        {
+          "token": "the",
+          "step": 7,
+          "delta": 0.0295,
+          "reset": false
+        },
+        {
+          "token": "proportion",
+          "step": 8,
+          "delta": 0.1218,
+          "reset": false
+        },
+        {
+          "token": "of",
+          "step": 9,
+          "delta": 0.032,
+          "reset": false
+        },
+        {
+          "token": "lb",
+          "step": 10,
+          "delta": 0.1612,
+          "reset": false
+        },
+        {
+          "token": "##w",
+          "step": 11,
+          "delta": 0.0905,
+          "reset": false
+        },
+        {
+          "token": "dismissal",
+          "step": 12,
+          "delta": 0.2533,
+          "reset": true
+        },
+        {
+          "token": "##s",
+          "step": 13,
+          "delta": 0.0374,
+          "reset": false
+        },
+        {
+          "token": ",",
+          "step": 14,
+          "delta": 0.0156,
+          "reset": false
+        },
+        {
+          "token": "continued",
+          "step": 15,
+          "delta": 0.0851,
+          "reset": false
+        },
+        {
+          "token": "to",
+          "step": 16,
+          "delta": 0.0243,
+          "reset": false
+        },
+        {
+          "token": "rise",
+          "step": 17,
+          "delta": 0.1405,
+          "reset": false
+        },
+        {
+          "token": ".",
+          "step": 18,
+          "delta": 0.1198,
+          "reset": false
+        },
+        {
+          "token": "bowler",
+          "step": 19,
+          "delta": 0.2935,
+          "reset": true
+        },
+        {
+          "token": "##s",
+          "step": 20,
+          "delta": 0.0347,
+          "reset": false
+        },
+        {
+          "token": "grew",
+          "step": 21,
+          "delta": 0.1044,
+          "reset": false
+        },
+        {
+          "token": "increasingly",
+          "step": 22,
+          "delta": 0.06,
+          "reset": false
+        },
+        {
+          "token": "frustrated",
+          "step": 23,
+          "delta": 0.1207,
+          "reset": false
+        },
+        {
+          "token": "with",
+          "step": 24,
+          "delta": 0.0219,
+          "reset": false
+        },
+        {
+          "token": "pad",
+          "step": 25,
+          "delta": 0.1866,
+          "reset": false
+        },
+        {
+          "token": "@",
+          "step": 26,
+          "delta": 0.069,
+          "reset": false
+        },
+        {
+          "token": "-",
+          "step": 27,
+          "delta": 0.0251,
+          "reset": false
+        },
+        {
+          "token": "@",
+          "step": 28,
+          "delta": 0.0614,
+          "reset": false
+        },
+        {
+          "token": "play",
+          "step": 29,
+          "delta": 0.1411,
+          "reset": false
+        },
+        {
+          "token": "and",
+          "step": 30,
+          "delta": 0.0177,
+          "reset": false
+        },
+        {
+          "token": "the",
+          "step": 31,
+          "delta": 0.0198,
+          "reset": false
+        },
+        {
+          "token": "extent",
+          "step": 32,
+          "delta": 0.0611,
+          "reset": false
+        },
+        {
+          "token": "to",
+          "step": 33,
+          "delta": 0.021,
+          "reset": false
+        },
+        {
+          "token": "which",
+          "step": 34,
+          "delta": 0.0246,
+          "reset": false
+        },
+        {
+          "token": "bats",
+          "step": 35,
+          "delta": 0.1955,
+          "reset": false
+        },
+        {
+          "token": "##men",
+          "step": 36,
+          "delta": 0.0599,
+          "reset": false
+        },
+        {
+          "token": "refused",
+          "step": 37,
+          "delta": 0.1244,
+          "reset": false
+        },
+        {
+          "token": "to",
+          "step": 38,
+          "delta": 0.0182,
+          "reset": false
+        },
+        {
+          "token": "play",
+          "step": 39,
+          "delta": 0.1067,
+          "reset": false
+        },
+        {
+          "token": "shots",
+          "step": 40,
+          "delta": 0.1275,
+          "reset": false
+        },
+        {
+          "token": "at",
+          "step": 41,
+          "delta": 0.0261,
+          "reset": false
+        },
+        {
+          "token": "bowling",
+          "step": 42,
+          "delta": 0.1381,
+          "reset": false
+        },
+        {
+          "token": "directed",
+          "step": 43,
+          "delta": 0.0858,
+          "reset": false
+        },
+        {
+          "token": "outside",
+          "step": 44,
+          "delta": 0.0664,
+          "reset": false
+        },
+        {
+          "token": "the",
+          "step": 45,
+          "delta": 0.0162,
+          "reset": false
+        },
+        {
+          "token": "off",
+          "step": 46,
+          "delta": 0.052,
+          "reset": false
+        },
+        {
+          "token": "stump",
+          "step": 47,
+          "delta": 0.1397,
+          "reset": false
+        },
+        {
+          "token": ",",
+          "step": 48,
+          "delta": 0.0113,
+          "reset": false
+        },
+        {
+          "token": "simply",
+          "step": 49,
+          "delta": 0.0301,
+          "reset": false
+        },
+        {
+          "token": "allowing",
+          "step": 50,
+          "delta": 0.0384,
+          "reset": false
+        },
+        {
+          "token": "it",
+          "step": 51,
+          "delta": 0.0234,
+          "reset": false
+        },
+        {
+          "token": "to",
+          "step": 52,
+          "delta": 0.0162,
+          "reset": false
+        },
+        {
+          "token": "pass",
+          "step": 53,
+          "delta": 0.0952,
+          "reset": false
+        },
+        {
+          "token": "by",
+          "step": 54,
+          "delta": 0.0152,
+          "reset": false
+        },
+        {
+          "token": ".",
+          "step": 55,
+          "delta": 0.0568,
+          "reset": false
+        },
+        {
+          "token": "the",
+          "step": 56,
+          "delta": 0.0162,
+          "reset": false
+        },
+        {
+          "token": "english",
+          "step": 57,
+          "delta": 0.124,
+          "reset": false
+        },
+        {
+          "token": "fast",
+          "step": 58,
+          "delta": 0.1296,
+          "reset": false
+        },
+        {
+          "token": "bowler",
+          "step": 59,
+          "delta": 0.1457,
+          "reset": false
+        },
+        {
+          "token": "harold",
+          "step": 60,
+          "delta": 0.1415,
+          "reset": false
+        },
+        {
+          "token": "la",
+          "step": 61,
+          "delta": 0.1011,
+          "reset": false
+        },
+        {
+          "token": "##rwood",
+          "step": 62,
+          "delta": 0.1841,
+          "reset": false
+        },
+        {
+          "token": "responded",
+          "step": 63,
+          "delta": 0.0482,
+          "reset": false
+        },
+        {
+          "token": "by",
+          "step": 64,
+          "delta": 0.0151,
+          "reset": false
+        }
+      ],
+      "reset_steps": [
+        3,
+        12,
+        19
+      ]
+    },
+    {
+      "seed_tokens": [
+        "to",
+        "address",
+        "the",
+        "problem",
+        ",",
+        "and",
+        "red",
+        "##ress",
+        "the",
+        "balance"
+      ],
+      "sequence": [
+        {
+          "token": "for",
+          "step": 1,
+          "delta": 0.0425,
+          "reset": false
+        },
+        {
+          "token": "bowler",
+          "step": 2,
+          "delta": 0.7257,
+          "reset": true
+        },
+        {
+          "token": "##s",
+          "step": 3,
+          "delta": 0.0499,
+          "reset": false
+        },
+        {
+          "token": ",",
+          "step": 4,
+          "delta": 0.0218,
+          "reset": false
+        },
+        {
+          "token": "the",
+          "step": 5,
+          "delta": 0.0559,
+          "reset": false
+        },
+        {
+          "token": "mcc",
+          "step": 6,
+          "delta": 0.3365,
+          "reset": true
+        },
+        {
+          "token": "made",
+          "step": 7,
+          "delta": 0.1757,
+          "reset": false
+        },
+        {
+          "token": "some",
+          "step": 8,
+          "delta": 0.0661,
+          "reset": false
+        },
+        {
+          "token": "alterations",
+          "step": 9,
+          "delta": 0.3025,
+          "reset": false
+        },
+        {
+          "token": "to",
+          "step": 10,
+          "delta": 0.0267,
+          "reset": false
+        },
+        {
+          "token": "the",
+          "step": 11,
+          "delta": 0.0435,
+          "reset": false
+        },
+        {
+          "token": "laws",
+          "step": 12,
+          "delta": 0.2174,
+          "reset": false
+        },
+        {
+          "token": ".",
+          "step": 13,
+          "delta": 0.0597,
+          "reset": false
+        },
+        {
+          "token": "the",
+          "step": 14,
+          "delta": 0.0428,
+          "reset": false
+        },
+        {
+          "token": "size",
+          "step": 15,
+          "delta": 0.2857,
+          "reset": false
+        },
+        {
+          "token": "of",
+          "step": 16,
+          "delta": 0.0297,
+          "reset": false
+        },
+        {
+          "token": "the",
+          "step": 17,
+          "delta": 0.0445,
+          "reset": false
+        },
+        {
+          "token": "ball",
+          "step": 18,
+          "delta": 0.2393,
+          "reset": false
+        },
+        {
+          "token": "was",
+          "step": 19,
+          "delta": 0.067,
+          "reset": false
+        },
+        {
+          "token": "reduced",
+          "step": 20,
+          "delta": 0.151,
+          "reset": false
+        },
+        {
+          "token": "in",
+          "step": 21,
+          "delta": 0.028,
+          "reset": false
+        },
+        {
+          "token": "1927",
+          "step": 22,
+          "delta": 0.329,
+          "reset": true
+        },
+        {
+          "token": ",",
+          "step": 23,
+          "delta": 0.0134,
+          "reset": false
+        },
+        {
+          "token": "and",
+          "step": 24,
+          "delta": 0.0193,
+          "reset": false
+        },
+        {
+          "token": "that",
+          "step": 25,
+          "delta": 0.0165,
+          "reset": false
+        },
+        {
+          "token": "of",
+          "step": 26,
+          "delta": 0.0218,
+          "reset": false
+        },
+        {
+          "token": "the",
+          "step": 27,
+          "delta": 0.0224,
+          "reset": false
+        },
+        {
+          "token": "stump",
+          "step": 28,
+          "delta": 0.2765,
+          "reset": false
+        },
+        {
+          "token": "##s",
+          "step": 29,
+          "delta": 0.0303,
+          "reset": false
+        },
+        {
+          "token": "increased",
+          "step": 30,
+          "delta": 0.0706,
+          "reset": false
+        },
+        {
+          "token": "in",
+          "step": 31,
+          "delta": 0.0242,
+          "reset": false
+        },
+        {
+          "token": "1931",
+          "step": 32,
+          "delta": 0.2029,
+          "reset": false
+        },
+        {
+          "token": ",",
+          "step": 33,
+          "delta": 0.0118,
+          "reset": false
+        },
+        {
+          "token": "but",
+          "step": 34,
+          "delta": 0.021,
+          "reset": false
+        },
+        {
+          "token": "the",
+          "step": 35,
+          "delta": 0.0189,
+          "reset": false
+        },
+        {
+          "token": "changes",
+          "step": 36,
+          "delta": 0.1062,
+          "reset": false
+        },
+        {
+          "token": "had",
+          "step": 37,
+          "delta": 0.0392,
+          "reset": false
+        },
+        {
+          "token": "little",
+          "step": 38,
+          "delta": 0.1101,
+          "reset": false
+        },
+        {
+          "token": "effect",
+          "step": 39,
+          "delta": 0.0623,
+          "reset": false
+        },
+        {
+          "token": ".",
+          "step": 40,
+          "delta": 0.056,
+          "reset": false
+        },
+        {
+          "token": "between",
+          "step": 41,
+          "delta": 0.0367,
+          "reset": false
+        },
+        {
+          "token": "1929",
+          "step": 42,
+          "delta": 0.1757,
+          "reset": false
+        },
+        {
+          "token": "and",
+          "step": 43,
+          "delta": 0.0138,
+          "reset": false
+        },
+        {
+          "token": "1933",
+          "step": 44,
+          "delta": 0.1317,
+          "reset": false
+        },
+        {
+          "token": ",",
+          "step": 45,
+          "delta": 0.0115,
+          "reset": false
+        },
+        {
+          "token": "county",
+          "step": 46,
+          "delta": 0.1534,
+          "reset": false
+        },
+        {
+          "token": "authorities",
+          "step": 47,
+          "delta": 0.0671,
+          "reset": false
+        },
+        {
+          "token": "conducted",
+          "step": 48,
+          "delta": 0.0742,
+          "reset": false
+        },
+        {
+          "token": "a",
+          "step": 49,
+          "delta": 0.0311,
+          "reset": false
+        },
+        {
+          "token": "trial",
+          "step": 50,
+          "delta": 0.1763,
+          "reset": false
+        },
+        {
+          "token": "in",
+          "step": 51,
+          "delta": 0.0212,
+          "reset": false
+        },
+        {
+          "token": "which",
+          "step": 52,
+          "delta": 0.0216,
+          "reset": false
+        },
+        {
+          "token": "a",
+          "step": 53,
+          "delta": 0.0292,
+          "reset": false
+        },
+        {
+          "token": "batsman",
+          "step": 54,
+          "delta": 0.187,
+          "reset": false
+        },
+        {
+          "token": "could",
+          "step": 55,
+          "delta": 0.0452,
+          "reset": false
+        },
+        {
+          "token": "be",
+          "step": 56,
+          "delta": 0.0211,
+          "reset": false
+        },
+        {
+          "token": "lb",
+          "step": 57,
+          "delta": 0.1001,
+          "reset": false
+        },
+        {
+          "token": "##w",
+          "step": 58,
+          "delta": 0.0564,
+          "reset": false
+        },
+        {
+          "token": "if",
+          "step": 59,
+          "delta": 0.0312,
+          "reset": false
+        },
+        {
+          "token": "he",
+          "step": 60,
+          "delta": 0.0574,
+          "reset": false
+        },
+        {
+          "token": "had",
+          "step": 61,
+          "delta": 0.0356,
+          "reset": false
+        },
+        {
+          "token": "hit",
+          "step": 62,
+          "delta": 0.1013,
+          "reset": false
+        },
+        {
+          "token": "the",
+          "step": 63,
+          "delta": 0.0162,
+          "reset": false
+        },
+        {
+          "token": "ball",
+          "step": 64,
+          "delta": 0.1214,
+          "reset": false
+        }
+      ],
+      "reset_steps": [
+        2,
+        6,
+        22
+      ]
+    },
+    {
+      "seed_tokens": [
+        "several",
+        "leading",
+        "bats",
+        "##men",
+        "opposed",
+        "the",
+        "new",
+        "law",
+        ",",
+        "including"
+      ],
+      "sequence": [
+        {
+          "token": "the",
+          "step": 1,
+          "delta": 0.0361,
+          "reset": false
+        },
+        {
+          "token": "professional",
+          "step": 2,
+          "delta": 0.2532,
+          "reset": false
+        },
+        {
+          "token": "herbert",
+          "step": 3,
+          "delta": 0.6445,
+          "reset": true
+        },
+        {
+          "token": "su",
+          "step": 4,
+          "delta": 0.4104,
+          "reset": false
+        },
+        {
+          "token": "##tc",
+          "step": 5,
+          "delta": 0.3274,
+          "reset": false
+        },
+        {
+          "token": "##liffe",
+          "step": 6,
+          "delta": 0.5714,
+          "reset": true
+        },
+        {
+          "token": ",",
+          "step": 7,
+          "delta": 0.0167,
+          "reset": false
+        },
+        {
+          "token": "known",
+          "step": 8,
+          "delta": 0.105,
+          "reset": false
+        },
+        {
+          "token": "as",
+          "step": 9,
+          "delta": 0.0207,
+          "reset": false
+        },
+        {
+          "token": "an",
+          "step": 10,
+          "delta": 0.0425,
+          "reset": false
+        },
+        {
+          "token": "expo",
+          "step": 11,
+          "delta": 0.323,
+          "reset": false
+        },
+        {
+          "token": "##nent",
+          "step": 12,
+          "delta": 0.1085,
+          "reset": false
+        },
+        {
+          "token": "of",
+          "step": 13,
+          "delta": 0.0269,
+          "reset": false
+        },
+        {
+          "token": "pad",
+          "step": 14,
+          "delta": 0.3032,
+          "reset": false
+        },
+        {
+          "token": "@",
+          "step": 15,
+          "delta": 0.1033,
+          "reset": false
+        },
+        {
+          "token": "-",
+          "step": 16,
+          "delta": 0.0357,
+          "reset": false
+        },
+        {
+          "token": "@",
+          "step": 17,
+          "delta": 0.1037,
+          "reset": false
+        },
+        {
+          "token": "play",
+          "step": 18,
+          "delta": 0.284,
+          "reset": false
+        },
+        {
+          "token": ",",
+          "step": 19,
+          "delta": 0.0191,
+          "reset": false
+        },
+        {
+          "token": "and",
+          "step": 20,
+          "delta": 0.0306,
+          "reset": false
+        },
+        {
+          "token": "amateurs",
+          "step": 21,
+          "delta": 0.219,
+          "reset": false
+        },
+        {
+          "token": "er",
+          "step": 22,
+          "delta": 0.2098,
+          "reset": false
+        },
+        {
+          "token": "##rol",
+          "step": 23,
+          "delta": 0.1817,
+          "reset": false
+        },
+        {
+          "token": "holmes",
+          "step": 24,
+          "delta": 0.5183,
+          "reset": true
+        },
+        {
+          "token": "and",
+          "step": 25,
+          "delta": 0.0253,
+          "reset": false
+        },
+        {
+          "token": "bob",
+          "step": 26,
+          "delta": 0.4356,
+          "reset": false
+        },
+        {
+          "token": "wyatt",
+          "step": 27,
+          "delta": 0.3724,
+          "reset": false
+        },
+        {
+          "token": ".",
+          "step": 28,
+          "delta": 0.0795,
+          "reset": false
+        },
+        {
+          "token": "wi",
+          "step": 29,
+          "delta": 0.2596,
+          "reset": false
+        },
+        {
+          "token": "##sden",
+          "step": 30,
+          "delta": 0.257,
+          "reset": false
+        },
+        {
+          "token": "cricketer",
+          "step": 31,
+          "delta": 0.4571,
+          "reset": false
+        },
+        {
+          "token": "##s",
+          "step": 32,
+          "delta": 0.0267,
+          "reset": false
+        },
+        {
+          "token": "'",
+          "step": 33,
+          "delta": 0.0104,
+          "reset": false
+        },
+        {
+          "token": "alma",
+          "step": 34,
+          "delta": 0.2106,
+          "reset": false
+        },
+        {
+          "token": "##nac",
+          "step": 35,
+          "delta": 0.1241,
+          "reset": false
+        },
+        {
+          "token": "##k",
+          "step": 36,
+          "delta": 0.0923,
+          "reset": false
+        },
+        {
+          "token": "noted",
+          "step": 37,
+          "delta": 0.0361,
+          "reset": false
+        },
+        {
+          "token": "that",
+          "step": 38,
+          "delta": 0.0179,
+          "reset": false
+        },
+        {
+          "token": "these",
+          "step": 39,
+          "delta": 0.0868,
+          "reset": false
+        },
+        {
+          "token": "three",
+          "step": 40,
+          "delta": 0.1413,
+          "reset": false
+        },
+        {
+          "token": "improved",
+          "step": 41,
+          "delta": 0.145,
+          "reset": false
+        },
+        {
+          "token": "their",
+          "step": 42,
+          "delta": 0.0382,
+          "reset": false
+        },
+        {
+          "token": "batting",
+          "step": 43,
+          "delta": 0.1838,
+          "reset": false
+        },
+        {
+          "token": "records",
+          "step": 44,
+          "delta": 0.1507,
+          "reset": false
+        },
+        {
+          "token": "during",
+          "step": 45,
+          "delta": 0.0395,
+          "reset": false
+        },
+        {
+          "token": "the",
+          "step": 46,
+          "delta": 0.0215,
+          "reset": false
+        },
+        {
+          "token": "1935",
+          "step": 47,
+          "delta": 0.2711,
+          "reset": false
+        },
+        {
+          "token": "season",
+          "step": 48,
+          "delta": 0.0833,
+          "reset": false
+        },
+        {
+          "token": ",",
+          "step": 49,
+          "delta": 0.012,
+          "reset": false
+        },
+        {
+          "token": "but",
+          "step": 50,
+          "delta": 0.0193,
+          "reset": false
+        },
+        {
+          "token": "bats",
+          "step": 51,
+          "delta": 0.1804,
+          "reset": false
+        },
+        {
+          "token": "##men",
+          "step": 52,
+          "delta": 0.0538,
+          "reset": false
+        },
+        {
+          "token": "generally",
+          "step": 53,
+          "delta": 0.0343,
+          "reset": false
+        },
+        {
+          "token": "were",
+          "step": 54,
+          "delta": 0.0339,
+          "reset": false
+        },
+        {
+          "token": "less",
+          "step": 55,
+          "delta": 0.0511,
+          "reset": false
+        },
+        {
+          "token": "successful",
+          "step": 56,
+          "delta": 0.0596,
+          "reset": false
+        },
+        {
+          "token": ".",
+          "step": 57,
+          "delta": 0.071,
+          "reset": false
+        },
+        {
+          "token": "there",
+          "step": 58,
+          "delta": 0.0322,
+          "reset": false
+        },
+        {
+          "token": "were",
+          "step": 59,
+          "delta": 0.0365,
+          "reset": false
+        },
+        {
+          "token": "also",
+          "step": 60,
+          "delta": 0.0213,
+          "reset": false
+        },
+        {
+          "token": "fewer",
+          "step": 61,
+          "delta": 0.0766,
+          "reset": false
+        },
+        {
+          "token": "drawn",
+          "step": 62,
+          "delta": 0.1156,
+          "reset": false
+        },
+        {
+          "token": "matches",
+          "step": 63,
+          "delta": 0.096,
+          "reset": false
+        },
+        {
+          "token": ".",
+          "step": 64,
+          "delta": 0.0665,
+          "reset": false
+        }
+      ],
+      "reset_steps": [
+        3,
+        6,
+        24
+      ]
+    }
+  ],
+  "per_ckpt": [
+    {
+      "policies": {
+        "adaptive": 0.9606039690873662,
+        "content": 0.929968062697864,
+        "filler": 0.9336296459592756,
+        "teacher": 0.9278604079269972,
+        "even": 0.9566303465991723,
+        "random": 0.9370166452705374
+      }
+    },
+    {
+      "policies": {
+        "adaptive": 0.9610153146161409,
+        "content": 0.9334199409406694,
+        "filler": 0.9333502464118549,
+        "teacher": 0.9288774930844541,
+        "even": 0.9573831864947178,
+        "random": 0.9380641036077603
+      }
+    },
+    {
+      "policies": {
+        "adaptive": 0.9607718602262558,
+        "content": 0.9311523318583848,
+        "filler": 0.9299820007652535,
+        "teacher": 0.9287000178215934,
+        "even": 0.9569949040549701,
+        "random": 0.9373221871513324
+      }
+    }
+  ]
+}

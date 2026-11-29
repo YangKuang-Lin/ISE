@@ -1,0 +1,8 @@
+{
+  "model": "minishlab/potion-base-8M",
+  "scifact": {
+    "full": 50.6395439554424,
+    "partial": 50.6395439554424
+  },
+  "stsb_spearman": 0.8281029665004891
+}

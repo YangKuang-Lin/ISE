@@ -1,0 +1,623 @@
+{
+  "teacher_model": "all-MiniLM-L6-v2",
+  "n0": 10,
+  "reground_k": 8,
+  "repeats": 3,
+  "lengths": [
+    32,
+    64,
+    128,
+    256,
+    512,
+    1024
+  ],
+  "docs": 10,
+  "rows": [
+    {
+      "device": "cuda",
+      "length": 32,
+      "policy": "restart",
+      "latency_ms": 116.19824001099914,
+      "teacher_calls": 23.0,
+      "fid_mean": 1.0000000445739083,
+      "fid_min": 1.0,
+      "n_streams": 10
+    },
+    {
+      "device": "cuda",
+      "length": 32,
+      "policy": "stale8",
+      "latency_ms": 14.141509996261448,
+      "teacher_calls": 3.0,
+      "fid_mean": 0.9363031599832619,
+      "fid_min": 0.8090998291969299,
+      "n_streams": 10
+    },
+    {
+      "device": "cuda",
+      "length": 32,
+      "policy": "hybrid8",
+      "latency_ms": 40.76313998084515,
+      "teacher_calls": 3.0,
+      "fid_mean": 0.962531970117403,
+      "fid_min": 0.8888445198535919,
+      "n_streams": 10
+    },
+    {
+      "device": "cuda",
+      "length": 32,
+      "policy": "causal8",
+      "latency_ms": 47.98582000657916,
+      "teacher_calls": 3.0,
+      "fid_mean": 0.8337407373863718,
+      "fid_min": 0.7241149306297302,
+      "n_streams": 10
+    },
+    {
+      "device": "cuda",
+      "length": 32,
+      "policy": "bi8",
+      "latency_ms": 32.700930000282824,
+      "teacher_calls": 3.0,
+      "fid_mean": 0.9430707586848218,
+      "fid_min": 0.8811760008335113,
+      "n_streams": 10
+    },
+    {
+      "device": "cuda",
+      "length": 64,
+      "policy": "restart",
+      "latency_ms": 307.27675998350605,
+      "teacher_calls": 55.0,
+      "fid_mean": 1.0000000457330183,
+      "fid_min": 1.0,
+      "n_streams": 10
+    },
+    {
+      "device": "cuda",
+      "length": 64,
+      "policy": "stale8",
+      "latency_ms": 35.77733999118209,
+      "teacher_calls": 7.0,
+      "fid_mean": 0.9650879738547585,
+      "fid_min": 0.8090998291969299,
+      "n_streams": 10
+    },
+    {
+      "device": "cuda",
+      "length": 64,
+      "policy": "hybrid8",
+      "latency_ms": 88.0820199730806,
+      "teacher_calls": 7.0,
+      "fid_mean": 0.9782696865905415,
+      "fid_min": 0.8862199723720551,
+      "n_streams": 10
+    },
+    {
+      "device": "cuda",
+      "length": 64,
+      "policy": "causal8",
+      "latency_ms": 131.9572000298649,
+      "teacher_calls": 7.0,
+      "fid_mean": 0.857871911092238,
+      "fid_min": 0.7221949756145477,
+      "n_streams": 10
+    },
+    {
+      "device": "cuda",
+      "length": 64,
+      "policy": "bi8",
+      "latency_ms": 103.1893500010483,
+      "teacher_calls": 7.0,
+      "fid_mean": 0.950990235263651,
+      "fid_min": 0.8799881339073181,
+      "n_streams": 10
+    },
+    {
+      "device": "cuda",
+      "length": 128,
+      "policy": "restart",
+      "latency_ms": 633.2243700046092,
+      "teacher_calls": 119.0,
+      "fid_mean": 1.000000046782133,
+      "fid_min": 1.0,
+      "n_streams": 10
+    },
+    {
+      "device": "cuda",
+      "length": 128,
+      "policy": "stale8",
+      "latency_ms": 87.88516998756677,
+      "teacher_calls": 15.0,
+      "fid_mean": 0.9803757231776453,
+      "fid_min": 0.8090998291969299,
+      "n_streams": 10
+    },
+    {
+      "device": "cuda",
+      "length": 128,
+      "policy": "hybrid8",
+      "latency_ms": 181.7256200243719,
+      "teacher_calls": 15.0,
+      "fid_mean": 0.9860137600357792,
+      "fid_min": 0.8862199723720551,
+      "n_streams": 10
+    },
+    {
+      "device": "cuda",
+      "length": 128,
+      "policy": "causal8",
+      "latency_ms": 257.52040001098067,
+      "teacher_calls": 15.0,
+      "fid_mean": 0.8370300651598377,
+      "fid_min": 0.6867507338523865,
+      "n_streams": 10
+    },
+    {
+      "device": "cuda",
+      "length": 128,
+      "policy": "bi8",
+      "latency_ms": 201.21365000959486,
+      "teacher_calls": 15.0,
+      "fid_mean": 0.9291384441011094,
+      "fid_min": 0.7979237318038941,
+      "n_streams": 10
+    },
+    {
+      "device": "cuda",
+      "length": 256,
+      "policy": "restart",
+      "latency_ms": 1461.1956099746749,
+      "teacher_calls": 247.0,
+      "fid_mean": 1.000000045367098,
+      "fid_min": 1.0,
+      "n_streams": 10
+    },
+    {
+      "device": "cuda",
+      "length": 256,
+      "policy": "stale8",
+      "latency_ms": 182.49667002819479,
+      "teacher_calls": 31.0,
+      "fid_mean": 0.9888747034767862,
+      "fid_min": 0.8090998291969299,
+      "n_streams": 10
+    },
+    {
+      "device": "cuda",
+      "length": 256,
+      "policy": "hybrid8",
+      "latency_ms": 425.3317099995911,
+      "teacher_calls": 31.0,
+      "fid_mean": 0.9881770996188344,
+      "fid_min": 0.8858024597167968,
+      "n_streams": 10
+    },
+    {
+      "device": "cuda",
+      "length": 256,
+      "policy": "causal8",
+      "latency_ms": 609.3135799979791,
+      "teacher_calls": 31.0,
+      "fid_mean": 0.7650782966420718,
+      "fid_min": 0.37675802409648895,
+      "n_streams": 10
+    },
+    {
+      "device": "cuda",
+      "length": 256,
+      "policy": "bi8",
+      "latency_ms": 444.80539000360295,
+      "teacher_calls": 31.0,
+      "fid_mean": 0.8061787405236046,
+      "fid_min": 0.534772977232933,
+      "n_streams": 10
+    },
+    {
+      "device": "cuda",
+      "length": 512,
+      "policy": "restart",
+      "latency_ms": 3351.4155599754304,
+      "teacher_calls": 503.0,
+      "fid_mean": 1.0000000344119062,
+      "fid_min": 1.0,
+      "n_streams": 10
+    },
+    {
+      "device": "cuda",
+      "length": 512,
+      "policy": "stale8",
+      "latency_ms": 406.7957299994305,
+      "teacher_calls": 63.0,
+      "fid_mean": 0.9945342052290975,
+      "fid_min": 0.8090998291969299,
+      "n_streams": 10
+    },
+    {
+      "device": "cuda",
+      "length": 512,
+      "policy": "hybrid8",
+      "latency_ms": 897.304580011405,
+      "teacher_calls": 63.0,
+      "fid_mean": 0.9857713028403448,
+      "fid_min": 0.8732759416103363,
+      "n_streams": 10
+    },
+    {
+      "device": "cuda",
+      "length": 512,
+      "policy": "causal8",
+      "latency_ms": 1203.8600800093263,
+      "teacher_calls": 63.0,
+      "fid_mean": 0.6051128660486067,
+      "fid_min": 0.17301148697733879,
+      "n_streams": 10
+    },
+    {
+      "device": "cuda",
+      "length": 512,
+      "policy": "bi8",
+      "latency_ms": 849.5135399978608,
+      "teacher_calls": 63.0,
+      "fid_mean": 0.6405034792974265,
+      "fid_min": 0.29406896233558655,
+      "n_streams": 10
+    },
+    {
+      "device": "cuda",
+      "length": 1024,
+      "policy": "restart",
+      "latency_ms": 8482.292930025142,
+      "teacher_calls": 1015.0,
+      "fid_mean": 1.0000000290800197,
+      "fid_min": 1.0,
+      "n_streams": 10
+    },
+    {
+      "device": "cuda",
+      "length": 1024,
+      "policy": "stale8",
+      "latency_ms": 1085.1568599697202,
+      "teacher_calls": 127.0,
+      "fid_mean": 0.997291347228835,
+      "fid_min": 0.8090998291969299,
+      "n_streams": 10
+    },
+    {
+      "device": "cuda",
+      "length": 1024,
+      "policy": "hybrid8",
+      "latency_ms": 2171.6164699872024,
+      "teacher_calls": 127.0,
+      "fid_mean": 0.9843453977554303,
+      "fid_min": 0.8618195593357086,
+      "n_streams": 10
+    },
+    {
+      "device": "cuda",
+      "length": 1024,
+      "policy": "causal8",
+      "latency_ms": 2747.7619200129993,
+      "teacher_calls": 127.0,
+      "fid_mean": 0.43746725642694084,
+      "fid_min": 0.036145925708115104,
+      "n_streams": 10
+    },
+    {
+      "device": "cuda",
+      "length": 1024,
+      "policy": "bi8",
+      "latency_ms": 2084.8691699909978,
+      "teacher_calls": 127.0,
+      "fid_mean": 0.46936718145834994,
+      "fid_min": 0.15286391749978065,
+      "n_streams": 10
+    },
+    {
+      "device": "cpu",
+      "length": 32,
+      "policy": "restart",
+      "latency_ms": 129.0677500073798,
+      "teacher_calls": 23.0,
+      "fid_mean": 1.0000000445739083,
+      "fid_min": 1.0,
+      "n_streams": 10
+    },
+    {
+      "device": "cpu",
+      "length": 32,
+      "policy": "stale8",
+      "latency_ms": 14.173219993244857,
+      "teacher_calls": 3.0,
+      "fid_mean": 0.9363031519495923,
+      "fid_min": 0.8090998232364655,
+      "n_streams": 10
+    },
+    {
+      "device": "cpu",
+      "length": 32,
+      "policy": "hybrid8",
+      "latency_ms": 23.999219993129373,
+      "teacher_calls": 3.0,
+      "fid_mean": 0.962531961047131,
+      "fid_min": 0.8888444840908051,
+      "n_streams": 10
+    },
+    {
+      "device": "cpu",
+      "length": 32,
+      "policy": "causal8",
+      "latency_ms": 42.7483799867332,
+      "teacher_calls": 3.0,
+      "fid_mean": 0.833740733758263,
+      "fid_min": 0.7241149187088013,
+      "n_streams": 10
+    },
+    {
+      "device": "cpu",
+      "length": 32,
+      "policy": "bi8",
+      "latency_ms": 42.82456998480484,
+      "teacher_calls": 3.0,
+      "fid_mean": 0.943070741840031,
+      "fid_min": 0.8811759054660797,
+      "n_streams": 10
+    },
+    {
+      "device": "cpu",
+      "length": 64,
+      "policy": "restart",
+      "latency_ms": 358.72791000874713,
+      "teacher_calls": 55.0,
+      "fid_mean": 1.0000000459497627,
+      "fid_min": 1.0,
+      "n_streams": 10
+    },
+    {
+      "device": "cpu",
+      "length": 64,
+      "policy": "stale8",
+      "latency_ms": 44.73742003319785,
+      "teacher_calls": 7.0,
+      "fid_mean": 0.9650879646431315,
+      "fid_min": 0.8090998232364655,
+      "n_streams": 10
+    },
+    {
+      "device": "cpu",
+      "length": 64,
+      "policy": "hybrid8",
+      "latency_ms": 68.98280000314116,
+      "teacher_calls": 7.0,
+      "fid_mean": 0.9782696810635653,
+      "fid_min": 0.8862199485301971,
+      "n_streams": 10
+    },
+    {
+      "device": "cpu",
+      "length": 64,
+      "policy": "causal8",
+      "latency_ms": 104.0855000144802,
+      "teacher_calls": 7.0,
+      "fid_mean": 0.8578719004717741,
+      "fid_min": 0.7221949815750122,
+      "n_streams": 10
+    },
+    {
+      "device": "cpu",
+      "length": 64,
+      "policy": "bi8",
+      "latency_ms": 114.26642000442371,
+      "teacher_calls": 7.0,
+      "fid_mean": 0.950990224643187,
+      "fid_min": 0.879988044500351,
+      "n_streams": 10
+    },
+    {
+      "device": "cpu",
+      "length": 128,
+      "policy": "restart",
+      "latency_ms": 962.5769500155002,
+      "teacher_calls": 119.0,
+      "fid_mean": 1.0000000454798466,
+      "fid_min": 1.0,
+      "n_streams": 10
+    },
+    {
+      "device": "cpu",
+      "length": 128,
+      "policy": "stale8",
+      "latency_ms": 111.08942001592368,
+      "teacher_calls": 15.0,
+      "fid_mean": 0.9803757092031111,
+      "fid_min": 0.8090998232364655,
+      "n_streams": 10
+    },
+    {
+      "device": "cpu",
+      "length": 128,
+      "policy": "hybrid8",
+      "latency_ms": 178.33396000787616,
+      "teacher_calls": 15.0,
+      "fid_mean": 0.9860137522220611,
+      "fid_min": 0.8862199485301971,
+      "n_streams": 10
+    },
+    {
+      "device": "cpu",
+      "length": 128,
+      "policy": "causal8",
+      "latency_ms": 263.3012700243853,
+      "teacher_calls": 15.0,
+      "fid_mean": 0.8370300582977904,
+      "fid_min": 0.686750739812851,
+      "n_streams": 10
+    },
+    {
+      "device": "cpu",
+      "length": 128,
+      "policy": "bi8",
+      "latency_ms": 296.10040999250486,
+      "teacher_calls": 15.0,
+      "fid_mean": 0.9291384460545388,
+      "fid_min": 0.7979237318038941,
+      "n_streams": 10
+    },
+    {
+      "device": "cpu",
+      "length": 256,
+      "policy": "restart",
+      "latency_ms": 2650.247149995994,
+      "teacher_calls": 247.0,
+      "fid_mean": 1.000000044353578,
+      "fid_min": 1.0,
+      "n_streams": 10
+    },
+    {
+      "device": "cpu",
+      "length": 256,
+      "policy": "stale8",
+      "latency_ms": 335.2174100233242,
+      "teacher_calls": 31.0,
+      "fid_mean": 0.9888746941137893,
+      "fid_min": 0.8090998232364655,
+      "n_streams": 10
+    },
+    {
+      "device": "cpu",
+      "length": 256,
+      "policy": "hybrid8",
+      "latency_ms": 472.94773001922294,
+      "teacher_calls": 31.0,
+      "fid_mean": 0.9881770953475705,
+      "fid_min": 0.885802435874939,
+      "n_streams": 10
+    },
+    {
+      "device": "cpu",
+      "length": 256,
+      "policy": "causal8",
+      "latency_ms": 696.4240799774416,
+      "teacher_calls": 31.0,
+      "fid_mean": 0.7650782878702952,
+      "fid_min": 0.37675808668136596,
+      "n_streams": 10
+    },
+    {
+      "device": "cpu",
+      "length": 256,
+      "policy": "bi8",
+      "latency_ms": 856.9763300125487,
+      "teacher_calls": 31.0,
+      "fid_mean": 0.8061788145588477,
+      "fid_min": 0.5347731590270997,
+      "n_streams": 10
+    },
+    {
+      "device": "cpu",
+      "length": 512,
+      "policy": "restart",
+      "latency_ms": 6916.515010013245,
+      "teacher_calls": 503.0,
+      "fid_mean": 1.0000000339142132,
+      "fid_min": 1.0,
+      "n_streams": 10
+    },
+    {
+      "device": "cpu",
+      "length": 512,
+      "policy": "stale8",
+      "latency_ms": 852.2329699830152,
+      "teacher_calls": 63.0,
+      "fid_mean": 0.9945342006313634,
+      "fid_min": 0.8090998232364655,
+      "n_streams": 10
+    },
+    {
+      "device": "cpu",
+      "length": 512,
+      "policy": "hybrid8",
+      "latency_ms": 1170.153200009372,
+      "teacher_calls": 63.0,
+      "fid_mean": 0.9857713067863383,
+      "fid_min": 0.8732759296894074,
+      "n_streams": 10
+    },
+    {
+      "device": "cpu",
+      "length": 512,
+      "policy": "causal8",
+      "latency_ms": 1735.5273000197485,
+      "teacher_calls": 63.0,
+      "fid_mean": 0.6051128750470713,
+      "fid_min": 0.1730114661157131,
+      "n_streams": 10
+    },
+    {
+      "device": "cpu",
+      "length": 512,
+      "policy": "bi8",
+      "latency_ms": 2618.202899978496,
+      "teacher_calls": 63.0,
+      "fid_mean": 0.6405036170161506,
+      "fid_min": 0.29406916052103044,
+      "n_streams": 10
+    },
+    {
+      "device": "cpu",
+      "length": 1024,
+      "policy": "restart",
+      "latency_ms": 16003.193529986313,
+      "teacher_calls": 1015.0,
+      "fid_mean": 1.0000000288333797,
+      "fid_min": 1.0,
+      "n_streams": 10
+    },
+    {
+      "device": "cpu",
+      "length": 1024,
+      "policy": "stale8",
+      "latency_ms": 1993.2360600098036,
+      "teacher_calls": 127.0,
+      "fid_mean": 0.9972913449503518,
+      "fid_min": 0.8090998232364655,
+      "n_streams": 10
+    },
+    {
+      "device": "cpu",
+      "length": 1024,
+      "policy": "hybrid8",
+      "latency_ms": 2599.2940700030886,
+      "teacher_calls": 127.0,
+      "fid_mean": 0.9843454060061225,
+      "fid_min": 0.8618195593357086,
+      "n_streams": 10
+    },
+    {
+      "device": "cpu",
+      "length": 1024,
+      "policy": "causal8",
+      "latency_ms": 4568.434650008567,
+      "teacher_calls": 127.0,
+      "fid_mean": 0.4374672656316251,
+      "fid_min": 0.036145943216979504,
+      "n_streams": 10
+    },
+    {
+      "device": "cpu",
+      "length": 1024,
+      "policy": "bi8",
+      "latency_ms": 8813.892230007332,
+      "teacher_calls": 127.0,
+      "fid_mean": 0.4693673110426646,
+      "fid_min": 0.15286400094628333,
+      "n_streams": 10
+    }
+  ],
+  "crossover": {
+    "cuda:hybrid8_beats_causal8": 32,
+    "cuda:hybrid8_beats_bi8": 64,
+    "cpu:hybrid8_beats_causal8": 32,
+    "cpu:hybrid8_beats_bi8": 32
+  }
+}
