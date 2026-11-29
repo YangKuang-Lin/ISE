@@ -113,10 +113,10 @@ python wow.py --ckpt ../results/ckpt/gated_film_unroll1_seed41.pt \
 
 ## Data and Hardware
 
-- **Data:** all corpora and model weights are downloaded on first use (Hugging Face `datasets` and `sentence-transformers`; Wizard of Wikipedia by direct download), no manual preparation is needed.
+- **Data:** all corpora and model weights are downloaded on first use (Hugging Face `datasets` and `sentence-transformers`; Wizard of Wikipedia by direct download); no manual preparation is needed.
 - **Target hardware:** a single 12 GB GPU and about 64 GB of system RAM.
 - **Hardware used for the paper:** an RTX 4070 Ti with an Intel Core i7-13700K (16 cores, 24 threads).
-- **Interrupted runs:** `run_all.py` is stage-resumable, an interrupted run continues where it stopped.
+- **Interrupted runs:** `run_all.py` is stage-resumable; an interrupted run continues where it stopped.
 
 ## Citation
 
