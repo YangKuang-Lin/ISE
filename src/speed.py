@@ -298,6 +298,8 @@ def main() -> None:
     if args.cell:
         print(json.dumps(run_cell(cfg, args.cell, args.batch[0], args.gen[0])))
         return
+    # Parent only: a worker's stdout must stay a single JSON line.
+    log_environment()
     save_results(args.out, run(cfg, args.gen, args.batch))
 
 

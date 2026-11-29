@@ -18,7 +18,7 @@ from typing import Dict
 import numpy as np
 
 from experiments.distill_data import Teacher
-from experiments.utils import save_results, set_seed
+from experiments.utils import log_environment, save_results, set_seed
 from broader import TASKS
 
 
@@ -33,6 +33,7 @@ def main() -> None:
 
     from datasets import load_dataset
     set_seed(42)
+    log_environment()
     teacher = Teacher(args.teacher, device="cpu")
 
     per_task: Dict[str, Dict] = {}
