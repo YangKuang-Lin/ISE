@@ -1,0 +1,208 @@
+site-packages\requests\__init__.py:113: RequestsDependencyWarning: urllib3 (2.6.2) or chardet (7.4.3)/charset_normalizer (3.4.4) doesn't match a supported version!
+  warnings.warn(
+W0723 11:57:58.066000 20464 site-packages\torch\utils\_pytree.py:630] <enum 'KernelPreference'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+W0723 11:57:58.110000 20464 site-packages\torch\utils\_pytree.py:630] <enum 'ScaleCalculationMode'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+
+BertModel LOAD REPORT from: sentence-transformers/all-MiniLM-L6-v2
+Key                     | Status     |  |
+------------------------+------------+--+-
+embeddings.position_ids | UNEXPECTED |  |
+
+Notes:
+- UNEXPECTED	:can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+site-packages\torch\nn\modules\module.py:1369: UserWarning: expandable_segments not supported on this platform (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\c10/cuda/CUDAAllocatorConfig.h:40.)
+  return t.to(
+Token indices sequence length is longer than the specified maximum sequence length for this model (467 > 256). Running this sequence through the model will result in indexing errors
+  100 eval docs long enough for rollout_k=128
+  [gated_film_unroll1_seed41]
+  L=32 min_k=0:
+    tau=0.15  calls= 40.7%  cos=0.9864  rho=-0.755
+    tau=0.25  calls= 29.7%  cos=0.9823  rho=-0.736
+    tau=0.4   calls= 20.8%  cos=0.9762  rho=-0.732
+    tau=0.6   calls= 15.3%  cos=0.9686  rho=-0.742
+    tau=0.9   calls= 11.2%  cos=0.9575  rho=-0.740
+    tau=1.4   calls=  8.1%  cos=0.9418  rho=-0.741
+  L=32 min_k=4:
+    tau=0.15  calls= 26.2%  cos=0.9779  rho=-0.798
+    tau=0.25  calls= 23.5%  cos=0.9774  rho=-0.788
+    tau=0.4   calls= 19.4%  cos=0.9743  rho=-0.753
+    tau=0.6   calls= 15.1%  cos=0.9678  rho=-0.751
+    tau=0.9   calls= 11.2%  cos=0.9571  rho=-0.738
+    tau=1.4   calls=  8.1%  cos=0.9418  rho=-0.741
+  L=32 min_k=8:
+    tau=0.15  calls= 15.2%  cos=0.9624  rho=-0.787
+    tau=0.25  calls= 15.1%  cos=0.9624  rho=-0.787
+    tau=0.4   calls= 14.2%  cos=0.9625  rho=-0.793
+    tau=0.6   calls= 12.4%  cos=0.9605  rho=-0.789
+    tau=0.9   calls= 10.5%  cos=0.9536  rho=-0.761
+    tau=1.4   calls=  8.0%  cos=0.9412  rho=-0.749
+  L=64 min_k=0:
+    tau=0.15  calls= 34.7%  cos=0.9900  rho=-0.733
+    tau=0.25  calls= 24.4%  cos=0.9868  rho=-0.726
+    tau=0.4   calls= 16.7%  cos=0.9816  rho=-0.722
+    tau=0.6   calls= 12.2%  cos=0.9754  rho=-0.723
+    tau=0.9   calls=  8.8%  cos=0.9663  rho=-0.737
+    tau=1.4   calls=  6.1%  cos=0.9530  rho=-0.739
+  L=64 min_k=4:
+    tau=0.15  calls= 24.4%  cos=0.9849  rho=-0.800
+    tau=0.25  calls= 20.7%  cos=0.9840  rho=-0.777
+    tau=0.4   calls= 16.0%  cos=0.9807  rho=-0.744
+    tau=0.6   calls= 12.0%  cos=0.9751  rho=-0.731
+    tau=0.9   calls=  8.7%  cos=0.9661  rho=-0.735
+    tau=1.4   calls=  6.1%  cos=0.9530  rho=-0.739
+  L=64 min_k=8:
+    tau=0.15  calls= 13.8%  cos=0.9745  rho=-0.807
+    tau=0.25  calls= 13.5%  cos=0.9744  rho=-0.806
+    tau=0.4   calls= 12.3%  cos=0.9739  rho=-0.793
+    tau=0.6   calls= 10.4%  cos=0.9711  rho=-0.775
+    tau=0.9   calls=  8.2%  cos=0.9646  rho=-0.755
+    tau=1.4   calls=  6.0%  cos=0.9528  rho=-0.747
+  L=128 min_k=0:
+    tau=0.15  calls= 31.4%  cos=0.9929  rho=-0.738
+    tau=0.25  calls= 21.5%  cos=0.9905  rho=-0.740
+    tau=0.4   calls= 14.4%  cos=0.9867  rho=-0.743
+    tau=0.6   calls= 10.2%  cos=0.9818  rho=-0.744
+    tau=0.9   calls=  7.1%  cos=0.9745  rho=-0.752
+    tau=1.4   calls=  4.8%  cos=0.9628  rho=-0.760
+  L=128 min_k=4:
+    tau=0.15  calls= 23.5%  cos=0.9897  rho=-0.814
+    tau=0.25  calls= 19.2%  cos=0.9888  rho=-0.780
+    tau=0.4   calls= 14.0%  cos=0.9862  rho=-0.756
+    tau=0.6   calls= 10.2%  cos=0.9816  rho=-0.749
+    tau=0.9   calls=  7.1%  cos=0.9743  rho=-0.752
+    tau=1.4   calls=  4.8%  cos=0.9628  rho=-0.760
+  L=128 min_k=8:
+    tau=0.15  calls= 13.2%  cos=0.9827  rho=-0.832
+    tau=0.25  calls= 12.8%  cos=0.9827  rho=-0.831
+    tau=0.4   calls= 11.4%  cos=0.9821  rho=-0.805
+    tau=0.6   calls=  9.3%  cos=0.9795  rho=-0.781
+    tau=0.9   calls=  6.9%  cos=0.9735  rho=-0.764
+    tau=1.4   calls=  4.8%  cos=0.9629  rho=-0.766
+  [gated_film_unroll1_seed42]
+  L=32 min_k=0:
+    tau=0.15  calls= 40.4%  cos=0.9862  rho=-0.752
+    tau=0.25  calls= 29.1%  cos=0.9820  rho=-0.733
+    tau=0.4   calls= 20.5%  cos=0.9753  rho=-0.716
+    tau=0.6   calls= 15.0%  cos=0.9687  rho=-0.743
+    tau=0.9   calls= 11.0%  cos=0.9567  rho=-0.713
+    tau=1.4   calls=  8.0%  cos=0.9413  rho=-0.733
+  L=32 min_k=4:
+    tau=0.15  calls= 26.1%  cos=0.9781  rho=-0.792
+    tau=0.25  calls= 23.3%  cos=0.9773  rho=-0.776
+    tau=0.4   calls= 19.2%  cos=0.9738  rho=-0.738
+    tau=0.6   calls= 14.8%  cos=0.9679  rho=-0.753
+    tau=0.9   calls= 10.9%  cos=0.9565  rho=-0.713
+    tau=1.4   calls=  8.0%  cos=0.9413  rho=-0.733
+  L=32 min_k=8:
+    tau=0.15  calls= 15.2%  cos=0.9628  rho=-0.781
+    tau=0.25  calls= 15.0%  cos=0.9628  rho=-0.781
+    tau=0.4   calls= 14.1%  cos=0.9629  rho=-0.788
+    tau=0.6   calls= 12.3%  cos=0.9611  rho=-0.785
+    tau=0.9   calls= 10.4%  cos=0.9531  rho=-0.739
+    tau=1.4   calls=  7.9%  cos=0.9405  rho=-0.738
+  L=64 min_k=0:
+    tau=0.15  calls= 34.3%  cos=0.9899  rho=-0.724
+    tau=0.25  calls= 23.9%  cos=0.9864  rho=-0.712
+    tau=0.4   calls= 16.6%  cos=0.9813  rho=-0.711
+    tau=0.6   calls= 11.9%  cos=0.9753  rho=-0.726
+    tau=0.9   calls=  8.5%  cos=0.9654  rho=-0.704
+    tau=1.4   calls=  6.0%  cos=0.9529  rho=-0.736
+  L=64 min_k=4:
+    tau=0.15  calls= 24.3%  cos=0.9850  rho=-0.793
+    tau=0.25  calls= 20.5%  cos=0.9839  rho=-0.759
+    tau=0.4   calls= 15.8%  cos=0.9805  rho=-0.728
+    tau=0.6   calls= 11.8%  cos=0.9749  rho=-0.734
+    tau=0.9   calls=  8.5%  cos=0.9652  rho=-0.705
+    tau=1.4   calls=  6.0%  cos=0.9528  rho=-0.736
+  L=64 min_k=8:
+    tau=0.15  calls= 13.8%  cos=0.9748  rho=-0.803
+    tau=0.25  calls= 13.4%  cos=0.9748  rho=-0.802
+    tau=0.4   calls= 12.2%  cos=0.9742  rho=-0.785
+    tau=0.6   calls= 10.4%  cos=0.9713  rho=-0.768
+    tau=0.9   calls=  8.2%  cos=0.9639  rho=-0.731
+    tau=1.4   calls=  5.9%  cos=0.9525  rho=-0.742
+  L=128 min_k=0:
+    tau=0.15  calls= 31.1%  cos=0.9928  rho=-0.727
+    tau=0.25  calls= 21.2%  cos=0.9904  rho=-0.732
+    tau=0.4   calls= 14.3%  cos=0.9865  rho=-0.731
+    tau=0.6   calls= 10.0%  cos=0.9818  rho=-0.746
+    tau=0.9   calls=  7.0%  cos=0.9739  rho=-0.737
+    tau=1.4   calls=  4.7%  cos=0.9626  rho=-0.761
+  L=128 min_k=4:
+    tau=0.15  calls= 23.4%  cos=0.9898  rho=-0.808
+    tau=0.25  calls= 19.0%  cos=0.9889  rho=-0.771
+    tau=0.4   calls= 13.9%  cos=0.9860  rho=-0.742
+    tau=0.6   calls=  9.9%  cos=0.9815  rho=-0.750
+    tau=0.9   calls=  7.0%  cos=0.9739  rho=-0.738
+    tau=1.4   calls=  4.7%  cos=0.9626  rho=-0.760
+  L=128 min_k=8:
+    tau=0.15  calls= 13.2%  cos=0.9829  rho=-0.830
+    tau=0.25  calls= 12.8%  cos=0.9829  rho=-0.827
+    tau=0.4   calls= 11.3%  cos=0.9823  rho=-0.799
+    tau=0.6   calls=  9.2%  cos=0.9797  rho=-0.779
+    tau=0.9   calls=  6.8%  cos=0.9733  rho=-0.755
+    tau=1.4   calls=  4.6%  cos=0.9626  rho=-0.765
+  [gated_film_unroll1_seed43]
+  L=32 min_k=0:
+    tau=0.15  calls= 40.7%  cos=0.9863  rho=-0.748
+    tau=0.25  calls= 29.3%  cos=0.9819  rho=-0.730
+    tau=0.4   calls= 20.7%  cos=0.9755  rho=-0.714
+    tau=0.6   calls= 15.1%  cos=0.9679  rho=-0.727
+    tau=0.9   calls= 11.1%  cos=0.9563  rho=-0.726
+    tau=1.4   calls=  7.9%  cos=0.9406  rho=-0.742
+  L=32 min_k=4:
+    tau=0.15  calls= 26.1%  cos=0.9780  rho=-0.794
+    tau=0.25  calls= 23.4%  cos=0.9773  rho=-0.775
+    tau=0.4   calls= 19.3%  cos=0.9736  rho=-0.738
+    tau=0.6   calls= 14.8%  cos=0.9674  rho=-0.745
+    tau=0.9   calls= 11.0%  cos=0.9560  rho=-0.727
+    tau=1.4   calls=  7.9%  cos=0.9406  rho=-0.742
+  L=32 min_k=8:
+    tau=0.15  calls= 15.2%  cos=0.9625  rho=-0.780
+    tau=0.25  calls= 15.1%  cos=0.9625  rho=-0.780
+    tau=0.4   calls= 14.1%  cos=0.9626  rho=-0.787
+    tau=0.6   calls= 12.2%  cos=0.9605  rho=-0.786
+    tau=0.9   calls= 10.4%  cos=0.9531  rho=-0.753
+    tau=1.4   calls=  7.8%  cos=0.9403  rho=-0.749
+  L=64 min_k=0:
+    tau=0.15  calls= 34.6%  cos=0.9900  rho=-0.729
+    tau=0.25  calls= 24.0%  cos=0.9864  rho=-0.717
+    tau=0.4   calls= 16.6%  cos=0.9815  rho=-0.708
+    tau=0.6   calls= 11.9%  cos=0.9747  rho=-0.706
+    tau=0.9   calls=  8.6%  cos=0.9657  rho=-0.726
+    tau=1.4   calls=  6.0%  cos=0.9522  rho=-0.743
+  L=64 min_k=4:
+    tau=0.15  calls= 24.3%  cos=0.9850  rho=-0.793
+    tau=0.25  calls= 20.6%  cos=0.9839  rho=-0.765
+    tau=0.4   calls= 15.7%  cos=0.9804  rho=-0.724
+    tau=0.6   calls= 11.8%  cos=0.9745  rho=-0.720
+    tau=0.9   calls=  8.5%  cos=0.9655  rho=-0.727
+    tau=1.4   calls=  6.0%  cos=0.9522  rho=-0.743
+  L=64 min_k=8:
+    tau=0.15  calls= 13.8%  cos=0.9746  rho=-0.801
+    tau=0.25  calls= 13.4%  cos=0.9746  rho=-0.799
+    tau=0.4   calls= 12.2%  cos=0.9739  rho=-0.783
+    tau=0.6   calls= 10.4%  cos=0.9710  rho=-0.767
+    tau=0.9   calls=  8.1%  cos=0.9641  rho=-0.744
+    tau=1.4   calls=  5.9%  cos=0.9519  rho=-0.744
+  L=128 min_k=0:
+    tau=0.15  calls= 31.3%  cos=0.9929  rho=-0.739
+    tau=0.25  calls= 21.3%  cos=0.9903  rho=-0.734
+    tau=0.4   calls= 14.4%  cos=0.9865  rho=-0.730
+    tau=0.6   calls= 10.1%  cos=0.9814  rho=-0.728
+    tau=0.9   calls=  7.0%  cos=0.9741  rho=-0.756
+    tau=1.4   calls=  4.7%  cos=0.9621  rho=-0.757
+  L=128 min_k=4:
+    tau=0.15  calls= 23.5%  cos=0.9897  rho=-0.809
+    tau=0.25  calls= 19.1%  cos=0.9888  rho=-0.775
+    tau=0.4   calls= 14.0%  cos=0.9861  rho=-0.742
+    tau=0.6   calls= 10.0%  cos=0.9813  rho=-0.738
+    tau=0.9   calls=  7.0%  cos=0.9740  rho=-0.758
+    tau=1.4   calls=  4.7%  cos=0.9621  rho=-0.757
+  L=128 min_k=8:
+    tau=0.15  calls= 13.2%  cos=0.9829  rho=-0.829
+    tau=0.25  calls= 12.8%  cos=0.9828  rho=-0.825
+    tau=0.4   calls= 11.3%  cos=0.9822  rho=-0.802
+    tau=0.6   calls=  9.3%  cos=0.9794  rho=-0.775
+    tau=0.9   calls=  6.8%  cos=0.9734  rho=-0.769
+    tau=1.4   calls=  4.7%  cos=0.9620  rho=-0.759

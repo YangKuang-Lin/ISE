@@ -1,0 +1,127 @@
+Environment: {'python_version': '3.11.9', 'torch_version': '2.12.1+cu132', 'cuda_version': '13.2', 'gpu_model': 'NVIDIA GeForce RTX 4070 Ti', 'gpu_count': 1, 'cpu_model': '13th Gen Intel(R) Core(TM) i7-13700K', 'cpu_count': 24, 'torch_threads': 16, 'platform': 'Windows-10-10.0.26200-SP0', 'packages': {'numpy': '2.0.2', 'scikit-learn': '1.6.0', 'scipy': '1.15.2', 'tqdm': '4.67.1', 'datasets': '4.3.0', 'sentence-transformers': '5.6.0', 'transformers': '5.3.0', 'model2vec': '0.8.2', 'matplotlib': '3.8.4'}}
+site-packages\requests\__init__.py:113: RequestsDependencyWarning: urllib3 (2.6.2) or chardet (7.4.3)/charset_normalizer (3.4.4) doesn't match a supported version!
+  warnings.warn(
+W0731 21:26:43.838000 50416 site-packages\torch\utils\_pytree.py:630] <enum 'KernelPreference'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+W0731 21:26:43.885000 50416 site-packages\torch\utils\_pytree.py:630] <enum 'ScaleCalculationMode'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+TensorFlow version 2.18.0 available.
+JAX version 0.5.0 available.
+Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+
+BertModel LOAD REPORT from: sentence-transformers/all-MiniLM-L6-v2
+Key                     | Status     |  |
+------------------------+------------+--+-
+embeddings.position_ids | UNEXPECTED |  |
+
+Notes:
+- UNEXPECTED	:can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+site-packages\torch\nn\modules\module.py:1369: UserWarning: expandable_segments not supported on this platform (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\c10/cuda/CUDAAllocatorConfig.h:40.)
+  return t.to(
+  loaded seeded causal student (2,838,784 params)
+src\experiments\students.py:151: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.encoder = nn.TransformerEncoder(layer, num_layers=num_layers)
+  loaded seeded bi student (2,838,784 params)
+
+  --- cuda N=32 (10 streams) ---
+     restart:    116.2 ms  calls=  23.0  fid=1.0000  min=1.0000
+      stale8:     14.1 ms  calls=   3.0  fid=0.9363  min=0.8091
+     hybrid8:     40.8 ms  calls=   3.0  fid=0.9625  min=0.8888
+     causal8:     48.0 ms  calls=   3.0  fid=0.8337  min=0.7241
+         bi8:     32.7 ms  calls=   3.0  fid=0.9431  min=0.8812
+
+  --- cuda N=64 (10 streams) ---
+     restart:    307.3 ms  calls=  55.0  fid=1.0000  min=1.0000
+      stale8:     35.8 ms  calls=   7.0  fid=0.9651  min=0.8091
+     hybrid8:     88.1 ms  calls=   7.0  fid=0.9783  min=0.8862
+     causal8:    132.0 ms  calls=   7.0  fid=0.8579  min=0.7222
+         bi8:    103.2 ms  calls=   7.0  fid=0.9510  min=0.8800
+
+  --- cuda N=128 (10 streams) ---
+     restart:    633.2 ms  calls= 119.0  fid=1.0000  min=1.0000
+      stale8:     87.9 ms  calls=  15.0  fid=0.9804  min=0.8091
+     hybrid8:    181.7 ms  calls=  15.0  fid=0.9860  min=0.8862
+     causal8:    257.5 ms  calls=  15.0  fid=0.8370  min=0.6868
+         bi8:    201.2 ms  calls=  15.0  fid=0.9291  min=0.7979
+Token indices sequence length is longer than the specified maximum sequence length for this model (264 > 256). Running this sequence through the model will result in indexing errors
+
+  --- cuda N=256 (10 streams) ---
+     restart:   1461.2 ms  calls= 247.0  fid=1.0000  min=1.0000
+      stale8:    182.5 ms  calls=  31.0  fid=0.9889  min=0.8091
+     hybrid8:    425.3 ms  calls=  31.0  fid=0.9882  min=0.8858
+     causal8:    609.3 ms  calls=  31.0  fid=0.7651  min=0.3768
+         bi8:    444.8 ms  calls=  31.0  fid=0.8062  min=0.5348
+
+  --- cuda N=512 (10 streams) ---
+     restart:   3351.4 ms  calls= 503.0  fid=1.0000  min=1.0000
+      stale8:    406.8 ms  calls=  63.0  fid=0.9945  min=0.8091
+     hybrid8:    897.3 ms  calls=  63.0  fid=0.9858  min=0.8733
+     causal8:   1203.9 ms  calls=  63.0  fid=0.6051  min=0.1730
+         bi8:    849.5 ms  calls=  63.0  fid=0.6405  min=0.2941
+
+  --- cuda N=1024 (10 streams) ---
+     restart:   8482.3 ms  calls=1015.0  fid=1.0000  min=1.0000
+      stale8:   1085.2 ms  calls= 127.0  fid=0.9973  min=0.8091
+     hybrid8:   2171.6 ms  calls= 127.0  fid=0.9843  min=0.8618
+     causal8:   2747.8 ms  calls= 127.0  fid=0.4375  min=0.0361
+         bi8:   2084.9 ms  calls= 127.0  fid=0.4694  min=0.1529
+Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+
+BertModel LOAD REPORT from: sentence-transformers/all-MiniLM-L6-v2
+Key                     | Status     |  |
+------------------------+------------+--+-
+embeddings.position_ids | UNEXPECTED |  |
+
+Notes:
+- UNEXPECTED	:can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+  loaded seeded causal student (2,838,784 params)
+src\experiments\students.py:151: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.encoder = nn.TransformerEncoder(layer, num_layers=num_layers)
+  loaded seeded bi student (2,838,784 params)
+
+  --- cpu N=32 (10 streams) ---
+     restart:    129.1 ms  calls=  23.0  fid=1.0000  min=1.0000
+      stale8:     14.2 ms  calls=   3.0  fid=0.9363  min=0.8091
+     hybrid8:     24.0 ms  calls=   3.0  fid=0.9625  min=0.8888
+     causal8:     42.7 ms  calls=   3.0  fid=0.8337  min=0.7241
+         bi8:     42.8 ms  calls=   3.0  fid=0.9431  min=0.8812
+
+  --- cpu N=64 (10 streams) ---
+     restart:    358.7 ms  calls=  55.0  fid=1.0000  min=1.0000
+      stale8:     44.7 ms  calls=   7.0  fid=0.9651  min=0.8091
+     hybrid8:     69.0 ms  calls=   7.0  fid=0.9783  min=0.8862
+     causal8:    104.1 ms  calls=   7.0  fid=0.8579  min=0.7222
+         bi8:    114.3 ms  calls=   7.0  fid=0.9510  min=0.8800
+
+  --- cpu N=128 (10 streams) ---
+     restart:    962.6 ms  calls= 119.0  fid=1.0000  min=1.0000
+      stale8:    111.1 ms  calls=  15.0  fid=0.9804  min=0.8091
+     hybrid8:    178.3 ms  calls=  15.0  fid=0.9860  min=0.8862
+     causal8:    263.3 ms  calls=  15.0  fid=0.8370  min=0.6868
+         bi8:    296.1 ms  calls=  15.0  fid=0.9291  min=0.7979
+Token indices sequence length is longer than the specified maximum sequence length for this model (264 > 256). Running this sequence through the model will result in indexing errors
+
+  --- cpu N=256 (10 streams) ---
+     restart:   2650.2 ms  calls= 247.0  fid=1.0000  min=1.0000
+      stale8:    335.2 ms  calls=  31.0  fid=0.9889  min=0.8091
+     hybrid8:    472.9 ms  calls=  31.0  fid=0.9882  min=0.8858
+     causal8:    696.4 ms  calls=  31.0  fid=0.7651  min=0.3768
+         bi8:    857.0 ms  calls=  31.0  fid=0.8062  min=0.5348
+
+  --- cpu N=512 (10 streams) ---
+     restart:   6916.5 ms  calls= 503.0  fid=1.0000  min=1.0000
+      stale8:    852.2 ms  calls=  63.0  fid=0.9945  min=0.8091
+     hybrid8:   1170.2 ms  calls=  63.0  fid=0.9858  min=0.8733
+     causal8:   1735.5 ms  calls=  63.0  fid=0.6051  min=0.1730
+         bi8:   2618.2 ms  calls=  63.0  fid=0.6405  min=0.2941
+
+  --- cpu N=1024 (10 streams) ---
+     restart:  16003.2 ms  calls=1015.0  fid=1.0000  min=1.0000
+      stale8:   1993.2 ms  calls= 127.0  fid=0.9973  min=0.8091
+     hybrid8:   2599.3 ms  calls= 127.0  fid=0.9843  min=0.8618
+     causal8:   4568.4 ms  calls= 127.0  fid=0.4375  min=0.0361
+         bi8:   8813.9 ms  calls= 127.0  fid=0.4694  min=0.1529
+  crossover cuda:hybrid8_beats_causal8: N >= 32
+  crossover cuda:hybrid8_beats_bi8: N >= 64
+  crossover cpu:hybrid8_beats_causal8: N >= 32
+  crossover cpu:hybrid8_beats_bi8: N >= 32
+Wrote results to experiments\results\crossover.json
+done.

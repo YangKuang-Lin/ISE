@@ -1,0 +1,26 @@
+site-packages\requests\__init__.py:113: RequestsDependencyWarning: urllib3 (2.6.2) or chardet (7.4.3)/charset_normalizer (3.4.4) doesn't match a supported version!
+  warnings.warn(
+W0723 17:45:21.769000 20800 site-packages\torch\utils\_pytree.py:630] <enum 'KernelPreference'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+W0723 17:45:21.811000 20800 site-packages\torch\utils\_pytree.py:630] <enum 'ScaleCalculationMode'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+
+BertModel LOAD REPORT from: sentence-transformers/all-MiniLM-L6-v2
+Key                     | Status     |  |
+------------------------+------------+--+-
+embeddings.position_ids | UNEXPECTED |  |
+
+Notes:
+- UNEXPECTED	:can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+site-packages\torch\nn\modules\module.py:1369: UserWarning: expandable_segments not supported on this platform (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\c10/cuda/CUDAAllocatorConfig.h:40.)
+  return t.to(
+== concat_mlp: 296,256 params ==
+Token indices sequence length is longer than the specified maximum sequence length for this model (321 > 256). Running this sequence through the model will result in indexing  cell=co  cell=concat_mlp params=  seed 41  seed 41: 1step=0.99261 retr=0.924 sts  cell=co  cell=concat_mlp params=  seed 42  seed 42: 1step=0.99268 retr=0.926 sts  cell=co  cell=concat_mlp params=  seed 43: 1step=0.99263 retr=0.926 sts=0.8163
+== gated_residual: 518,016 params ==
+  cell=gated_residual params=518,016
+  seed 41: 1step=0.99220 retr=0.930 sts=0.8175
+  cell=gated_residual params=518,016
+  seed 42: 1step=0.99227 retr=0.926 sts=0.8165
+  cell=gated_residual params=518,016
+  seed 43: 1step=0.99217 retr=0.922 sts=0.8159
+concat_mlp      params= 296,256 1step=0.99264 horizon=6 cos64=0.733 retr=0.925 sts=0.8147
+gated_residual  params= 518,016 1step=0.99221 horizon=5 cos64=0.736 retr=0.926 sts=0.8166
+=0.8166

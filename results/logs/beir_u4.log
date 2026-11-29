@@ -1,0 +1,33 @@
+site-packages\requests\__init__.py:113: RequestsDependencyWarning: urllib3 (2.6.2) or chardet (7.4.3)/charset_normalizer (3.4.4) doesn't match a supported version!
+  warnings.warn(
+W0727 11:11:25.586000 17432 site-packages\torch\utils\_pytree.py:630] <enum 'KernelPreference'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+W0727 11:11:25.629000 17432 site-packages\torch\utils\_pytree.py:630] <enum 'ScaleCalculationMode'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+
+BertModel LOAD REPORT from: sentence-transformers/all-MiniLM-L6-v2
+Key                     | Status     |  |
+------------------------+------------+--+-
+embeddings.position_ids | UNEXPECTED |  |
+
+Notes:
+- UNEXPECTED	:can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+site-packages\torch\nn\modules\module.py:1369: UserWarning: expandable_segments not supported on this platform (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\c10/cuda/CUDAAllocatorConfig.h:40.)
+  return t.to(
+  corpus=5183 docs | queries=300 (of 300 judged)
+  [gated_film_u4full_seed41.pt] teacher=64.51  static=7.43  seed_n10=43.44  ise_n10=54.20  ise_n10_callfrac=5.70  hybrid8_n10=62.53  hybrid8_n10_callfrac=9.19  adaptive_n10=61.84  adaptive_n10_callfrac=10.24  stale8_n10=58.58
+  [gated_film_u4full_seed42.pt] teacher=64.51  static=7.43  seed_n10=43.44  ise_n10=53.54  ise_n10_callfrac=5.70  hybrid8_n10=62.46  hybrid8_n10_callfrac=9.19  adaptive_n10=60.98  adaptive_n10_callfrac=10.22  stale8_n10=58.58
+  [gated_film_u4full_seed43.pt] teacher=64.51  static=7.43  seed_n10=43.44  ise_n10=53.94  ise_n10_callfrac=5.70  hybrid8_n10=62.36  hybrid8_n10_callfrac=9.19  adaptive_n10=61.86  adaptive_n10_callfrac=10.22  stale8_n10=58.58
+  hybrid8_n10_vs_stale8_n10: diff=+3.87 nDCG  p=0.0000  CI95=[+2.10, +5.76]
+  hybrid8_n10_vs_adaptive_n10: diff=+0.89 nDCG  p=0.3204  CI95=[-0.86, +2.71]
+  hybrid8_n10_vs_ise_n10: diff=+8.55 nDCG  p=0.0000  CI95=[+5.90, +11.42]
+  teacher_vs_hybrid8_n10: diff=+2.06 nDCG  p=0.0146  CI95=[+0.39, +3.75]
+  ----------------------------------------------
+  teacher        nDCG@10 = 64.51  retention = 100.0%  (+-0.00)
+  static         nDCG@10 =  7.43  retention =  11.5%  (+-0.00)
+  seed_n10       nDCG@10 = 43.44  retention =  67.3%  (+-0.00)
+  ise_n10        nDCG@10 = 53.90  retention =  83.5%  (+-0.27)
+  ise_n10_callfrac     teacher calls =   5.7% of tokens
+  hybrid8_n10    nDCG@10 = 62.45  retention =  96.8%  (+-0.07)
+  hybrid8_n10_callfrac teacher calls =   9.2% of tokens
+  adaptive_n10   nDCG@10 = 61.56  retention =  95.4%  (+-0.41)
+  adaptive_n10_callfrac teacher calls =  10.2% of tokens
+  stale8_n10     nDCG@10 = 58.58  retention =  90.8%  (+-0.00)

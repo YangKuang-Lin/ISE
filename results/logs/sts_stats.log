@@ -1,0 +1,21 @@
+site-packages\requests\__init__.py:113: RequestsDependencyWarning: urllib3 (2.6.2) or chardet (7.4.3)/charset_normalizer (3.4.4) doesn't match a supported version!
+  warnings.warn(
+W0726 01:28:11.829000 45944 site-packages\torch\utils\_pytree.py:630] <enum 'KernelPreference'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+W0726 01:28:11.870000 45944 site-packages\torch\utils\_pytree.py:630] <enum 'ScaleCalculationMode'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+
+BertModel LOAD REPORT from: sentence-transformers/all-MiniLM-L6-v2
+Key                     | Status     |  |
+------------------------+------------+--+-
+embeddings.position_ids | UNEXPECTED |  |
+
+Notes:
+- UNEXPECTED	:can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+  STS12    median=   12  mean= 13.9
+  STS13    median=    8  mean= 10.7
+  STS14    median=   10  mean= 11.4
+  STS15    median=   11  mean= 12.2
+  STS16    median=   12  mean= 13.9
+  STS-B    median=   10  mean= 12.2
+  SICK-R   median=    9  mean= 10.0
+  n0=4,K=8: first reset at token 12 fires for 36.2% of sentences; mean 7.4 incremental steps
+  n0=10,K=8: first reset at token 18 fires for 11.8% of sentences; mean 2.7 incremental steps

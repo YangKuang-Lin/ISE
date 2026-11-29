@@ -1,0 +1,20 @@
+site-packages\requests\__init__.py:113: RequestsDependencyWarning: urllib3 (2.6.2) or chardet (7.4.3)/charset_normalizer (3.4.4) doesn't match a supported version!
+  warnings.warn(
+W0727 16:52:46.377000 16996 site-packages\torch\utils\_pytree.py:630] <enum 'KernelPreference'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+W0727 16:52:46.425000 16996 site-packages\torch\utils\_pytree.py:630] <enum 'ScaleCalculationMode'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+
+BertModel LOAD REPORT from: BAAI/bge-base-en-v1.5
+Key                     | Status     |  |
+------------------------+------------+--+-
+embeddings.position_ids | UNEXPECTED |  |
+
+Notes:
+- UNEXPECTED	:can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+site-packages\torch\nn\modules\module.py:1369: UserWarning: expandable_segments not supported on this platform (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\c10/cuda/CUDAAllocatorConfig.h:40.)
+  return t.to(
+  teacher=BAAI/bge-base-en-v1.5 dim=768 hidden=384 layers=3 epochs=60 lr=0.0003 normalize_state=False
+Token indices sequence length is longer than the specified maximum sequence length for this model (645 > 512). Running this sequence through the model will result in indexing errors
+  cell=gated_film params=3,844,224
+  cell=gated_film params=3,844,224
+  cell=gated_film params=3,844,224
+Main: {'mean': 0.9926829941617618, 'std': 2.5681348167362918e-05, 'n': 3} {'mean': 0.8593333333333334, 'std': 0.04514667454223203, 'n': 3} {'mean': 0.8589553869617058, 'std': 0.0013906422835915603, 'n': 3}

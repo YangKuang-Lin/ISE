@@ -1,0 +1,47 @@
+site-packages\requests\__init__.py:113: RequestsDependencyWarning: urllib3 (2.6.2) or chardet (7.4.3)/charset_normalizer (3.4.4) doesn't match a supported version!
+  warnings.warn(
+W0723 01:53:23.161000 16224 site-packages\torch\utils\_pytree.py:630] <enum 'KernelPreference'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+W0723 01:53:23.205000 16224 site-packages\torch\utils\_pytree.py:630] <enum 'ScaleCalculationMode'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+
+BertModel LOAD REPORT from: sentence-transformers/all-MiniLM-L6-v2
+Key                     | Status     |  |
+------------------------+------------+--+-
+embeddings.position_ids | UNEXPECTED |  |
+
+Notes:
+- UNEXPECTED	:can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+site-packages\torch\nn\modules\module.py:1369: UserWarning: expandable_segments not supported on this platform (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\c10/cuda/CUDAAllocatorConfig.h:40.)
+  return t.to(
+Token indices sequence length is longer than the specified maximum sequence length for this model (321 > 256). Running this sequence through the model will result in indexing errors
+== h384_l4: 4,288,896 params ==
+  cell=gated_film params=4,288,896
+  seed 41: 1step=0.99461 retr=0.968 sts=0.8371
+  cell=gated_film params=4,288,896
+  seed 42: 1step=0.99467 retr=0.980 sts=0.8378
+  cell=gated_film params=4,288,896
+  seed 43: 1step=0.99463 retr=0.962 sts=0.8362
+== h96_l3: 297,696 params ==
+  cell=gated_film params=297,696
+  seed 41: 1step=0.99245 retr=0.926 sts=0.8161
+  cell=gated_film params=297,696
+  seed 42: 1step=0.99251 retr=0.934 sts=0.8161
+  cell=gated_film params=297,696
+  seed 43: 1step=0.99242 retr=0.916 sts=0.8154
+== h48_l2: 88,800 params ==
+  cell=gated_film params=88,800
+  seed 41: 1step=0.99124 retr=0.852 sts=0.7876
+  cell=gated_film params=88,800
+  seed 42: 1step=0.99133 retr=0.850 sts=0.7892
+  cell=gated_film params=88,800
+  seed 43: 1step=0.99121 retr=0.832 sts=0.7894
+== h24_l2: 36,528 params ==
+  cell=gated_film params=36,528
+  seed 41: 1step=0.99046 retr=0.760 sts=0.7670
+  cell=gated_film params=36,528
+  seed 42: 1step=0.99055 retr=0.760 sts=0.7662
+  cell=gated_film params=36,528
+  seed 43: 1step=0.99043 retr=0.766 sts=0.7662
+h384_l4  params=4,288,896 1step=0.99464 horizon=12 cos64=0.799 retr=0.970 sts=0.8370
+h96_l3   params=  297,696 1step=0.99246 horizon=6 cos64=0.755 retr=0.925 sts=0.8159
+h48_l2   params=   88,800 1step=0.99126 horizon=4 cos64=0.700 retr=0.845 sts=0.7887
+h24_l2   params=   36,528 1step=0.99048 horizon=4 cos64=0.668 retr=0.762 sts=0.7664

@@ -1,0 +1,22 @@
+site-packages\requests\__init__.py:113: RequestsDependencyWarning: urllib3 (2.6.2) or chardet (7.4.3)/charset_normalizer (3.4.4) doesn't match a supported version!
+  warnings.warn(
+W0727 15:49:21.153000 23396 site-packages\torch\utils\_pytree.py:630] <enum 'KernelPreference'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+W0727 15:49:21.231000 23396 site-packages\torch\utils\_pytree.py:630] <enum 'ScaleCalculationMode'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+
+BertModel LOAD REPORT from: sentence-transformers/all-MiniLM-L6-v2
+Key                     | Status     |  |
+------------------------+------------+--+-
+embeddings.position_ids | UNEXPECTED |  |
+
+Notes:
+- UNEXPECTED	:can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+site-packages\torch\nn\modules\module.py:1369: UserWarning: expandable_segments not supported on this platform (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\c10/cuda/CUDAAllocatorConfig.h:40.)
+  return t.to(
+Token indices sequence length is longer than the specified maximum sequence length for this model (321 > 256). Running this sequence through the model will result in indexing errors
+  ridge fit on 215,338 triples (768->384, lambda=1.0)
+  single-step cos=0.99153  zero=0.98941  err.red=20.0%
+  horizon=4  cos@64=0.728  retr=92.4
+  momentum beta=0.25: cos@64=0.618 horizon=3
+  momentum beta=0.5: cos@64=0.600 horizon=2
+  momentum beta=0.9: cos@64=0.362 horizon=2
+  best beta=0.25: hold cos@64=0.622  momentum retr=60.0

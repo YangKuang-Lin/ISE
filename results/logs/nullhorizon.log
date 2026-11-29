@@ -1,0 +1,56 @@
+site-packages\requests\__init__.py:113: RequestsDependencyWarning: urllib3 (2.6.2) or chardet (7.4.3)/charset_normalizer (3.4.4) doesn't match a supported version!
+  warnings.warn(
+W0727 22:01:11.048000 27056 site-packages\torch\utils\_pytree.py:630] <enum 'KernelPreference'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+W0727 22:01:11.094000 27056 site-packages\torch\utils\_pytree.py:630] <enum 'ScaleCalculationMode'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+
+BertModel LOAD REPORT from: sentence-transformers/all-MiniLM-L6-v2
+Key                     | Status     |  |
+------------------------+------------+--+-
+embeddings.position_ids | UNEXPECTED |  |
+
+Notes:
+- UNEXPECTED	:can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+site-packages\torch\nn\modules\module.py:1369: UserWarning: expandable_segments not supported on this platform (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\c10/cuda/CUDAAllocatorConfig.h:40.)
+  return t.to(
+Token indices sequence length is longer than the specified maximum sequence length for this model (467 > 256). Running this sequence through the model will result in indexing errors
+  minilm: null h=  3 cell h= 10 ratio=3.3333333333333335  residual wiki=2.40 scifact=2.52 fiqa=3.71
+
+BertModel LOAD REPORT from: intfloat/e5-base-v2
+Key                     | Status     |  |
+------------------------+------------+--+-
+embeddings.position_ids | UNEXPECTED |  |
+
+Notes:
+- UNEXPECTED	:can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Token indices sequence length is longer than the specified maximum sequence length for this model (561 > 512). Running this sequence through the model will result in indexing errors
+      e5: null h= 11 cell h= 40 ratio=3.6363636363636362  residual wiki=1.28 scifact=1.17 fiqa=1.41
+
+BertModel LOAD REPORT from: BAAI/bge-base-en-v1.5
+Key                     | Status     |  |
+------------------------+------------+--+-
+embeddings.position_ids | UNEXPECTED |  |
+
+Notes:
+- UNEXPECTED	:can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Token indices sequence length is longer than the specified maximum sequence length for this model (561 > 512). Running this sequence through the model will result in indexing errors
+     bge: null h=  4 cell h= 11 ratio=2.75  residual wiki=2.28 scifact=1.82 fiqa=2.15
+
+MPNetModel LOAD REPORT from: sentence-transformers/all-mpnet-base-v2
+Key                     | Status     |  |
+------------------------+------------+--+-
+embeddings.position_ids | UNEXPECTED |  |
+
+Notes:
+- UNEXPECTED	:can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Token indices sequence length is longer than the specified maximum sequence length for this model (467 > 384). Running this sequence through the model will result in indexing errors
+   mpnet: null h=  2 cell h=  4 ratio=2.0  residual wiki=2.97 scifact=2.90 fiqa=5.24
+
+BertModel LOAD REPORT from: thenlper/gte-large
+Key                     | Status     |  |
+------------------------+------------+--+-
+embeddings.position_ids | UNEXPECTED |  |
+
+Notes:
+- UNEXPECTED	:can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Token indices sequence length is longer than the specified maximum sequence length for this model (561 > 512). Running this sequence through the model will result in indexing errors
+     gte: null h= 65 cell h= 65 ratio=cens.  residual wiki=0.91 scifact=1.43 fiqa=1.26

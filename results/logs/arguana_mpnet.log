@@ -1,0 +1,28 @@
+Environment: {'python_version': '3.11.9', 'torch_version': '2.12.1+cu132', 'cuda_version': '13.2', 'gpu_model': 'NVIDIA GeForce RTX 4070 Ti', 'gpu_count': 1, 'cpu_model': '13th Gen Intel(R) Core(TM) i7-13700K', 'cpu_count': 24, 'torch_threads': 16, 'platform': 'Windows-10-10.0.26200-SP0', 'packages': {'numpy': '2.0.2', 'scikit-learn': '1.6.0', 'scipy': '1.15.2', 'tqdm': '4.67.1', 'datasets': '4.3.0', 'sentence-transformers': '5.6.0', 'transformers': '5.3.0', 'model2vec': '0.8.2', 'matplotlib': '3.8.4'}}
+site-packages\requests\__init__.py:113: RequestsDependencyWarning: urllib3 (2.6.2) or chardet (7.4.3)/charset_normalizer (3.4.4) doesn't match a supported version!
+  warnings.warn(
+W0801 18:50:07.311000 14952 site-packages\torch\utils\_pytree.py:630] <enum 'KernelPreference'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+W0801 18:50:07.353000 14952 site-packages\torch\utils\_pytree.py:630] <enum 'ScaleCalculationMode'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+TensorFlow version 2.18.0 available.
+JAX version 0.5.0 available.
+Loading SentenceTransformer model from sentence-transformers/all-mpnet-base-v2.
+
+MPNetModel LOAD REPORT from: sentence-transformers/all-mpnet-base-v2
+Key                     | Status     |  |
+------------------------+------------+--+-
+embeddings.position_ids | UNEXPECTED |  |
+
+Notes:
+- UNEXPECTED	:can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+site-packages\torch\nn\modules\module.py:1369: UserWarning: expandable_segments not supported on this platform (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\c10/cuda/CUDAAllocatorConfig.h:40.)
+  return t.to(
+  corpus=8674 docs | queries=1406 (of 1406 judged)
+Token indices sequence length is longer than the specified maximum sequence length for this model (398 > 384). Running this sequence through the model will result in indexing errors
+  [gated_film_mpnet_unroll1_seed41.pt] teacher=36.22  static=0.67  seed_n10=25.83  ise_n10=21.76  ise_n10_callfrac=0.53  hybrid8_n10=35.98  hybrid8_n10_callfrac=12.10  adaptive_n10=36.09  adaptive_n10_callfrac=6.92  stale8_n10=35.86
+  [gated_film_mpnet_unroll1_seed42.pt] teacher=36.22  static=0.67  seed_n10=25.83  ise_n10=20.29  ise_n10_callfrac=0.53  hybrid8_n10=36.10  hybrid8_n10_callfrac=12.10  adaptive_n10=36.04  adaptive_n10_callfrac=6.84  stale8_n10=35.86
+  [gated_film_mpnet_unroll1_seed43.pt] teacher=36.22  static=0.67  seed_n10=25.83  ise_n10=22.93  ise_n10_callfrac=0.53  hybrid8_n10=35.93  hybrid8_n10_callfrac=12.10  adaptive_n10=35.99  adaptive_n10_callfrac=6.73  stale8_n10=35.86
+  hybrid8_n10_vs_stale8_n10: diff=+0.14 nDCG  p=0.3336  CI95=[-0.14, +0.42]
+  teacher_vs_hybrid8_n10: diff=+0.22 nDCG  p=0.3104  CI95=[-0.19, +0.64]
+  hybrid8_n10_vs_ise_n10: diff=+14.35 nDCG  p=0.0000  CI95=[+12.90, +15.73]
+  hybrid8_n10_vs_adaptive_n10: diff=-0.03 nDCG  p=0.8134  CI95=[-0.32, +0.25]
+Wrote results to experiments\results\beir_arguana_mpnet.json

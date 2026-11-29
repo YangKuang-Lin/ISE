@@ -1,0 +1,32 @@
+  ISE         b1/g512:    3087.0 tok/s     26.5 MB
+  GRU         b1/g512:    4870.9 tok/s     36.2 MB
+  TF_cached   b1/g512:     770.5 tok/s     49.0 MB
+  TF_nocache  b1/g512:     752.3 tok/s     56.2 MB
+  ISE         b1/g1024:    3147.1 tok/s     26.5 MB
+  GRU         b1/g1024:    4782.5 tok/s     36.2 MB
+  TF_cached   b1/g1024:     782.5 tok/s     60.2 MB
+  TF_nocache  b1/g1024:     786.8 tok/s    128.0 MB
+  ISE         b1/g2048:    2983.4 tok/s     26.5 MB
+  GRU         b1/g2048:    4624.1 tok/s     36.2 MB
+  TF_cached   b1/g2048:     763.6 tok/s     73.1 MB
+  TF_nocache  b1/g2048:     375.3 tok/s    358.1 MB
+  ISE         b4/g512:   12595.3 tok/s     26.7 MB
+  GRU         b4/g512:   16541.4 tok/s     36.4 MB
+  TF_cached   b4/g512:    2907.8 tok/s     76.3 MB
+  TF_nocache  b4/g512:    2347.7 tok/s    100.6 MB
+  ISE         b4/g1024:   11672.4 tok/s     26.7 MB
+  GRU         b4/g1024:   14670.0 tok/s     36.4 MB
+  TF_cached   b4/g1024:    2946.8 tok/s    107.6 MB
+  TF_nocache  b4/g1024:    1552.3 tok/s    368.8 MB
+  ISE         b4/g2048:   12140.9 tok/s     26.7 MB
+  GRU         b4/g2048:   15933.2 tok/s     36.4 MB
+  TF_cached   b4/g2048:    2864.0 tok/s    171.7 MB
+  TF_nocache  b4/g2048: FAILED -- Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
+(!) 1 cell(s) did not produce a measurement:
+    b4/g2048/TF_nocache: Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
+(!) 3 of 24 cells show a wide repetition spread, which indicates background load rather than model cost; re-run these on an idle machine before using them:
+    b4/g512/ISE: [5440.7, 6894.6, 6935.4, 7546.1, 8762.3, 9577.3, 10760.9, 12050.4, 12595.3]
+    b4/g1024/ISE: [4603.4, 4798.2, 5436.6, 5520.2, 5525.4, 5767.8, 7822.2, 8193.5, 11672.4]
+    b4/g1024/GRU: [8741.9, 9497.9, 10800.1, 11027.9, 11516.1, 13119.0, 13323.0, 13877.6, 14670.0]

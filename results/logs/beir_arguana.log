@@ -1,0 +1,34 @@
+site-packages\requests\__init__.py:113: RequestsDependencyWarning: urllib3 (2.6.2) or chardet (7.4.3)/charset_normalizer (3.4.4) doesn't match a supported version!
+  warnings.warn(
+W0728 21:29:31.327000 21880 site-packages\torch\utils\_pytree.py:630] <enum 'KernelPreference'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+W0728 21:29:31.386000 21880 site-packages\torch\utils\_pytree.py:630] <enum 'ScaleCalculationMode'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+
+BertModel LOAD REPORT from: sentence-transformers/all-MiniLM-L6-v2
+Key                     | Status     |  |
+------------------------+------------+--+-
+embeddings.position_ids | UNEXPECTED |  |
+
+Notes:
+- UNEXPECTED	:can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+site-packages\torch\nn\modules\module.py:1369: UserWarning: expandable_segments not supported on this platform (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\c10/cuda/CUDAAllocatorConfig.h:40.)
+  return t.to(
+  corpus=8674 docs | queries=300 (of 1406 judged)
+Token indices sequence length is longer than the specified maximum sequence length for this model (263 > 256). Running this sequence through the model will result in indexing errors
+  [gated_film_unroll1_seed41.pt] teacher=40.59  static=4.39  seed_n10=29.89  ise_n10=27.45  ise_n10_callfrac=0.53  hybrid8_n10=41.03  hybrid8_n10_callfrac=12.09  adaptive_n10=40.61  adaptive_n10_callfrac=8.42  stale8_n10=40.78
+  [gated_film_unroll1_seed42.pt] teacher=40.59  static=4.39  seed_n10=29.89  ise_n10=28.77  ise_n10_callfrac=0.53  hybrid8_n10=41.02  hybrid8_n10_callfrac=12.09  adaptive_n10=40.89  adaptive_n10_callfrac=8.36  stale8_n10=40.78
+  [gated_film_unroll1_seed43.pt] teacher=40.59  static=4.39  seed_n10=29.89  ise_n10=32.81  ise_n10_callfrac=0.53  hybrid8_n10=40.95  hybrid8_n10_callfrac=12.09  adaptive_n10=40.57  adaptive_n10_callfrac=8.50  stale8_n10=40.78
+  hybrid8_n10_vs_stale8_n10: diff=+0.22 nDCG  p=0.5328  CI95=[-0.47, +0.91]
+  hybrid8_n10_vs_adaptive_n10: diff=+0.31 nDCG  p=0.2030  CI95=[-0.16, +0.80]
+  hybrid8_n10_vs_ise_n10: diff=+11.32 nDCG  p=0.0000  CI95=[+8.99, +13.66]
+  teacher_vs_hybrid8_n10: diff=-0.41 nDCG  p=0.2354  CI95=[-1.09, +0.27]
+  ----------------------------------------------
+  teacher        nDCG@10 = 40.59  retention = 100.0%  (+-0.00)
+  static         nDCG@10 =  4.39  retention =  10.8%  (+-0.00)
+  seed_n10       nDCG@10 = 29.89  retention =  73.6%  (+-0.00)
+  ise_n10        nDCG@10 = 29.68  retention =  73.1%  (+-2.28)
+  ise_n10_callfrac     teacher calls =   0.5% of tokens
+  hybrid8_n10    nDCG@10 = 41.00  retention = 101.0%  (+-0.03)
+  hybrid8_n10_callfrac teacher calls =  12.1% of tokens
+  adaptive_n10   nDCG@10 = 40.69  retention = 100.3%  (+-0.14)
+  adaptive_n10_callfrac teacher calls =   8.4% of tokens
+  stale8_n10     nDCG@10 = 40.78  retention = 100.5%  (+-0.00)

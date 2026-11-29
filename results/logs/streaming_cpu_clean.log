@@ -1,0 +1,20 @@
+site-packages\requests\__init__.py:113: RequestsDependencyWarning: urllib3 (2.6.2) or chardet (7.4.3)/charset_normalizer (3.4.4) doesn't match a supported version!
+  warnings.warn(
+W0722 10:40:21.663000 36136 site-packages\torch\utils\_pytree.py:630] <enum 'KernelPreference'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+W0722 10:40:21.707000 36136 site-packages\torch\utils\_pytree.py:630] <enum 'ScaleCalculationMode'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+
+BertModel LOAD REPORT from: sentence-transformers/all-MiniLM-L6-v2
+Key                     | Status     |  |
+------------------------+------------+--+-
+embeddings.position_ids | UNEXPECTED |  |
+
+Notes:
+- UNEXPECTED	:can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Token indices sequence length is longer than the specified maximum sequence length for this model (321 > 256). Running this sequence through the model will result in indexing errors
+src\run_streaming.py:142: RuntimeWarning: Mean of empty slice
+  "peak_mb": float(np.nanmean(a[:, 1])),
+  N=  128   restart:    895.6 ms      nan MB  calls= 119.0  fid=1.0000  speedup=1.0x
+  N=  128   hybrid8:    194.4 ms      nan MB  calls=  15.0  fid=0.9889  speedup=4.61x
+  N=  128  hybrid16:    137.3 ms      nan MB  calls=   8.0  fid=0.9772  speedup=6.52x
+  N=  128  hybrid32:     94.5 ms      nan MB  calls=   4.0  fid=0.9526  speedup=9.48x
+  N=  128       ise:     68.0 ms      nan MB  calls=   1.0  fid=0.8140  speedup=13.16x

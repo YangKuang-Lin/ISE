@@ -1,0 +1,32 @@
+site-packages\requests\__init__.py:113: RequestsDependencyWarning: urllib3 (2.6.2) or chardet (7.4.3)/charset_normalizer (3.4.4) doesn't match a supported version!
+  warnings.warn(
+W0723 13:44:46.278000 29100 site-packages\torch\utils\_pytree.py:630] <enum 'KernelPreference'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+W0723 13:44:46.321000 29100 site-packages\torch\utils\_pytree.py:630] <enum 'ScaleCalculationMode'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+
+BertModel LOAD REPORT from: sentence-transformers/all-MiniLM-L6-v2
+Key                     | Status     |  |
+------------------------+------------+--+-
+embeddings.position_ids | UNEXPECTED |  |
+
+Notes:
+- UNEXPECTED	:can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+site-packages\torch\nn\modules\module.py:1369: UserWarning: expandable_segments not supported on this platform (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\c10/cuda/CUDAAllocatorConfig.h:40.)
+  return t.to(
+Token indices sequence length is longer than the specified maximum sequence length for this model (467 > 256). Running this sequence through the model will result in indexing errors
+  100 docs | steps=64 n0=10 resets=3
+  [gated_film_unroll1_seed41] adaptive=0.9606  content=0.9300  filler=0.9336  teacher=0.9279  even=0.9566  random=0.9370
+  [gated_film_unroll1_seed42] adaptive=0.9610  content=0.9334  filler=0.9334  teacher=0.9289  even=0.9574  random=0.9381
+  [gated_film_unroll1_seed43] adaptive=0.9608  content=0.9312  filler=0.9300  teacher=0.9287  even=0.9570  random=0.9373
+
+  === reset placement at a fixed budget (3-seed mean) ===
+    adaptive  fidelity=0.9608 +- 0.0002
+    teacher   fidelity=0.9285 +- 0.0004
+    even      fidelity=0.9570 +- 0.0003
+    content   fidelity=0.9315 +- 0.0014
+    random    fidelity=0.9375 +- 0.0004
+    filler    fidelity=0.9323 +- 0.0017
+
+  content - filler   = -0.0008  (content matters)
+  even - content     = +0.0255  (naive content clusters)
+  adaptive - even    = +0.0038  (equal-drift spacing wins)
+  (seed noise ~0.0007)

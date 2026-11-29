@@ -1,0 +1,38 @@
+site-packages\requests\__init__.py:113: RequestsDependencyWarning: urllib3 (2.6.2) or chardet (7.4.3)/charset_normalizer (3.4.4) doesn't match a supported version!
+  warnings.warn(
+W0723 13:38:20.359000 18848 site-packages\torch\utils\_pytree.py:630] <enum 'KernelPreference'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+W0723 13:38:20.395000 18848 site-packages\torch\utils\_pytree.py:630] <enum 'ScaleCalculationMode'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+
+BertModel LOAD REPORT from: sentence-transformers/all-MiniLM-L6-v2
+Key                     | Status     |  |
+------------------------+------------+--+-
+embeddings.position_ids | UNEXPECTED |  |
+
+Notes:
+- UNEXPECTED	:can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+site-packages\torch\nn\modules\module.py:1369: UserWarning: expandable_segments not supported on this platform (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\c10/cuda/CUDAAllocatorConfig.h:40.)
+  return t.to(
+Token indices sequence length is longer than the specified maximum sequence length for this model (467 > 256). Running this sequence through the model will result in indexing errors
+  100 eval docs | steps=64 n0=10 gaps=[8, 16, 16, 24] (3 resets)
+  [gated_film_unroll1_seed41]  even=0.9566 front=0.9467 back=0.9145
+  [gated_film_unroll1_seed42]  even=0.9574 front=0.9472 back=0.9162
+  [gated_film_unroll1_seed43]  even=0.9570 front=0.9472 back=0.9145
+
+  === placement isolation (same gaps, permuted order) ===
+    perm:8-16-16-24          fid=0.9607  resets@[8, 24, 40]
+    perm:8-16-24-16          fid=0.9587  resets@[8, 24, 48]
+    perm:16-8-16-24          fid=0.9566  resets@[16, 24, 40]
+    perm:8-24-16-16          fid=0.9558  resets@[8, 32, 48]
+    perm:16-16-8-24          fid=0.9553  resets@[16, 32, 40]
+    perm:16-8-24-16          fid=0.9546  resets@[16, 24, 48]
+    perm:16-16-24-8          fid=0.9544  resets@[16, 32, 56]
+    perm:16-24-16-8          fid=0.9510  resets@[16, 40, 56]
+    perm:16-24-8-16          fid=0.9507  resets@[16, 40, 48]
+    perm:24-8-16-16          fid=0.9476  resets@[24, 32, 48]
+    perm:24-16-16-8          fid=0.9470  resets@[24, 40, 56]
+    perm:24-16-8-16          fid=0.9466  resets@[24, 40, 48]
+
+  perm range = 0.0141 (vs mean across-seed std 0.0003)
+  VERDICT: PLACEMENT MATTERS: range exceeds seed noise
+
+  even=0.9570 front=0.9470 back=0.9150

@@ -1,0 +1,37 @@
+site-packages\requests\__init__.py:113: RequestsDependencyWarning: urllib3 (2.6.2) or chardet (7.4.3)/charset_normalizer (3.4.4) doesn't match a supported version!
+  warnings.warn(
+W0725 22:44:14.768000 41376 site-packages\torch\utils\_pytree.py:630] <enum 'KernelPreference'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+W0725 22:44:14.813000 41376 site-packages\torch\utils\_pytree.py:630] <enum 'ScaleCalculationMode'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+
+MPNetModel LOAD REPORT from: sentence-transformers/all-mpnet-base-v2
+Key                     | Status     |  |
+------------------------+------------+--+-
+embeddings.position_ids | UNEXPECTED |  |
+
+Notes:
+- UNEXPECTED	:can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+site-packages\torch\nn\modules\module.py:1369: UserWarning: expandable_segments not supported on this platform (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\c10/cuda/CUDAAllocatorConfig.h:40.)
+  return t.to(
+  [gated_film_mpnet_unroll1_seed41] STS12    teacher=72.64  ise_n10=66.84  ise_n4=47.73  hybrid8_n4=53.43  adaptive_n4=56.03  static=34.68
+  [gated_film_mpnet_unroll1_seed41] STS13    teacher=83.48  ise_n10=81.78  ise_n4=67.22  hybrid8_n4=69.72  adaptive_n4=75.45  static=36.04
+  [gated_film_mpnet_unroll1_seed41] STS14    teacher=78.00  ise_n10=70.24  ise_n4=51.41  hybrid8_n4=61.37  adaptive_n4=64.54  static=35.34
+  [gated_film_mpnet_unroll1_seed41] STS15    teacher=85.66  ise_n10=82.27  ise_n4=67.35  hybrid8_n4=73.41  adaptive_n4=77.27  static=44.99
+  [gated_film_mpnet_unroll1_seed41] STS16    teacher=80.03  ise_n10=73.80  ise_n4=47.32  hybrid8_n4=57.28  adaptive_n4=60.73  static=39.58
+  [gated_film_mpnet_unroll1_seed41] STS-B    teacher=83.42  ise_n10=80.02  ise_n4=52.15  hybrid8_n4=59.58  adaptive_n4=61.70  static=36.39
+  [gated_film_mpnet_unroll1_seed41] SICK-R   teacher=80.59  ise_n10=78.44  ise_n4=57.34  hybrid8_n4=61.47  adaptive_n4=62.84  static=54.14
+  [gated_film_mpnet_unroll1_seed42] STS12    teacher=72.64  ise_n10=67.51  ise_n4=49.83  hybrid8_n4=53.67  adaptive_n4=56.16  static=34.68
+  [gated_film_mpnet_unroll1_seed42] STS13    teacher=83.48  ise_n10=81.70  ise_n4=66.62  hybrid8_n4=69.04  adaptive_n4=75.82  static=36.04
+  [gated_film_mpnet_unroll1_seed42] STS14    teacher=78.00  ise_n10=70.51  ise_n4=51.31  hybrid8_n4=61.24  adaptive_n4=65.12  static=35.34
+  [gated_film_mpnet_unroll1_seed42] STS15    teacher=85.66  ise_n10=82.23  ise_n4=67.02  hybrid8_n4=73.93  adaptive_n4=77.05  static=44.99
+  [gated_film_mpnet_unroll1_seed42] STS16    teacher=80.03  ise_n10=74.22  ise_n4=47.20  hybrid8_n4=57.36  adaptive_n4=61.34  static=39.58
+  [gated_film_mpnet_unroll1_seed42] STS-B    teacher=83.42  ise_n10=80.29  ise_n4=52.41  hybrid8_n4=59.65  adaptive_n4=62.59  static=36.39
+  [gated_film_mpnet_unroll1_seed42] SICK-R   teacher=80.59  ise_n10=78.35  ise_n4=56.53  hybrid8_n4=61.06  adaptive_n4=62.47  static=54.14
+  [gated_film_mpnet_unroll1_seed43] STS12    teacher=72.64  ise_n10=66.63  ise_n4=47.95  hybrid8_n4=53.75  adaptive_n4=55.29  static=34.68
+  [gated_film_mpnet_unroll1_seed43] STS13    teacher=83.48  ise_n10=81.80  ise_n4=67.80  hybrid8_n4=70.14  adaptive_n4=75.26  static=36.04
+  [gated_film_mpnet_unroll1_seed43] STS14    teacher=78.00  ise_n10=70.24  ise_n4=50.96  hybrid8_n4=61.77  adaptive_n4=64.72  static=35.34
+  [gated_film_mpnet_unroll1_seed43] STS15    teacher=85.66  ise_n10=82.26  ise_n4=66.59  hybrid8_n4=73.37  adaptive_n4=77.17  static=44.99
+  [gated_film_mpnet_unroll1_seed43] STS16    teacher=80.03  ise_n10=73.93  ise_n4=47.91  hybrid8_n4=57.87  adaptive_n4=60.44  static=39.58
+  [gated_film_mpnet_unroll1_seed43] STS-B    teacher=83.42  ise_n10=79.87  ise_n4=51.21  hybrid8_n4=59.38  adaptive_n4=61.89  static=36.39
+  [gated_film_mpnet_unroll1_seed43] SICK-R   teacher=80.59  ise_n10=78.32  ise_n4=56.22  hybrid8_n4=60.78  adaptive_n4=61.63  static=54.14
+  ------------------------------------------------------------
+  AVG      teacher=80.55+-0.00  ise_n10=76.25+-0.11  ise_n4=55.72+-0.14  hybrid8_n4=62.35+-0.07  adaptive_n4=65.50+-0.24  static=40.17+-0.00

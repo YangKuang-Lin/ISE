@@ -1,0 +1,36 @@
+site-packages\requests\__init__.py:113: RequestsDependencyWarning: urllib3 (2.6.2) or chardet (7.4.3)/charset_normalizer (3.4.4) doesn't match a supported version!
+  warnings.warn(
+W0722 23:29:56.889000 50384 site-packages\torch\utils\_pytree.py:630] <enum 'KernelPreference'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+W0722 23:29:56.932000 50384 site-packages\torch\utils\_pytree.py:630] <enum 'ScaleCalculationMode'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+
+BertModel LOAD REPORT from: sentence-transformers/all-MiniLM-L6-v2
+Key                     | Status     |  |
+------------------------+------------+--+-
+embeddings.position_ids | UNEXPECTED |  |
+
+Notes:
+- UNEXPECTED	:can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+site-packages\torch\nn\modules\module.py:1369: UserWarning: expandable_segments not supported on this platform (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\c10/cuda/CUDAAllocatorConfig.h:40.)
+  return t.to(
+  teacher=all-MiniLM-L6-v2 dim=384 hidden=192 layers=3 epochs=60 lr=0.0003 normalize_state=True
+Token indices sequence length is longer than the specified maximum sequence length for this model (321 > 256). Running this sequence through the model will result in indexing errors
+  cell=gated_film params=963,648
+  cell=gated_film params=963,648
+  cell=gated_film params=963,648
+  cell=gated_film params=963,648
+  cell=gated_film params=963,648
+  cell=gated_film params=963,648
+  ablation mse=1.0,cos=0.0: cos=0.99361 retr=97.1 sts=82.59
+  cell=gated_film params=963,648
+  cell=gated_film params=963,648
+  cell=gated_film params=963,648
+  ablation mse=0.0,cos=1.0: cos=0.99391 retr=97.4 sts=83.82
+  cell=gated_film params=963,648
+  cell=gated_film params=963,648
+  cell=gated_film params=963,648
+  ablation mse=1.0,cos=0.1: cos=0.99389 retr=97.4 sts=83.78
+  cell=gated_film params=963,648
+  cell=gated_film params=963,648
+  cell=gated_film params=963,648
+  ablation nmse=1.0: cos=0.99368 retr=96.9 sts=83.71
+Main: {'mean': 0.9938857484163729, 'std': 2.2325942269660116e-05, 'n': 3} {'mean': 0.9739999999999999, 'std': 0.00489897948556636, 'n': 3} {'mean': 0.8377691131474752, 'std': 0.0007240104063140615, 'n': 3}

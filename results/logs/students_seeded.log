@@ -1,0 +1,32 @@
+site-packages\requests\__init__.py:113: RequestsDependencyWarning: urllib3 (2.6.2) or chardet (7.4.3)/charset_normalizer (3.4.4) doesn't match a supported version!
+  warnings.warn(
+W0727 22:02:39.530000 23832 site-packages\torch\utils\_pytree.py:630] <enum 'KernelPreference'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+W0727 22:02:39.572000 23832 site-packages\torch\utils\_pytree.py:630] <enum 'ScaleCalculationMode'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+
+BertModel LOAD REPORT from: sentence-transformers/all-MiniLM-L6-v2
+Key                     | Status     |  |
+------------------------+------------+--+-
+embeddings.position_ids | UNEXPECTED |  |
+
+Notes:
+- UNEXPECTED	:can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+site-packages\torch\nn\modules\module.py:1369: UserWarning: expandable_segments not supported on this platform (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\c10/cuda/CUDAAllocatorConfig.h:40.)
+  return t.to(
+  building student data (one pass over all documents)...
+Token indices sequence length is longer than the specified maximum sequence length for this model (321 > 256). Running this sequence through the model will result in indexing errors
+  data: 12000 docs total, eval pool 2000
+src\experiments\students.py:104: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.encoder = nn.TransformerEncoder(layer, num_layers=num_layers)
+  seeded-bi d=320 L=3 params=2,838,784 examples=110,978
+  [bi_large_seeded seed=41] params=2,838,784 retr=97.2 scifact=55.4 (85.8%) | +reground scifact=62.0 (96.2% @ 9.2% calls)
+  seeded-bi d=512 L=4 params=13,202,304 examples=333,944
+  [bi_scaled_seeded seed=41] params=13,202,304 retr=98.2 scifact=59.6 (92.4%) | +reground scifact=62.9 (97.6% @ 9.2% calls)
+  seeded-bi d=320 L=3 params=2,838,784 examples=110,967
+  [bi_large_seeded seed=42] params=2,838,784 retr=96.8 scifact=54.2 (84.1%) | +reground scifact=61.4 (95.1% @ 9.2% calls)
+  seeded-bi d=512 L=4 params=13,202,304 examples=333,895
+  [bi_scaled_seeded seed=42] params=13,202,304 retr=97.4 scifact=58.4 (90.6%) | +reground scifact=62.8 (97.4% @ 9.2% calls)
+  seeded-bi d=320 L=3 params=2,838,784 examples=110,840
+  [bi_large_seeded seed=43] params=2,838,784 retr=97.0 scifact=55.4 (85.9%) | +reground scifact=61.6 (95.5% @ 9.2% calls)
+  seeded-bi d=512 L=4 params=13,202,304 examples=333,664
+  [bi_scaled_seeded seed=43] params=13,202,304 retr=97.4 scifact=59.7 (92.6%) | +reground scifact=63.1 (97.8% @ 9.2% calls)
+done.

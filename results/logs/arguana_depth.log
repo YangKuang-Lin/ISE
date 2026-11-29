@@ -1,0 +1,66 @@
+Environment: {'python_version': '3.11.9', 'torch_version': '2.12.1+cu132', 'cuda_version': '13.2', 'gpu_model': 'NVIDIA GeForce RTX 4070 Ti', 'gpu_count': 1, 'cpu_model': '13th Gen Intel(R) Core(TM) i7-13700K', 'cpu_count': 24, 'torch_threads': 16, 'platform': 'Windows-10-10.0.26200-SP0', 'packages': {'numpy': '2.0.2', 'scikit-learn': '1.6.0', 'scipy': '1.15.2', 'tqdm': '4.67.1', 'datasets': '4.3.0', 'sentence-transformers': '5.6.0', 'transformers': '5.3.0', 'model2vec': '0.8.2', 'matplotlib': '3.8.4'}}
+site-packages\requests\__init__.py:113: RequestsDependencyWarning: urllib3 (2.6.2) or chardet (7.4.3)/charset_normalizer (3.4.4) doesn't match a supported version!
+  warnings.warn(
+W0801 12:26:43.345000 49492 site-packages\torch\utils\_pytree.py:630] <enum 'KernelPreference'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+W0801 12:26:43.407000 49492 site-packages\torch\utils\_pytree.py:630] <enum 'ScaleCalculationMode'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+TensorFlow version 2.18.0 available.
+JAX version 0.5.0 available.
+Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+
+BertModel LOAD REPORT from: sentence-transformers/all-MiniLM-L6-v2
+Key                     | Status     |  |
+------------------------+------------+--+-
+embeddings.position_ids | UNEXPECTED |  |
+
+Notes:
+- UNEXPECTED	:can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+site-packages\torch\nn\modules\module.py:1369: UserWarning: expandable_segments not supported on this platform (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\c10/cuda/CUDAAllocatorConfig.h:40.)
+  return t.to(
+  corpus=8674 docs | queries=1406 (of 1406 judged)
+Token indices sequence length is longer than the specified maximum sequence length for this model (263 > 256). Running this sequence through the model will result in indexing errors
+
+== truncation 32 tokens (1406 of 1406 queries cut) ==
+  [gated_film_unroll1_seed41.pt] teacher=32.64  static=4.83  seed_n10=26.51  ise_n10=30.94  ise_n10_callfrac=3.12  hybrid8_n10=32.71  hybrid8_n10_callfrac=9.38  adaptive_n10=32.88  adaptive_n10_callfrac=11.29  stale8_n10=32.19
+  [gated_film_unroll1_seed42.pt] teacher=32.64  static=4.83  seed_n10=26.51  ise_n10=30.72  ise_n10_callfrac=3.12  hybrid8_n10=32.46  hybrid8_n10_callfrac=9.38  adaptive_n10=32.90  adaptive_n10_callfrac=11.36  stale8_n10=32.19
+  [gated_film_unroll1_seed43.pt] teacher=32.64  static=4.83  seed_n10=26.51  ise_n10=31.08  ise_n10_callfrac=3.12  hybrid8_n10=32.67  hybrid8_n10_callfrac=9.38  adaptive_n10=32.59  adaptive_n10_callfrac=11.38  stale8_n10=32.19
+  hybrid8_n10_vs_stale8_n10: diff=+0.42 nDCG  p=0.1304  CI95=[-0.12, +0.97]
+  teacher_vs_hybrid8_n10: diff=+0.03 nDCG  p=0.9288  CI95=[-0.55, +0.61]
+  hybrid8_n10_vs_ise_n10: diff=+1.70 nDCG  p=0.0002  CI95=[+0.84, +2.58]
+  hybrid8_n10_vs_adaptive_n10: diff=-0.18 nDCG  p=0.4216  CI95=[-0.61, +0.25]
+
+== truncation 64 tokens (1401 of 1406 queries cut) ==
+  [gated_film_unroll1_seed41.pt] teacher=34.55  static=3.64  seed_n10=26.51  ise_n10=32.86  ise_n10_callfrac=1.56  hybrid8_n10=33.79  hybrid8_n10_callfrac=10.94  adaptive_n10=33.93  adaptive_n10_callfrac=9.66  stale8_n10=33.97
+  [gated_film_unroll1_seed42.pt] teacher=34.55  static=3.64  seed_n10=26.51  ise_n10=32.63  ise_n10_callfrac=1.56  hybrid8_n10=34.15  hybrid8_n10_callfrac=10.94  adaptive_n10=34.24  adaptive_n10_callfrac=9.69  stale8_n10=33.97
+  [gated_film_unroll1_seed43.pt] teacher=34.55  static=3.64  seed_n10=26.51  ise_n10=32.72  ise_n10_callfrac=1.56  hybrid8_n10=34.24  hybrid8_n10_callfrac=10.94  adaptive_n10=34.22  adaptive_n10_callfrac=9.71  stale8_n10=33.97
+  hybrid8_n10_vs_stale8_n10: diff=+0.10 nDCG  p=0.5836  CI95=[-0.26, +0.45]
+  teacher_vs_hybrid8_n10: diff=+0.49 nDCG  p=0.0248  CI95=[+0.07, +0.92]
+  hybrid8_n10_vs_ise_n10: diff=+1.33 nDCG  p=0.0080  CI95=[+0.38, +2.30]
+  hybrid8_n10_vs_adaptive_n10: diff=-0.07 nDCG  p=0.6578  CI95=[-0.38, +0.24]
+
+== truncation 96 tokens (1368 of 1406 queries cut) ==
+  [gated_film_unroll1_seed41.pt] teacher=36.16  static=3.66  seed_n10=26.51  ise_n10=33.12  ise_n10_callfrac=1.05  hybrid8_n10=35.98  hybrid8_n10_callfrac=11.47  adaptive_n10=36.22  adaptive_n10_callfrac=8.82  stale8_n10=35.93
+  [gated_film_unroll1_seed42.pt] teacher=36.16  static=3.66  seed_n10=26.51  ise_n10=32.13  ise_n10_callfrac=1.05  hybrid8_n10=36.06  hybrid8_n10_callfrac=11.47  adaptive_n10=36.13  adaptive_n10_callfrac=8.82  stale8_n10=35.93
+  [gated_film_unroll1_seed43.pt] teacher=36.16  static=3.66  seed_n10=26.51  ise_n10=33.25  ise_n10_callfrac=1.05  hybrid8_n10=36.14  hybrid8_n10_callfrac=11.47  adaptive_n10=36.13  adaptive_n10_callfrac=8.83  stale8_n10=35.93
+  hybrid8_n10_vs_stale8_n10: diff=+0.13 nDCG  p=0.4454  CI95=[-0.20, +0.46]
+  teacher_vs_hybrid8_n10: diff=+0.10 nDCG  p=0.5884  CI95=[-0.26, +0.45]
+  hybrid8_n10_vs_ise_n10: diff=+3.23 nDCG  p=0.0000  CI95=[+2.23, +4.20]
+  hybrid8_n10_vs_adaptive_n10: diff=-0.10 nDCG  p=0.4086  CI95=[-0.35, +0.14]
+
+== truncation 128 tokens (1276 of 1406 queries cut) ==
+  [gated_film_unroll1_seed41.pt] teacher=36.86  static=3.25  seed_n10=26.51  ise_n10=32.93  ise_n10_callfrac=0.80  hybrid8_n10=36.89  hybrid8_n10_callfrac=11.73  adaptive_n10=36.97  adaptive_n10_callfrac=8.45  stale8_n10=36.59
+  [gated_film_unroll1_seed42.pt] teacher=36.86  static=3.25  seed_n10=26.51  ise_n10=30.98  ise_n10_callfrac=0.80  hybrid8_n10=36.83  hybrid8_n10_callfrac=11.73  adaptive_n10=36.89  adaptive_n10_callfrac=8.45  stale8_n10=36.59
+  [gated_film_unroll1_seed43.pt] teacher=36.86  static=3.25  seed_n10=26.51  ise_n10=33.15  ise_n10_callfrac=0.80  hybrid8_n10=36.74  hybrid8_n10_callfrac=11.73  adaptive_n10=37.03  adaptive_n10_callfrac=8.48  stale8_n10=36.59
+  hybrid8_n10_vs_stale8_n10: diff=+0.23 nDCG  p=0.2104  CI95=[-0.13, +0.59]
+  teacher_vs_hybrid8_n10: diff=+0.04 nDCG  p=0.8064  CI95=[-0.28, +0.36]
+  hybrid8_n10_vs_ise_n10: diff=+4.47 nDCG  p=0.0000  CI95=[+3.48, +5.45]
+  hybrid8_n10_vs_adaptive_n10: diff=-0.14 nDCG  p=0.2586  CI95=[-0.38, +0.10]
+
+== truncation 172 tokens (996 of 1406 queries cut) ==
+  [gated_film_unroll1_seed41.pt] teacher=36.89  static=2.99  seed_n10=26.51  ise_n10=31.81  ise_n10_callfrac=0.64  hybrid8_n10=36.84  hybrid8_n10_callfrac=12.15  adaptive_n10=37.03  adaptive_n10_callfrac=8.38  stale8_n10=36.94
+  [gated_film_unroll1_seed42.pt] teacher=36.89  static=2.99  seed_n10=26.51  ise_n10=28.38  ise_n10_callfrac=0.64  hybrid8_n10=36.83  hybrid8_n10_callfrac=12.15  adaptive_n10=36.78  adaptive_n10_callfrac=8.39  stale8_n10=36.94
+  [gated_film_unroll1_seed43.pt] teacher=36.89  static=2.99  seed_n10=26.51  ise_n10=32.22  ise_n10_callfrac=0.64  hybrid8_n10=36.79  hybrid8_n10_callfrac=12.15  adaptive_n10=36.81  adaptive_n10_callfrac=8.41  stale8_n10=36.94
+  hybrid8_n10_vs_stale8_n10: diff=-0.12 nDCG  p=0.2858  CI95=[-0.34, +0.10]
+  teacher_vs_hybrid8_n10: diff=+0.07 nDCG  p=0.5670  CI95=[-0.16, +0.31]
+  hybrid8_n10_vs_ise_n10: diff=+6.02 nDCG  p=0.0000  CI95=[+4.95, +7.07]
+  hybrid8_n10_vs_adaptive_n10: diff=-0.05 nDCG  p=0.6750  CI95=[-0.28, +0.18]
+Wrote results to experiments\results\beir_arguana_depth.json

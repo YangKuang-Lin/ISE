@@ -1,0 +1,20 @@
+site-packages\requests\__init__.py:113: RequestsDependencyWarning: urllib3 (2.6.2) or chardet (7.4.3)/charset_normalizer (3.4.4) doesn't match a supported version!
+  warnings.warn(
+W0720 22:50:26.575000 37836 site-packages\torch\utils\_pytree.py:630] <enum 'KernelPreference'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+W0720 22:50:26.641000 37836 site-packages\torch\utils\_pytree.py:630] <enum 'ScaleCalculationMode'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+
+MPNetModel LOAD REPORT from: sentence-transformers/all-mpnet-base-v2
+Key                     | Status     |  |
+------------------------+------------+--+-
+embeddings.position_ids | UNEXPECTED |  |
+
+Notes:
+- UNEXPECTED	:can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+site-packages\torch\nn\modules\module.py:1369: UserWarning: expandable_segments not supported on this platform (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\c10/cuda/CUDAAllocatorConfig.h:40.)
+  return t.to(
+  teacher=all-mpnet-base-v2 dim=768 hidden=1152 layers=6 epochs=60 lr=0.0003 normalize_state=False
+Token indices sequence length is longer than the specified maximum sequence length for this model (429 > 384). Running this sequence through the model will result in indexing errors
+  cell=gated_film params=53,137,920
+  cell=gated_film params=53,137,920
+  cell=gated_film params=53,137,920
+Main: {'mean': 0.9906214876744732, 'std': 6.424048663240836e-05, 'n': 3} {'mean': 0.7706666666666666, 'std': 0.13019301909942108, 'n': 3} {'mean': 0.8370252271062348, 'std': 0.006144577400876211, 'n': 3}

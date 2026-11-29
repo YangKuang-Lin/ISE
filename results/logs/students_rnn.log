@@ -1,0 +1,30 @@
+site-packages\requests\__init__.py:113: RequestsDependencyWarning: urllib3 (2.6.2) or chardet (7.4.3)/charset_normalizer (3.4.4) doesn't match a supported version!
+  warnings.warn(
+W0728 23:06:04.944000 38216 site-packages\torch\utils\_pytree.py:630] <enum 'KernelPreference'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+W0728 23:06:05.001000 38216 site-packages\torch\utils\_pytree.py:630] <enum 'ScaleCalculationMode'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+
+BertModel LOAD REPORT from: sentence-transformers/all-MiniLM-L6-v2
+Key                     | Status     |  |
+------------------------+------------+--+-
+embeddings.position_ids | UNEXPECTED |  |
+
+Notes:
+- UNEXPECTED	:can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+site-packages\torch\nn\modules\module.py:1369: UserWarning: expandable_segments not supported on this platform (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\c10/cuda/CUDAAllocatorConfig.h:40.)
+  return t.to(
+  building student data (one pass over all documents)...
+Token indices sequence length is longer than the specified maximum sequence length for this model (321 > 256). Running this sequence through the model will result in indexing errors
+  data: 12000 docs total, eval pool 2000
+  seeded-gru d=320 L=1 params=985,984 examples=110,978
+  [gru_seeded seed=41] params=985,984 retr=97.0 scifact=53.5 (82.9%) | +reground scifact=62.0 (96.1% @ 9.2% calls)
+  seeded-gru d=512 L=2 params=3,940,224 examples=333,944
+  [gru_scaled_seeded seed=41] params=3,940,224 retr=97.2 scifact=56.6 (87.7%) | +reground scifact=63.3 (98.1% @ 9.2% calls)
+  seeded-gru d=320 L=1 params=985,984 examples=110,967
+  [gru_seeded seed=42] params=985,984 retr=95.8 scifact=53.0 (82.2%) | +reground scifact=61.5 (95.4% @ 9.2% calls)
+  seeded-gru d=512 L=2 params=3,940,224 examples=333,895
+  [gru_scaled_seeded seed=42] params=3,940,224 retr=97.8 scifact=55.6 (86.1%) | +reground scifact=63.1 (97.9% @ 9.2% calls)
+  seeded-gru d=320 L=1 params=985,984 examples=110,840
+  [gru_seeded seed=43] params=985,984 retr=97.0 scifact=53.8 (83.3%) | +reground scifact=62.1 (96.3% @ 9.2% calls)
+  seeded-gru d=512 L=2 params=3,940,224 examples=333,664
+  [gru_scaled_seeded seed=43] params=3,940,224 retr=96.8 scifact=55.7 (86.4%) | +reground scifact=62.9 (97.5% @ 9.2% calls)
+done.

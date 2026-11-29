@@ -1,0 +1,21 @@
+site-packages\requests\__init__.py:113: RequestsDependencyWarning: urllib3 (2.6.2) or chardet (7.4.3)/charset_normalizer (3.4.4) doesn't match a supported version!
+  warnings.warn(
+W0727 09:32:55.324000 13472 site-packages\torch\utils\_pytree.py:630] <enum 'KernelPreference'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+W0727 09:32:55.368000 13472 site-packages\torch\utils\_pytree.py:630] <enum 'ScaleCalculationMode'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+
+BertModel LOAD REPORT from: sentence-transformers/all-MiniLM-L6-v2
+Key                     | Status     |  |
+------------------------+------------+--+-
+embeddings.position_ids | UNEXPECTED |  |
+
+Notes:
+- UNEXPECTED	:can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+site-packages\torch\nn\modules\module.py:1369: UserWarning: expandable_segments not supported on this platform (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\c10/cuda/CUDAAllocatorConfig.h:40.)
+  return t.to(
+  teacher=all-MiniLM-L6-v2 dim=384 hidden=192 layers=3 epochs=60 lr=0.0003 normalize_state=False
+  docs-source=scifact: 5182 abstracts
+Token indices sequence length is longer than the specified maximum sequence length for this model (461 > 256). Running this sequence through the model will result in indexing errors
+  cell=gated_film params=963,648
+  cell=gated_film params=963,648
+  cell=gated_film params=963,648
+Main: {'mean': 0.9950519438945885, 'std': 1.0459877830130113e-06, 'n': 3} {'mean': 0.9473333333333332, 'std': 0.04434210439550903, 'n': 3} {'mean': 0.8035494329484788, 'std': 0.000972950794036817, 'n': 3}

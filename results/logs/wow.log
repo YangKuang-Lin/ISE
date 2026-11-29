@@ -1,0 +1,29 @@
+Environment: {'python_version': '3.11.9', 'torch_version': '2.12.1+cu132', 'cuda_version': '13.2', 'gpu_model': 'NVIDIA GeForce RTX 4070 Ti', 'gpu_count': 1, 'cpu_model': '13th Gen Intel(R) Core(TM) i7-13700K', 'cpu_count': 24, 'torch_threads': 16, 'platform': 'Windows-10-10.0.26200-SP0', 'packages': {'numpy': '2.0.2', 'scikit-learn': '1.6.0', 'scipy': '1.15.2', 'tqdm': '4.67.1', 'datasets': '4.3.0', 'sentence-transformers': '5.6.0', 'transformers': '5.3.0', 'model2vec': '0.8.2', 'matplotlib': '3.8.4'}}
+site-packages\requests\__init__.py:113: RequestsDependencyWarning: urllib3 (2.6.2) or chardet (7.4.3)/charset_normalizer (3.4.4) doesn't match a supported version!
+  warnings.warn(
+W0731 18:12:22.037000 47844 site-packages\torch\utils\_pytree.py:630] <enum 'KernelPreference'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+W0731 18:12:22.086000 47844 site-packages\torch\utils\_pytree.py:630] <enum 'ScaleCalculationMode'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+TensorFlow version 2.18.0 available.
+JAX version 0.5.0 available.
+Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+
+BertModel LOAD REPORT from: sentence-transformers/all-MiniLM-L6-v2
+Key                     | Status     |  |
+------------------------+------------+--+-
+embeddings.position_ids | UNEXPECTED |  |
+
+Notes:
+- UNEXPECTED	:can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+site-packages\torch\nn\modules\module.py:1369: UserWarning: expandable_segments not supported on this platform (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\c10/cuda/CUDAAllocatorConfig.h:40.)
+  return t.to(
+  300 dialogues, 690 knowledge decisions, mean stream 176 tokens
+    teacher: acc1=13.77  acc3=41.68  mrr=0.34  n_decisions=690.00  mean_first_correct=4.81  frac_ever_correct=16.38  mean_first_stable=6.16  flip_rate=5.34  callfrac=94.89  pool_mean=34.67  pool_median=34.00  pool_min=23.00  pool_max=59.00  random_acc1=2.93  random_acc3=8.79  random_mrr=0.12
+      stale: acc1=12.75  acc3=39.08  mrr=0.32  n_decisions=690.00  mean_first_correct=4.78  frac_ever_correct=14.35  mean_first_stable=5.36  flip_rate=1.65  callfrac=12.12  pool_mean=34.67  pool_median=34.00  pool_min=23.00  pool_max=59.00  random_acc1=2.93  random_acc3=8.79  random_mrr=0.12
+       seed: acc1=9.71  acc3=31.91  mrr=0.28  n_decisions=690.00  mean_first_correct=1.00  frac_ever_correct=9.71  mean_first_stable=1.00  flip_rate=0.00  callfrac=0.57  pool_mean=34.67  pool_median=34.00  pool_min=23.00  pool_max=59.00  random_acc1=2.93  random_acc3=8.79  random_mrr=0.12
+     hybrid: acc1=13.57  acc3=40.25  mrr=0.33  n_decisions=690.00  mean_first_correct=5.17  frac_ever_correct=15.80  mean_first_stable=6.54  flip_rate=3.70  callfrac=12.12  pool_mean=34.67  pool_median=34.00  pool_min=23.00  pool_max=59.00  random_acc1=2.93  random_acc3=8.79  random_mrr=0.12
+   adaptive: acc1=13.48  acc3=38.73  mrr=0.33  n_decisions=690.00  mean_first_correct=4.78  frac_ever_correct=15.12  mean_first_stable=6.22  flip_rate=3.45  callfrac=6.72  pool_mean=34.67  pool_median=34.00  pool_min=23.00  pool_max=59.00  random_acc1=2.93  random_acc3=8.79  random_mrr=0.12
+        ise: acc1=10.68  acc3=34.81  mrr=0.30  n_decisions=690.00  mean_first_correct=2.38  frac_ever_correct=12.56  mean_first_stable=2.30  flip_rate=2.06  callfrac=0.57  pool_mean=34.67  pool_median=34.00  pool_min=23.00  pool_max=59.00  random_acc1=2.93  random_acc3=8.79  random_mrr=0.12
+  hybrid_vs_stale: diff=+0.82 acc pts  p=0.0544  ci95=[-0.00, +1.69]  n=690
+  teacher_vs_hybrid: diff=+0.19 acc pts  p=0.6986  ci95=[-0.87, +1.26]  n=690
+  hybrid_vs_ise: diff=+2.90 acc pts  p=0.0002  ci95=[+1.40, +4.54]  n=690
+Wrote results to experiments\results\wow.json

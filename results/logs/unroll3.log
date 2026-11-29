@@ -1,0 +1,33 @@
+site-packages\requests\__init__.py:113: RequestsDependencyWarning: urllib3 (2.6.2) or chardet (7.4.3)/charset_normalizer (3.4.4) doesn't match a supported version!
+  warnings.warn(
+W0729 16:49:37.201000 3748 site-packages\torch\utils\_pytree.py:630] <enum 'KernelPreference'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+W0729 16:49:37.266000 3748 site-packages\torch\utils\_pytree.py:630] <enum 'ScaleCalculationMode'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+
+BertModel LOAD REPORT from: sentence-transformers/all-MiniLM-L6-v2
+Key                     | Status     |  |
+------------------------+------------+--+-
+embeddings.position_ids | UNEXPECTED |  |
+
+Notes:
+- UNEXPECTED	:can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Token indices sequence length is longer than the specified maximum sequence length for this model (321 > 256). Running this sequence through the model will result in indexing errors
+== unroll=4 seed 41 ==
+  multistep unroll=4 windows=257,173 params=963,648
+  seed 41: 1step=0.99407 H=10 cos64=0.8099
+== unroll=4 seed 42 ==
+  multistep unroll=4 windows=257,173 params=963,648
+  seed 42: 1step=0.99414 H=11 cos64=0.8105
+== unroll=4 seed 43 ==
+  multistep unroll=4 windows=257,173 params=963,648
+  seed 43: 1step=0.99411 H=10 cos64=0.8106
+== unroll=8 seed 41 ==
+  multistep unroll=8 windows=241,173 params=963,648
+  seed 41: 1step=0.99382 H=10 cos64=0.8201
+== unroll=8 seed 42 ==
+  multistep unroll=8 windows=241,173 params=963,648
+  seed 42: 1step=0.99388 H=10 cos64=0.8188
+== unroll=8 seed 43 ==
+  multistep unroll=8 windows=241,173 params=963,648
+  seed 43: 1step=0.99383 H=9 cos64=0.8187
+U=4: 1step=0.99411 H=10 cos64=0.8104
+U=8: 1step=0.99385 H=10 cos64=0.8192

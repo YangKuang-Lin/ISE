@@ -1,0 +1,50 @@
+site-packages\requests\__init__.py:113: RequestsDependencyWarning: urllib3 (2.6.2) or chardet (7.4.3)/charset_normalizer (3.4.4) doesn't match a supported version!
+  warnings.warn(
+W0726 09:27:27.917000 17444 site-packages\torch\utils\_pytree.py:630] <enum 'KernelPreference'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+W0726 09:27:27.969000 17444 site-packages\torch\utils\_pytree.py:630] <enum 'ScaleCalculationMode'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+
+BertModel LOAD REPORT from: sentence-transformers/all-MiniLM-L6-v2
+Key                     | Status     |  |
+------------------------+------------+--+-
+embeddings.position_ids | UNEXPECTED |  |
+
+Notes:
+- UNEXPECTED	:can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+site-packages\torch\nn\modules\module.py:1369: UserWarning: expandable_segments not supported on this platform (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\c10/cuda/CUDAAllocatorConfig.h:40.)
+  return t.to(
+  building student data (one pass over all documents)...
+Token indices sequence length is longer than the specified maximum sequence length for this model (321 > 256). Running this sequence through the model will result in indexing errors
+  data: 12000 docs total, eval pool 2000
+  causal d=192 L=2 params=742,464
+  [causal_small seed=41] params=742,464 retr=36.6 scifact=1.5 (2.3%)
+  causal d=320 L=3 params=2,715,264
+  [causal_large seed=41] params=2,715,264 retr=74.4 scifact=8.9 (13.9%)
+src\experiments\students.py:104: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.encoder = nn.TransformerEncoder(layer, num_layers=num_layers)
+  bi d=192 L=2 params=742,464 examples=110,978
+  [bi_small seed=41] params=742,464 retr=94.0 scifact=34.2 (53.1%)
+  bi d=320 L=3 params=2,715,264 examples=110,978
+  [bi_large seed=41] params=2,715,264 retr=95.0 scifact=39.2 (60.7%) | +reground scifact=45.6 (70.6% @ 9.2% calls)
+  bi d=512 L=4 params=13,004,672 examples=333,944
+  [bi_scaled seed=41] params=13,004,672 retr=97.8 scifact=52.9 (81.9%) | +reground scifact=55.9 (86.6% @ 9.2% calls)
+  causal d=192 L=2 params=742,464
+  [causal_small seed=42] params=742,464 retr=36.0 scifact=1.7 (2.7%)
+  causal d=320 L=3 params=2,715,264
+  [causal_large seed=42] params=2,715,264 retr=78.6 scifact=8.9 (13.9%)
+  bi d=192 L=2 params=742,464 examples=110,967
+  [bi_small seed=42] params=742,464 retr=94.6 scifact=32.7 (50.7%)
+  bi d=320 L=3 params=2,715,264 examples=110,967
+  [bi_large seed=42] params=2,715,264 retr=94.6 scifact=39.2 (60.7%) | +reground scifact=46.2 (71.6% @ 9.2% calls)
+  bi d=512 L=4 params=13,004,672 examples=333,895
+  [bi_scaled seed=42] params=13,004,672 retr=97.6 scifact=53.5 (83.0%) | +reground scifact=56.1 (86.9% @ 9.2% calls)
+  causal d=192 L=2 params=742,464
+  [causal_small seed=43] params=742,464 retr=39.4 scifact=1.4 (2.2%)
+  causal d=320 L=3 params=2,715,264
+  [causal_large seed=43] params=2,715,264 retr=78.0 scifact=8.5 (13.2%)
+  bi d=192 L=2 params=742,464 examples=110,840
+  [bi_small seed=43] params=742,464 retr=95.0 scifact=31.9 (49.4%)
+  bi d=320 L=3 params=2,715,264 examples=110,840
+  [bi_large seed=43] params=2,715,264 retr=96.4 scifact=41.8 (64.8%) | +reground scifact=47.4 (73.5% @ 9.2% calls)
+  bi d=512 L=4 params=13,004,672 examples=333,664
+  [bi_scaled seed=43] params=13,004,672 retr=98.0 scifact=52.9 (82.0%) | +reground scifact=56.1 (86.9% @ 9.2% calls)
+done.

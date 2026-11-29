@@ -1,0 +1,24 @@
+site-packages\requests\__init__.py:113: RequestsDependencyWarning: urllib3 (2.6.2) or chardet (7.4.3)/charset_normalizer (3.4.4) doesn't match a supported version!
+  warnings.warn(
+W0722 10:37:32.755000 22212 site-packages\torch\utils\_pytree.py:630] <enum 'KernelPreference'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+W0722 10:37:32.801000 22212 site-packages\torch\utils\_pytree.py:630] <enum 'ScaleCalculationMode'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+
+BertModel LOAD REPORT from: sentence-transformers/all-MiniLM-L6-v2
+Key                     | Status     |  |
+------------------------+------------+--+-
+embeddings.position_ids | UNEXPECTED |  |
+
+Notes:
+- UNEXPECTED	:can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Token indices sequence length is longer than the specified maximum sequence length for this model (321 > 256). Running this sequence through the model will result in indexing errors
+  N=  128   restart:    553.6 ms    115.2 MB  calls= 119.0  fid=1.0000  speedup=1.0x
+  N=  128   hybrid8:    165.7 ms    115.1 MB  calls=  15.0  fid=0.9887  speedup=3.34x
+  N=  128  hybrid16:    137.2 ms    115.1 MB  calls=   8.0  fid=0.9774  speedup=4.04x
+  N=  128  hybrid32:    118.0 ms    114.8 MB  calls=   4.0  fid=0.9560  speedup=4.69x
+  N=  128       ise:    113.2 ms    113.2 MB  calls=   1.0  fid=0.8353  speedup=4.89x
+  N=  256   restart:   1208.4 ms    117.2 MB  calls= 247.0  fid=1.0000  speedup=1.0x
+  N=  256   hybrid8:    376.2 ms    117.1 MB  calls=  31.0  fid=0.9895  speedup=3.21x
+  N=  256  hybrid16:    301.2 ms    117.1 MB  calls=  16.0  fid=0.9808  speedup=4.01x
+  N=  256  hybrid32:    276.2 ms    116.9 MB  calls=   8.0  fid=0.9645  speedup=4.37x
+  N=  256       ise:    224.9 ms    113.2 MB  calls=   1.0  fid=0.7877  speedup=5.37x
+  (skip N=512: no documents that long)

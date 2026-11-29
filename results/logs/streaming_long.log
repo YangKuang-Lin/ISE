@@ -1,0 +1,54 @@
+Environment: {'python_version': '3.11.9', 'torch_version': '2.12.1+cu132', 'cuda_version': '13.2', 'gpu_model': 'NVIDIA GeForce RTX 4070 Ti', 'gpu_count': 1, 'cpu_model': '13th Gen Intel(R) Core(TM) i7-13700K', 'cpu_count': 24, 'torch_threads': 16, 'platform': 'Windows-10-10.0.26200-SP0', 'packages': {'numpy': '2.0.2', 'scikit-learn': '1.6.0', 'scipy': '1.15.2', 'tqdm': '4.67.1', 'datasets': '4.3.0', 'sentence-transformers': '5.6.0', 'transformers': '5.3.0', 'model2vec': '0.8.2', 'matplotlib': '3.8.4'}}
+site-packages\requests\__init__.py:113: RequestsDependencyWarning: urllib3 (2.6.2) or chardet (7.4.3)/charset_normalizer (3.4.4) doesn't match a supported version!
+  warnings.warn(
+W0927 16:24:28.459000 51920 site-packages\torch\utils\_pytree.py:630] <enum 'KernelPreference'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+W0927 16:24:28.506000 51920 site-packages\torch\utils\_pytree.py:630] <enum 'ScaleCalculationMode'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+TensorFlow version 2.18.0 available.
+JAX version 0.5.0 available.
+Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+
+BertModel LOAD REPORT from: sentence-transformers/all-MiniLM-L6-v2
+Key                     | Status     |  |
+------------------------+------------+--+-
+embeddings.position_ids | UNEXPECTED |  |
+
+Notes:
+- UNEXPECTED	:can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+site-packages\torch\nn\modules\module.py:1369: UserWarning: expandable_segments not supported on this platform (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\c10/cuda/CUDAAllocatorConfig.h:40.)
+  return t.to(
+Token indices sequence length is longer than the specified maximum sequence length for this model (265 > 256). Running this sequence through the model will result in indexing errors
+  N=  512   restart:   2467.1 ms    103.1 MB  calls= 503.0  fid=1.0000  min=1.0000  speedup=1.0x
+  N=  512   hybrid8:    662.0 ms    103.1 MB  calls=  63.0  fid=0.9895  min=0.8906  speedup=3.73x
+  N=  512  hybrid16:    516.6 ms    103.1 MB  calls=  32.0  fid=0.9794  min=0.8502  speedup=4.78x
+  N=  512  hybrid32:    413.0 ms    103.1 MB  calls=  16.0  fid=0.9617  min=0.8188  speedup=5.97x
+  N=  512  adaptive:    568.6 ms    103.1 MB  calls=  45.9  fid=0.9880  min=0.9158  speedup=4.34x
+  N=  512       ise:    319.2 ms     98.7 MB  calls=   1.0  fid=0.3731  min=-0.0165  speedup=7.73x
+  N=  512    stale4:    612.2 ms    103.1 MB  calls= 126.0  fid=0.9969  min=0.8388  speedup=4.03x
+  N=  512    stale8:    314.9 ms    103.1 MB  calls=  63.0  fid=0.9931  min=0.7737  speedup=7.84x
+    floor hybrid8_vs_stale4: +0.0518  CI95=[+0.0304, +0.0746]  p=0.0000
+    floor hybrid8_vs_stale8: +0.1169  CI95=[+0.0919, +0.1432]  p=0.0000
+    floor adaptive_vs_hybrid8: +0.0252  CI95=[+0.0169, +0.0338]  p=0.0000
+    floor hybrid16_vs_stale4: +0.0114  CI95=[-0.0111, +0.0353]  p=0.3318
+    floor hybrid16_vs_stale8: +0.0765  CI95=[+0.0500, +0.1055]  p=0.0000
+    floor adaptive_vs_hybrid16: +0.0656  CI95=[+0.0523, +0.0797]  p=0.0000
+    floor hybrid32_vs_stale4: -0.0199  CI95=[-0.0451, +0.0065]  p=0.1302
+    floor hybrid32_vs_stale8: +0.0452  CI95=[+0.0148, +0.0774]  p=0.0022
+    floor adaptive_vs_hybrid32: +0.0969  CI95=[+0.0828, +0.1115]  p=0.0000
+  N= 1024   restart:   5695.3 ms    103.1 MB  calls=1015.0  fid=1.0000  min=1.0000  speedup=1.0x
+  N= 1024   hybrid8:   1374.8 ms    103.1 MB  calls= 127.0  fid=0.9895  min=0.8836  speedup=4.14x
+  N= 1024  hybrid16:   1046.8 ms    103.1 MB  calls=  64.0  fid=0.9791  min=0.8428  speedup=5.44x
+  N= 1024  hybrid32:   1033.8 ms    103.1 MB  calls=  32.0  fid=0.9610  min=0.8062  speedup=5.51x
+  N= 1024  adaptive:   1688.2 ms    103.1 MB  calls=  90.6  fid=0.9879  min=0.9123  speedup=3.37x
+  N= 1024       ise:    607.3 ms     98.7 MB  calls=   1.0  fid=0.1776  min=-0.0550  speedup=9.38x
+  N= 1024    stale4:   1912.6 ms    103.1 MB  calls= 254.0  fid=0.9985  min=0.8388  speedup=2.98x
+  N= 1024    stale8:    910.8 ms    103.1 MB  calls= 127.0  fid=0.9966  min=0.7737  speedup=6.25x
+    floor hybrid8_vs_stale4: +0.0448  CI95=[+0.0207, +0.0695]  p=0.0002
+    floor hybrid8_vs_stale8: +0.1099  CI95=[+0.0818, +0.1394]  p=0.0000
+    floor adaptive_vs_hybrid8: +0.0287  CI95=[+0.0185, +0.0407]  p=0.0000
+    floor hybrid16_vs_stale4: +0.0041  CI95=[-0.0232, +0.0311]  p=0.7522
+    floor hybrid16_vs_stale8: +0.0692  CI95=[+0.0382, +0.1012]  p=0.0002
+    floor adaptive_vs_hybrid16: +0.0695  CI95=[+0.0536, +0.0884]  p=0.0000
+    floor hybrid32_vs_stale4: -0.0326  CI95=[-0.0633, -0.0016]  p=0.0400
+    floor hybrid32_vs_stale8: +0.0325  CI95=[-0.0029, +0.0696]  p=0.0754
+    floor adaptive_vs_hybrid32: +0.1062  CI95=[+0.0884, +0.1272]  p=0.0000
+Wrote results to experiments\results\streaming_long.json

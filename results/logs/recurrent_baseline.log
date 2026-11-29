@@ -1,0 +1,56 @@
+site-packages\requests\__init__.py:113: RequestsDependencyWarning: urllib3 (2.6.2) or chardet (7.4.3)/charset_normalizer (3.4.4) doesn't match a supported version!
+  warnings.warn(
+W0721 18:26:33.009000 31264 site-packages\torch\utils\_pytree.py:630] <enum 'KernelPreference'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+W0721 18:26:33.058000 31264 site-packages\torch\utils\_pytree.py:630] <enum 'ScaleCalculationMode'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+
+BertModel LOAD REPORT from: sentence-transformers/all-MiniLM-L6-v2
+Key                     | Status     |  |
+------------------------+------------+--+-
+embeddings.position_ids | UNEXPECTED |  |
+
+Notes:
+- UNEXPECTED	:can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+site-packages\torch\nn\modules\module.py:1369: UserWarning: expandable_segments not supported on this platform (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\c10/cuda/CUDAAllocatorConfig.h:40.)
+  return t.to(
+  token table: teacher-initialized
+== seed 41 ==
+  contrastive GRU params=13,642,368 pairs=183,416
+    epoch 1/3 loss=1.3828
+    epoch 2/3 loss=0.9447
+    epoch 3/3 loss=0.7965
+    STS12: 51.08
+    STS13: 69.92
+    STS14: 60.63
+    STS15: 74.29
+    STS16: 69.30
+    STS-B: 80.37
+    SICK-R: 66.08
+  seed 41: SciFact nDCG@10=26.17 STS avg=67.38
+== seed 42 ==
+  contrastive GRU params=13,642,368 pairs=183,416
+    epoch 1/3 loss=1.3697
+    epoch 2/3 loss=0.9372
+    epoch 3/3 loss=0.7930
+    STS12: 48.33
+    STS13: 70.15
+    STS14: 59.96
+    STS15: 73.38
+    STS16: 69.19
+    STS-B: 79.96
+    SICK-R: 65.95
+  seed 42: SciFact nDCG@10=26.82 STS avg=66.70
+== seed 43 ==
+  contrastive GRU params=13,642,368 pairs=183,416
+    epoch 1/3 loss=1.3933
+    epoch 2/3 loss=0.9418
+    epoch 3/3 loss=0.7958
+    STS12: 51.63
+    STS13: 70.42
+    STS14: 61.03
+    STS15: 74.18
+    STS16: 69.67
+    STS-B: 80.33
+    SICK-R: 65.69
+  seed 43: SciFact nDCG@10=26.59 STS avg=67.57
+
+Contrastive GRU: SciFact 26.53 nDCG@10, STS 67.22, 13,642,368 params

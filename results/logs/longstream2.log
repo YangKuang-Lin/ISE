@@ -1,0 +1,52 @@
+site-packages\requests\__init__.py:113: RequestsDependencyWarning: urllib3 (2.6.2) or chardet (7.4.3)/charset_normalizer (3.4.4) doesn't match a supported version!
+  warnings.warn(
+W0727 13:46:09.047000 28332 site-packages\torch\utils\_pytree.py:630] <enum 'KernelPreference'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+W0727 13:46:09.103000 28332 site-packages\torch\utils\_pytree.py:630] <enum 'ScaleCalculationMode'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+
+BertModel LOAD REPORT from: sentence-transformers/all-MiniLM-L6-v2
+Key                     | Status     |  |
+------------------------+------------+--+-
+embeddings.position_ids | UNEXPECTED |  |
+
+Notes:
+- UNEXPECTED	:can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+site-packages\torch\nn\modules\module.py:1369: UserWarning: expandable_segments not supported on this platform (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\c10/cuda/CUDAAllocatorConfig.h:40.)
+  return t.to(
+Token indices sequence length is longer than the specified maximum sequence length for this model (265 > 256). Running this sequence through the model will result in indexing errors
+  built 3000 synthetic long documents (300 tokens each)
+  [experiments\results\ckpt\gated_film_unroll1_seed41.pt]
+    teacher: @31: 83.3/97.0 (32.0c)  @63: 92.0/98.3 (64.0c)  @127: 98.0/100.0 (128.0c)  @255: 100.0/100.0 (256.0c)
+    hybrid8: @31: 82.7/97.0 (4.0c)  @63: 91.7/98.0 (8.0c)  @127: 97.3/100.0 (16.0c)  @255: 100.0/100.0 (32.0c)
+     stale4: @31: 82.3/97.3 (8.0c)  @63: 92.0/98.3 (16.0c)  @127: 97.7/100.0 (32.0c)  @255: 100.0/100.0 (64.0c)
+     stale8: @31: 81.0/97.0 (4.0c)  @63: 90.7/98.3 (8.0c)  @127: 97.3/100.0 (16.0c)  @255: 100.0/100.0 (32.0c)
+   adaptive: @31: 83.3/97.3 (5.0c)  @63: 91.0/98.3 (7.6c)  @127: 97.7/100.0 (12.9c)  @255: 100.0/100.0 (24.5c)
+        ise: @31: 81.0/96.3 (1.0c)  @63: 86.7/97.3 (1.0c)  @127: 93.7/98.7 (1.0c)  @255: 32.3/37.7 (1.0c)
+   window64: @31: 83.3/97.0 (32.0c)  @63: 88.0/97.0 (64.0c)  @127: 91.7/99.0 (128.0c)  @255: 78.3/95.7 (256.0c)
+  [experiments\results\ckpt\gated_film_unroll1_seed42.pt]
+    teacher: @31: 83.3/97.0 (32.0c)  @63: 92.0/98.3 (64.0c)  @127: 98.0/100.0 (128.0c)  @255: 100.0/100.0 (256.0c)
+    hybrid8: @31: 82.3/97.3 (4.0c)  @63: 92.0/98.3 (8.0c)  @127: 97.7/100.0 (16.0c)  @255: 100.0/100.0 (32.0c)
+     stale4: @31: 82.3/97.3 (8.0c)  @63: 92.0/98.3 (16.0c)  @127: 97.7/100.0 (32.0c)  @255: 100.0/100.0 (64.0c)
+     stale8: @31: 81.0/97.0 (4.0c)  @63: 90.7/98.3 (8.0c)  @127: 97.3/100.0 (16.0c)  @255: 100.0/100.0 (32.0c)
+   adaptive: @31: 83.7/97.3 (4.9c)  @63: 90.7/98.0 (7.5c)  @127: 97.7/100.0 (12.8c)  @255: 100.0/100.0 (24.3c)
+        ise: @31: 80.3/96.3 (1.0c)  @63: 87.7/97.0 (1.0c)  @127: 95.3/100.0 (1.0c)  @255: 56.7/63.3 (1.0c)
+   window64: @31: 83.3/97.0 (32.0c)  @63: 88.0/97.0 (64.0c)  @127: 91.7/99.0 (128.0c)  @255: 78.3/95.7 (256.0c)
+  [experiments\results\ckpt\gated_film_unroll1_seed43.pt]
+    teacher: @31: 83.3/97.0 (32.0c)  @63: 92.0/98.3 (64.0c)  @127: 98.0/100.0 (128.0c)  @255: 100.0/100.0 (256.0c)
+    hybrid8: @31: 82.7/97.3 (4.0c)  @63: 91.3/98.3 (8.0c)  @127: 97.3/100.0 (16.0c)  @255: 100.0/100.0 (32.0c)
+     stale4: @31: 82.3/97.3 (8.0c)  @63: 92.0/98.3 (16.0c)  @127: 97.7/100.0 (32.0c)  @255: 100.0/100.0 (64.0c)
+     stale8: @31: 81.0/97.0 (4.0c)  @63: 90.7/98.3 (8.0c)  @127: 97.3/100.0 (16.0c)  @255: 100.0/100.0 (32.0c)
+   adaptive: @31: 83.3/97.3 (5.0c)  @63: 91.0/98.3 (7.6c)  @127: 97.7/100.0 (12.9c)  @255: 100.0/100.0 (24.5c)
+        ise: @31: 80.3/95.7 (1.0c)  @63: 88.0/97.7 (1.0c)  @127: 96.0/99.0 (1.0c)  @255: 77.7/85.0 (1.0c)
+   window64: @31: 83.3/97.0 (32.0c)  @63: 88.0/97.0 (64.0c)  @127: 91.7/99.0 (128.0c)  @255: 78.3/95.7 (256.0c)
+  hybrid8_vs_stale8_at_31: delta=+1.6 p=0.1812
+  hybrid8_vs_stale8_at_63: delta=+1.0 p=0.2134
+  hybrid8_vs_stale8_at_127: delta=+0.1 p=0.9642
+  hybrid8_vs_stale8_at_255: delta=+0.0 p=1.0000
+  hybrid8_vs_stale4_at_31: delta=+0.2 p=0.8846
+  hybrid8_vs_stale4_at_63: delta=-0.3 p=0.6138
+  hybrid8_vs_stale4_at_127: delta=-0.2 p=0.7624
+  hybrid8_vs_stale4_at_255: delta=+0.0 p=1.0000
+  hybrid8_vs_adaptive_at_31: delta=-0.9 p=0.3322
+  hybrid8_vs_adaptive_at_63: delta=+0.8 p=0.2014
+  hybrid8_vs_adaptive_at_127: delta=-0.2 p=0.2814
+  hybrid8_vs_adaptive_at_255: delta=+0.0 p=1.0000

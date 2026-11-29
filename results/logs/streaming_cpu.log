@@ -1,0 +1,37 @@
+Environment: {'python_version': '3.11.9', 'torch_version': '2.12.1+cu132', 'cuda_version': '13.2', 'gpu_model': 'NVIDIA GeForce RTX 4070 Ti', 'gpu_count': 1, 'cpu_model': '13th Gen Intel(R) Core(TM) i7-13700K', 'cpu_count': 24, 'torch_threads': 16, 'platform': 'Windows-10-10.0.26200-SP0', 'packages': {'numpy': '2.0.2', 'scikit-learn': '1.6.0', 'scipy': '1.15.2', 'tqdm': '4.67.1', 'datasets': '4.3.0', 'sentence-transformers': '5.6.0', 'transformers': '5.3.0', 'model2vec': '0.8.2', 'matplotlib': '3.8.4'}}
+site-packages\requests\__init__.py:113: RequestsDependencyWarning: urllib3 (2.6.2) or chardet (7.4.3)/charset_normalizer (3.4.4) doesn't match a supported version!
+  warnings.warn(
+W0927 16:23:34.388000 35944 site-packages\torch\utils\_pytree.py:630] <enum 'KernelPreference'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+W0927 16:23:34.419000 35944 site-packages\torch\utils\_pytree.py:630] <enum 'ScaleCalculationMode'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+TensorFlow version 2.18.0 available.
+JAX version 0.5.0 available.
+Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+
+BertModel LOAD REPORT from: sentence-transformers/all-MiniLM-L6-v2
+Key                     | Status     |  |
+------------------------+------------+--+-
+embeddings.position_ids | UNEXPECTED |  |
+
+Notes:
+- UNEXPECTED	:can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Token indices sequence length is longer than the specified maximum sequence length for this model (321 > 256). Running this sequence through the model will result in indexing errors
+src\run_streaming.py:268: RuntimeWarning: Mean of empty slice
+  "peak_mb": float(np.nanmean(a[:, 1])),
+  N=  128   restart:    921.8 ms      nan MB  calls= 119.0  fid=1.0000  min=1.0000  speedup=1.0x
+  N=  128   hybrid8:    174.2 ms      nan MB  calls=  15.0  fid=0.9866  min=0.8845  speedup=5.29x
+  N=  128  hybrid16:    129.1 ms      nan MB  calls=   8.0  fid=0.9724  min=0.8513  speedup=7.14x
+  N=  128  hybrid32:    104.1 ms      nan MB  calls=   4.0  fid=0.9446  min=0.8091  speedup=8.85x
+  N=  128  adaptive:    156.4 ms      nan MB  calls=  11.8  fid=0.9839  min=0.9010  speedup=5.89x
+  N=  128       ise:     66.4 ms      nan MB  calls=   1.0  fid=0.8063  min=0.7238  speedup=13.89x
+  N=  128    stale4:    226.7 ms      nan MB  calls=  30.0  fid=0.9896  min=0.8372  speedup=4.07x
+  N=  128    stale8:    114.2 ms      nan MB  calls=  15.0  fid=0.9781  min=0.7639  speedup=8.07x
+    floor hybrid8_vs_stale4: +0.0474  CI95=[+0.0029, +0.0960]  p=0.0356
+    floor hybrid8_vs_stale8: +0.1206  CI95=[+0.0771, +0.1660]  p=0.0000
+    floor adaptive_vs_hybrid8: +0.0164  CI95=[-0.0076, +0.0450]  p=0.2116
+    floor hybrid16_vs_stale4: +0.0141  CI95=[-0.0315, +0.0648]  p=0.6118
+    floor hybrid16_vs_stale8: +0.0874  CI95=[+0.0453, +0.1355]  p=0.0000
+    floor adaptive_vs_hybrid16: +0.0496  CI95=[+0.0225, +0.0792]  p=0.0000
+    floor hybrid32_vs_stale4: -0.0280  CI95=[-0.0790, +0.0280]  p=0.3022
+    floor hybrid32_vs_stale8: +0.0452  CI95=[-0.0041, +0.0965]  p=0.0736
+    floor adaptive_vs_hybrid32: +0.0918  CI95=[+0.0525, +0.1342]  p=0.0000
+Wrote results to experiments\results\streaming_cpu.json

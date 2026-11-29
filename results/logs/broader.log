@@ -1,0 +1,37 @@
+site-packages\requests\__init__.py:113: RequestsDependencyWarning: urllib3 (2.6.2) or chardet (7.4.3)/charset_normalizer (3.4.4) doesn't match a supported version!
+  warnings.warn(
+W0725 20:50:51.469000 36784 site-packages\torch\utils\_pytree.py:630] <enum 'KernelPreference'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+W0725 20:50:51.511000 36784 site-packages\torch\utils\_pytree.py:630] <enum 'ScaleCalculationMode'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+
+BertModel LOAD REPORT from: sentence-transformers/all-MiniLM-L6-v2
+Key                     | Status     |  |
+------------------------+------------+--+-
+embeddings.position_ids | UNEXPECTED |  |
+
+Notes:
+- UNEXPECTED	:can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+site-packages\torch\nn\modules\module.py:1369: UserWarning: expandable_segments not supported on this platform (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\c10/cuda/CUDAAllocatorConfig.h:40.)
+  return t.to(
+  [gated_film_unroll1_seed41] STS12    teacher=72.37  ise_n10=67.94  ise_n4=53.31  hybrid8_n4=55.97  adaptive_n4=57.07  static=46.76
+  [gated_film_unroll1_seed41] STS13    teacher=80.60  ise_n10=79.40  ise_n4=68.42  hybrid8_n4=70.51  adaptive_n4=75.12  static=54.78
+  [gated_film_unroll1_seed41] STS14    teacher=75.59  ise_n10=69.81  ise_n4=54.27  hybrid8_n4=63.90  adaptive_n4=65.94  static=49.74
+  [gated_film_unroll1_seed41] STS15    teacher=85.39  ise_n10=82.40  ise_n4=69.15  hybrid8_n4=75.85  adaptive_n4=78.27  static=63.71
+  [gated_film_unroll1_seed41] STS16    teacher=78.99  ise_n10=74.77  ise_n4=49.42  hybrid8_n4=59.18  adaptive_n4=62.58  static=54.08
+  [gated_film_unroll1_seed41] STS-B    teacher=82.03  ise_n10=78.66  ise_n4=53.57  hybrid8_n4=60.11  adaptive_n4=62.24  static=50.89
+  [gated_film_unroll1_seed41] SICK-R   teacher=77.58  ise_n10=75.73  ise_n4=57.88  hybrid8_n4=61.73  adaptive_n4=61.93  static=60.38
+  [gated_film_unroll1_seed42] STS12    teacher=72.37  ise_n10=68.13  ise_n4=53.25  hybrid8_n4=55.82  adaptive_n4=57.11  static=46.76
+  [gated_film_unroll1_seed42] STS13    teacher=80.60  ise_n10=79.40  ise_n4=68.07  hybrid8_n4=70.25  adaptive_n4=74.68  static=54.78
+  [gated_film_unroll1_seed42] STS14    teacher=75.59  ise_n10=69.89  ise_n4=54.06  hybrid8_n4=63.55  adaptive_n4=65.45  static=49.74
+  [gated_film_unroll1_seed42] STS15    teacher=85.39  ise_n10=82.45  ise_n4=68.97  hybrid8_n4=75.58  adaptive_n4=77.94  static=63.71
+  [gated_film_unroll1_seed42] STS16    teacher=78.99  ise_n10=74.88  ise_n4=49.39  hybrid8_n4=59.14  adaptive_n4=62.04  static=54.08
+  [gated_film_unroll1_seed42] STS-B    teacher=82.03  ise_n10=78.72  ise_n4=53.22  hybrid8_n4=59.83  adaptive_n4=61.57  static=50.89
+  [gated_film_unroll1_seed42] SICK-R   teacher=77.58  ise_n10=75.68  ise_n4=57.29  hybrid8_n4=61.14  adaptive_n4=61.45  static=60.38
+  [gated_film_unroll1_seed43] STS12    teacher=72.37  ise_n10=68.00  ise_n4=53.33  hybrid8_n4=55.90  adaptive_n4=57.23  static=46.76
+  [gated_film_unroll1_seed43] STS13    teacher=80.60  ise_n10=79.38  ise_n4=68.01  hybrid8_n4=70.18  adaptive_n4=74.35  static=54.78
+  [gated_film_unroll1_seed43] STS14    teacher=75.59  ise_n10=69.81  ise_n4=53.63  hybrid8_n4=63.47  adaptive_n4=65.56  static=49.74
+  [gated_film_unroll1_seed43] STS15    teacher=85.39  ise_n10=82.29  ise_n4=68.73  hybrid8_n4=75.38  adaptive_n4=77.54  static=63.71
+  [gated_film_unroll1_seed43] STS16    teacher=78.99  ise_n10=74.84  ise_n4=49.19  hybrid8_n4=59.22  adaptive_n4=62.62  static=54.08
+  [gated_film_unroll1_seed43] STS-B    teacher=82.03  ise_n10=78.71  ise_n4=53.43  hybrid8_n4=60.09  adaptive_n4=61.71  static=50.89
+  [gated_film_unroll1_seed43] SICK-R   teacher=77.58  ise_n10=75.74  ise_n4=57.83  hybrid8_n4=61.73  adaptive_n4=61.80  static=60.38
+  ------------------------------------------------------------
+  AVG      teacher=78.94+-0.00  ise_n10=75.55+-0.03  ise_n4=57.83+-0.12  hybrid8_n4=63.74+-0.11  adaptive_n4=65.91+-0.18  static=54.33+-0.00

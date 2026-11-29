@@ -1,0 +1,48 @@
+Environment: {'python_version': '3.11.9', 'torch_version': '2.12.1+cu132', 'cuda_version': '13.2', 'gpu_model': 'NVIDIA GeForce RTX 4070 Ti', 'gpu_count': 1, 'cpu_model': '13th Gen Intel(R) Core(TM) i7-13700K', 'cpu_count': 24, 'torch_threads': 16, 'platform': 'Windows-10-10.0.26200-SP0', 'packages': {'numpy': '2.0.2', 'scikit-learn': '1.6.0', 'scipy': '1.15.2', 'tqdm': '4.67.1', 'datasets': '4.3.0', 'sentence-transformers': '5.6.0', 'transformers': '5.3.0', 'model2vec': '0.8.2', 'matplotlib': '3.8.4'}}
+site-packages\requests\__init__.py:113: RequestsDependencyWarning: urllib3 (2.6.2) or chardet (7.4.3)/charset_normalizer (3.4.4) doesn't match a supported version!
+  warnings.warn(
+W0731 16:36:24.664000 55052 site-packages\torch\utils\_pytree.py:630] <enum 'KernelPreference'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+W0731 16:36:24.743000 55052 site-packages\torch\utils\_pytree.py:630] <enum 'ScaleCalculationMode'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+TensorFlow version 2.18.0 available.
+JAX version 0.5.0 available.
+Loading SentenceTransformer model from sentence-transformers/all-mpnet-base-v2.
+
+MPNetModel LOAD REPORT from: sentence-transformers/all-mpnet-base-v2
+Key                     | Status     |  |
+------------------------+------------+--+-
+embeddings.position_ids | UNEXPECTED |  |
+
+Notes:
+- UNEXPECTED	:can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+site-packages\torch\nn\modules\module.py:1369: UserWarning: expandable_segments not supported on this platform (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\c10/cuda/CUDAAllocatorConfig.h:40.)
+  return t.to(
+Token indices sequence length is longer than the specified maximum sequence length for this model (429 > 384). Running this sequence through the model will result in indexing errors
+Built 4000 trajectories
+  variant=baseline params=3,844,224 windows=257,173
+  [baseline seed=41] horizon=4 cos64=0.757 retr=91.4
+  variant=aux params=4,878,720 windows=257,173
+  [aux seed=41] horizon=4 cos64=0.755 retr=92.0
+  variant=window params=4,434,048 windows=257,173
+  [window seed=41] horizon=4 cos64=0.753 retr=92.8
+  variant=pos params=3,850,368 windows=257,173
+  [pos seed=41] horizon=4 cos64=0.760 retr=91.4
+Built 4000 trajectories
+  variant=baseline params=3,844,224 windows=257,173
+  [baseline seed=42] horizon=4 cos64=0.750 retr=91.6
+  variant=aux params=4,878,720 windows=257,173
+  [aux seed=42] horizon=4 cos64=0.757 retr=91.2
+  variant=window params=4,434,048 windows=257,173
+  [window seed=42] horizon=4 cos64=0.758 retr=90.4
+  variant=pos params=3,850,368 windows=257,173
+  [pos seed=42] horizon=5 cos64=0.767 retr=92.0
+Built 4000 trajectories
+  variant=baseline params=3,844,224 windows=257,173
+  [baseline seed=43] horizon=4 cos64=0.750 retr=92.0
+  variant=aux params=4,878,720 windows=257,173
+  [aux seed=43] horizon=4 cos64=0.749 retr=90.2
+  variant=window params=4,434,048 windows=257,173
+  [window seed=43] horizon=4 cos64=0.754 retr=90.6
+  variant=pos params=3,850,368 windows=257,173
+  [pos seed=43] horizon=4 cos64=0.754 retr=91.0
+Wrote results to experiments\results\bottleneck_mpnet.json
+done.

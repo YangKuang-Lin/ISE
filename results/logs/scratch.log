@@ -1,0 +1,19 @@
+site-packages\requests\__init__.py:113: RequestsDependencyWarning: urllib3 (2.6.2) or chardet (7.4.3)/charset_normalizer (3.4.4) doesn't match a supported version!
+  warnings.warn(
+Token indices sequence length is longer than the specified maximum sequence length for this model (645 > 512). Running this sequence through the model will result in indexing errors
+site-packages\torch\nn\modules\module.py:1369: UserWarning: expandable_segments not supported on this platform (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\c10/cuda/CUDAAllocatorConfig.h:40.)
+  return t.to(
+  seed 41 | gated_residual: ppl=347.21 sst2={'last': 0.7649082568807339, 'mean': 0.7637614678899083}
+  seed 41 | gru: ppl=398.74 sst2={'last': 0.713302752293578, 'mean': 0.7442660550458715}
+src\experiments\encoders.py:83: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.transformer = nn.TransformerEncoder(layer, num_layers=num_layers)
+  seed 41 | transformer: ppl=279.88 sst2={'last': 0.713302752293578, 'mean': 0.7511467889908257}
+Token indices sequence length is longer than the specified maximum sequence length for this model (645 > 512). Running this sequence through the model will result in indexing errors
+  seed 42 | gated_residual: ppl=337.24 sst2={'last': 0.75, 'mean': 0.7603211009174312}
+  seed 42 | gru: ppl=380.68 sst2={'last': 0.7465596330275229, 'mean': 0.75}
+  seed 42 | transformer: ppl=287.59 sst2={'last': 0.7098623853211009, 'mean': 0.7419724770642202}
+Token indices sequence length is longer than the specified maximum sequence length for this model (645 > 512). Running this sequence through the model will result in indexing errors
+  seed 43 | gated_residual: ppl=339.12 sst2={'last': 0.7775229357798165, 'mean': 0.7626146788990825}
+  seed 43 | gru: ppl=384.65 sst2={'last': 0.7029816513761468, 'mean': 0.7259174311926605}
+  seed 43 | transformer: ppl=288.41 sst2={'last': 0.6857798165137615, 'mean': 0.7454128440366973}
+Aggregate: {'gated_residual': {'mlm_ppl': {'mean': 341.1870521519818, 'std': 4.324495062812579, 'n': 3}, 'params': 25181498, 'sst2': {'last': {'mean': 0.7641437308868501, 'std': 0.011249188814649948, 'n': 3}, 'mean': {'mean': 0.7622324159021406, 'std': 0.0014302971661979862, 'n': 3}}}, 'gru': {'mlm_ppl': {'mean': 388.02055844175555, 'std': 7.748090241232765, 'n': 3}, 'params': 24065082, 'sst2': {'last': {'mean': 0.7209480122324159, 'std': 0.018593863160573872, 'n': 3}, 'mean': {'mean': 0.7400611620795107, 'std': 0.01027142877870369, 'n': 3}}}, 'transformer': {'mlm_ppl': {'mean': 285.29126584490933, 'std': 3.838629008522522, 'n': 3}, 'params': 25844026, 'sst2': {'last': {'mean': 0.7029816513761468, 'std': 0.012244355793613862, 'n': 3}, 'mean': {'mean': 0.746177370030581, 'std': 0.0037842106026802756, 'n': 3}}}}

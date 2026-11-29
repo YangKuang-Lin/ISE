@@ -1,0 +1,28 @@
+Environment: {'python_version': '3.11.9', 'torch_version': '2.12.1+cu132', 'cuda_version': '13.2', 'gpu_model': 'NVIDIA GeForce RTX 4070 Ti', 'gpu_count': 1, 'cpu_model': '13th Gen Intel(R) Core(TM) i7-13700K', 'cpu_count': 24, 'torch_threads': 16, 'platform': 'Windows-10-10.0.26200-SP0', 'packages': {'numpy': '2.0.2', 'scikit-learn': '1.6.0', 'scipy': '1.15.2', 'tqdm': '4.67.1', 'datasets': '4.3.0', 'sentence-transformers': '5.6.0', 'transformers': '5.3.0', 'model2vec': '0.8.2', 'matplotlib': '3.8.4'}}
+site-packages\requests\__init__.py:113: RequestsDependencyWarning: urllib3 (2.6.2) or chardet (7.4.3)/charset_normalizer (3.4.4) doesn't match a supported version!
+  warnings.warn(
+W0801 20:26:58.590000 47756 site-packages\torch\utils\_pytree.py:630] <enum 'KernelPreference'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+W0801 20:26:58.640000 47756 site-packages\torch\utils\_pytree.py:630] <enum 'ScaleCalculationMode'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+TensorFlow version 2.18.0 available.
+JAX version 0.5.0 available.
+Loading SentenceTransformer model from BAAI/bge-base-en-v1.5.
+
+BertModel LOAD REPORT from: BAAI/bge-base-en-v1.5
+Key                     | Status     |  |
+------------------------+------------+--+-
+embeddings.position_ids | UNEXPECTED |  |
+
+Notes:
+- UNEXPECTED	:can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+site-packages\torch\nn\modules\module.py:1369: UserWarning: expandable_segments not supported on this platform (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\c10/cuda/CUDAAllocatorConfig.h:40.)
+  return t.to(
+  corpus=8674 docs | queries=1406 (of 1406 judged)
+Token indices sequence length is longer than the specified maximum sequence length for this model (539 > 512). Running this sequence through the model will result in indexing errors
+  [gated_film_bge_unroll1_seed41.pt] teacher=45.30  static=0.17  seed_n10=26.87  ise_n10=1.78  ise_n10_callfrac=0.53  hybrid8_n10=44.99  hybrid8_n10_callfrac=12.10  adaptive_n10=45.19  adaptive_n10_callfrac=8.62  stale8_n10=44.76
+  [gated_film_bge_unroll1_seed42.pt] teacher=45.30  static=0.17  seed_n10=26.87  ise_n10=4.35  ise_n10_callfrac=0.53  hybrid8_n10=45.10  hybrid8_n10_callfrac=12.10  adaptive_n10=45.07  adaptive_n10_callfrac=8.54  stale8_n10=44.76
+  [gated_film_bge_unroll1_seed43.pt] teacher=45.30  static=0.17  seed_n10=26.87  ise_n10=5.91  ise_n10_callfrac=0.53  hybrid8_n10=45.08  hybrid8_n10_callfrac=12.10  adaptive_n10=45.02  adaptive_n10_callfrac=8.46  stale8_n10=44.76
+  hybrid8_n10_vs_stale8_n10: diff=+0.29 nDCG  p=0.0314  CI95=[+0.03, +0.56]
+  teacher_vs_hybrid8_n10: diff=+0.25 nDCG  p=0.1662  CI95=[-0.11, +0.59]
+  hybrid8_n10_vs_ise_n10: diff=+41.04 nDCG  p=0.0000  CI95=[+39.87, +42.21]
+  hybrid8_n10_vs_adaptive_n10: diff=-0.04 nDCG  p=0.6792  CI95=[-0.24, +0.16]
+Wrote results to experiments\results\beir_arguana_bge.json

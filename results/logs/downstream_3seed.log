@@ -1,0 +1,376 @@
+============================================================
+>>> beir
+============================================================
+site-packages\requests\__init__.py:113: RequestsDependencyWarning: urllib3 (2.6.2) or chardet (7.4.3)/charset_normalizer (3.4.4) doesn't match a supported version!
+  warnings.warn(
+W0722 08:55:55.541000 38228 site-packages\torch\utils\_pytree.py:630] <enum 'KernelPreference'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+W0722 08:55:55.595000 38228 site-packages\torch\utils\_pytree.py:630] <enum 'ScaleCalculationMode'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+
+BertModel LOAD REPORT from: sentence-transformers/all-MiniLM-L6-v2
+Key                     | Status     |  |
+------------------------+------------+--+-
+embeddings.position_ids | UNEXPECTED |  |
+
+Notes:
+- UNEXPECTED	:can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+  corpus=5183 docs | queries=300 (of 300 judged)
+  [gated_film_unroll1_seed41.pt] teacher=64.51  static=7.43  ise_n4=47.59  ise_n10=56.60  hybrid8_n4=61.88  hybrid8_n10=63.15  stale8_n4=56.72  stale8_n10=58.58
+  [gated_film_unroll1_seed42.pt] teacher=64.51  static=7.43  ise_n4=47.61  ise_n10=56.42  hybrid8_n4=61.44  hybrid8_n10=62.82  stale8_n4=56.72  stale8_n10=58.58
+  [gated_film_unroll1_seed43.pt] teacher=64.51  static=7.43  ise_n4=46.68  ise_n10=55.98  hybrid8_n4=61.70  hybrid8_n10=62.86  stale8_n4=56.72  stale8_n10=58.58
+  ----------------------------------------------
+  teacher        nDCG@10 = 64.51  retention = 100.0%  (+-0.00)
+  static         nDCG@10 =  7.43  retention =  11.5%  (+-0.00)
+  ise_n4         nDCG@10 = 47.30  retention =  73.3%  (+-0.43)
+  ise_n10        nDCG@10 = 56.33  retention =  87.3%  (+-0.26)
+  hybrid8_n4     nDCG@10 = 61.67  retention =  95.6%  (+-0.18)
+  hybrid8_n10    nDCG@10 = 62.94  retention =  97.6%  (+-0.15)
+  stale8_n4      nDCG@10 = 56.72  retention =  87.9%  (+-0.00)
+  stale8_n10     nDCG@10 = 58.58  retention =  90.8%  (+-0.00)
+>>> beir done
+
+============================================================
+>>> beir_fiqa
+============================================================
+site-packages\requests\__init__.py:113: RequestsDependencyWarning: urllib3 (2.6.2) or chardet (7.4.3)/charset_normalizer (3.4.4) doesn't match a supported version!
+  warnings.warn(
+W0722 08:57:51.308000 5180 site-packages\torch\utils\_pytree.py:630] <enum 'KernelPreference'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+W0722 08:57:51.345000 5180 site-packages\torch\utils\_pytree.py:630] <enum 'ScaleCalculationMode'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+
+BertModel LOAD REPORT from: sentence-transformers/all-MiniLM-L6-v2
+Key                     | Status     |  |
+------------------------+------------+--+-
+embeddings.position_ids | UNEXPECTED |  |
+
+Notes:
+- UNEXPECTED	:can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+  corpus=57638 docs | queries=300 (of 648 judged)
+  [gated_film_unroll1_seed41.pt] teacher=41.50  static=1.06  ise_n10=33.73  hybrid8_n10=37.19  stale8_n10=34.42
+  [gated_film_unroll1_seed42.pt] teacher=41.50  static=1.06  ise_n10=33.66  hybrid8_n10=37.33  stale8_n10=34.42
+  [gated_film_unroll1_seed43.pt] teacher=41.50  static=1.06  ise_n10=33.36  hybrid8_n10=36.82  stale8_n10=34.42
+  ----------------------------------------------
+  teacher        nDCG@10 = 41.50  retention = 100.0%  (+-0.00)
+  static         nDCG@10 =  1.06  retention =   2.5%  (+-0.00)
+  ise_n10        nDCG@10 = 33.58  retention =  80.9%  (+-0.16)
+  hybrid8_n10    nDCG@10 = 37.11  retention =  89.4%  (+-0.22)
+  stale8_n10     nDCG@10 = 34.42  retention =  82.9%  (+-0.00)
+>>> beir_fiqa done
+
+============================================================
+>>> stale
+============================================================
+site-packages\requests\__init__.py:113: RequestsDependencyWarning: urllib3 (2.6.2) or chardet (7.4.3)/charset_normalizer (3.4.4) doesn't match a supported version!
+  warnings.warn(
+W0722 08:59:42.663000 38648 site-packages\torch\utils\_pytree.py:630] <enum 'KernelPreference'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+W0722 08:59:42.699000 38648 site-packages\torch\utils\_pytree.py:630] <enum 'ScaleCalculationMode'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+
+BertModel LOAD REPORT from: sentence-transformers/all-MiniLM-L6-v2
+Key                     | Status     |  |
+------------------------+------------+--+-
+embeddings.position_ids | UNEXPECTED |  |
+
+Notes:
+- UNEXPECTED	:can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Token indices sequence length is longer than the specified maximum sequence length for this model (467 > 256). Running this sequence through the model will result in indexing errors
+  100 eval docs, rollout_k=64
+  [gated_film_unroll1_seed41]
+  K=none  calls=  1.5%  stale=0.7014  cell=0.8606  gain=+0.1591
+  K=8     calls= 13.8%  stale=0.9615  cell=0.9787  gain=+0.0172
+  K=12    calls=  9.2%  stale=0.9422  cell=0.9697  gain=+0.0275
+  K=16    calls=  7.7%  stale=0.9241  cell=0.9600  gain=+0.0359
+  K=24    calls=  4.6%  stale=0.8916  cell=0.9456  gain=+0.0540
+  K=32    calls=  4.6%  stale=0.8524  cell=0.9272  gain=+0.0748
+  [gated_film_unroll1_seed42]
+  K=none  calls=  1.5%  stale=0.7014  cell=0.8551  gain=+0.1537
+  K=8     calls= 13.8%  stale=0.9615  cell=0.9786  gain=+0.0172
+  K=12    calls=  9.2%  stale=0.9422  cell=0.9693  gain=+0.0271
+  K=16    calls=  7.7%  stale=0.9241  cell=0.9596  gain=+0.0355
+  K=24    calls=  4.6%  stale=0.8916  cell=0.9445  gain=+0.0529
+  K=32    calls=  4.6%  stale=0.8524  cell=0.9257  gain=+0.0733
+  [gated_film_unroll1_seed43]
+  K=none  calls=  1.5%  stale=0.7014  cell=0.8545  gain=+0.1531
+  K=8     calls= 13.8%  stale=0.9615  cell=0.9783  gain=+0.0169
+  K=12    calls=  9.2%  stale=0.9422  cell=0.9693  gain=+0.0271
+  K=16    calls=  7.7%  stale=0.9241  cell=0.9592  gain=+0.0351
+  K=24    calls=  4.6%  stale=0.8916  cell=0.9443  gain=+0.0527
+  K=32    calls=  4.6%  stale=0.8524  cell=0.9252  gain=+0.0728
+>>> stale done
+
+============================================================
+>>> tau
+============================================================
+site-packages\requests\__init__.py:113: RequestsDependencyWarning: urllib3 (2.6.2) or chardet (7.4.3)/charset_normalizer (3.4.4) doesn't match a supported version!
+  warnings.warn(
+W0722 09:03:50.658000 41560 site-packages\torch\utils\_pytree.py:630] <enum 'KernelPreference'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+W0722 09:03:50.708000 41560 site-packages\torch\utils\_pytree.py:630] <enum 'ScaleCalculationMode'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+
+BertModel LOAD REPORT from: sentence-transformers/all-MiniLM-L6-v2
+Key                     | Status     |  |
+------------------------+------------+--+-
+embeddings.position_ids | UNEXPECTED |  |
+
+Notes:
+- UNEXPECTED	:can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Token indices sequence length is longer than the specified maximum sequence length for this model (467 > 256). Running this sequence through the model will result in indexing errors
+  100 eval docs long enough for rollout_k=128
+  [gated_film_unroll1_seed41]
+  L=32 min_k=0:
+    tau=0.15  calls= 42.6%  cos=0.9877  rho=-0.755
+    tau=0.25  calls= 31.7%  cos=0.9845  rho=-0.737
+    tau=0.4   calls= 22.9%  cos=0.9793  rho=-0.749
+    tau=0.6   calls= 16.9%  cos=0.9732  rho=-0.735
+    tau=0.9   calls= 12.4%  cos=0.9647  rho=-0.758
+    tau=1.4   calls=  8.9%  cos=0.9500  rho=-0.738
+  L=32 min_k=4:
+    tau=0.15  calls= 26.5%  cos=0.9795  rho=-0.805
+    tau=0.25  calls= 24.1%  cos=0.9792  rho=-0.800
+    tau=0.4   calls= 20.3%  cos=0.9768  rho=-0.772
+    tau=0.6   calls= 16.2%  cos=0.9720  rho=-0.748
+    tau=0.9   calls= 12.3%  cos=0.9644  rho=-0.759
+    tau=1.4   calls=  8.9%  cos=0.9498  rho=-0.735
+  L=32 min_k=8:
+    tau=0.15  calls= 15.2%  cos=0.9652  rho=-0.795
+    tau=0.25  calls= 15.2%  cos=0.9652  rho=-0.795
+    tau=0.4   calls= 14.5%  cos=0.9652  rho=-0.795
+    tau=0.6   calls= 13.0%  cos=0.9642  rho=-0.791
+    tau=0.9   calls= 11.3%  cos=0.9592  rho=-0.776
+    tau=1.4   calls=  8.6%  cos=0.9487  rho=-0.744
+  L=64 min_k=0:
+    tau=0.15  calls= 36.2%  cos=0.9909  rho=-0.733
+    tau=0.25  calls= 25.8%  cos=0.9883  rho=-0.726
+    tau=0.4   calls= 18.0%  cos=0.9842  rho=-0.742
+    tau=0.6   calls= 13.0%  cos=0.9792  rho=-0.745
+    tau=0.9   calls=  9.4%  cos=0.9715  rho=-0.746
+    tau=1.4   calls=  6.5%  cos=0.9602  rho=-0.757
+  L=64 min_k=4:
+    tau=0.15  calls= 24.7%  cos=0.9860  rho=-0.812
+    tau=0.25  calls= 21.4%  cos=0.9853  rho=-0.784
+    tau=0.4   calls= 16.6%  cos=0.9829  rho=-0.763
+    tau=0.6   calls= 12.7%  cos=0.9784  rho=-0.752
+    tau=0.9   calls=  9.3%  cos=0.9713  rho=-0.747
+    tau=1.4   calls=  6.5%  cos=0.9600  rho=-0.756
+  L=64 min_k=8:
+    tau=0.15  calls= 13.8%  cos=0.9763  rho=-0.826
+    tau=0.25  calls= 13.6%  cos=0.9763  rho=-0.827
+    tau=0.4   calls= 12.5%  cos=0.9758  rho=-0.806
+    tau=0.6   calls= 10.9%  cos=0.9743  rho=-0.796
+    tau=0.9   calls=  8.8%  cos=0.9689  rho=-0.765
+    tau=1.4   calls=  6.4%  cos=0.9597  rho=-0.766
+  L=128 min_k=0:
+    tau=0.15  calls= 32.8%  cos=0.9935  rho=-0.741
+    tau=0.25  calls= 22.4%  cos=0.9915  rho=-0.746
+    tau=0.4   calls= 15.3%  cos=0.9882  rho=-0.755
+    tau=0.6   calls= 10.9%  cos=0.9842  rho=-0.761
+    tau=0.9   calls=  7.6%  cos=0.9777  rho=-0.768
+    tau=1.4   calls=  5.1%  cos=0.9679  rho=-0.779
+  L=128 min_k=4:
+    tau=0.15  calls= 23.8%  cos=0.9904  rho=-0.825
+    tau=0.25  calls= 19.8%  cos=0.9896  rho=-0.791
+    tau=0.4   calls= 14.5%  cos=0.9875  rho=-0.772
+    tau=0.6   calls= 10.7%  cos=0.9838  rho=-0.771
+    tau=0.9   calls=  7.5%  cos=0.9776  rho=-0.769
+    tau=1.4   calls=  5.1%  cos=0.9678  rho=-0.777
+  L=128 min_k=8:
+    tau=0.15  calls= 13.2%  cos=0.9837  rho=-0.849
+    tau=0.25  calls= 12.9%  cos=0.9837  rho=-0.849
+    tau=0.4   calls= 11.7%  cos=0.9833  rho=-0.824
+    tau=0.6   calls=  9.7%  cos=0.9815  rho=-0.803
+    tau=0.9   calls=  7.3%  cos=0.9764  rho=-0.781
+    tau=1.4   calls=  5.1%  cos=0.9676  rho=-0.786
+  [gated_film_unroll1_seed42]
+  L=32 min_k=0:
+    tau=0.15  calls= 43.2%  cos=0.9879  rho=-0.757
+    tau=0.25  calls= 31.9%  cos=0.9850  rho=-0.757
+    tau=0.4   calls= 23.3%  cos=0.9796  rho=-0.744
+    tau=0.6   calls= 17.0%  cos=0.9736  rho=-0.747
+    tau=0.9   calls= 12.5%  cos=0.9648  rho=-0.764
+    tau=1.4   calls=  9.2%  cos=0.9503  rho=-0.755
+  L=32 min_k=4:
+    tau=0.15  calls= 26.3%  cos=0.9798  rho=-0.813
+    tau=0.25  calls= 24.3%  cos=0.9793  rho=-0.803
+    tau=0.4   calls= 20.5%  cos=0.9768  rho=-0.772
+    tau=0.6   calls= 16.3%  cos=0.9721  rho=-0.756
+    tau=0.9   calls= 12.2%  cos=0.9641  rho=-0.766
+    tau=1.4   calls=  9.2%  cos=0.9501  rho=-0.754
+  L=32 min_k=8:
+    tau=0.15  calls= 15.2%  cos=0.9653  rho=-0.809
+    tau=0.25  calls= 15.2%  cos=0.9653  rho=-0.809
+    tau=0.4   calls= 14.5%  cos=0.9654  rho=-0.810
+    tau=0.6   calls= 12.9%  cos=0.9642  rho=-0.802
+    tau=0.9   calls= 11.2%  cos=0.9593  rho=-0.786
+    tau=1.4   calls=  8.7%  cos=0.9489  rho=-0.754
+  L=64 min_k=0:
+    tau=0.15  calls= 36.8%  cos=0.9910  rho=-0.742
+    tau=0.25  calls= 26.1%  cos=0.9885  rho=-0.746
+    tau=0.4   calls= 18.4%  cos=0.9845  rho=-0.747
+    tau=0.6   calls= 13.2%  cos=0.9792  rho=-0.755
+    tau=0.9   calls=  9.6%  cos=0.9718  rho=-0.761
+    tau=1.4   calls=  6.7%  cos=0.9595  rho=-0.767
+  L=64 min_k=4:
+    tau=0.15  calls= 24.6%  cos=0.9860  rho=-0.821
+    tau=0.25  calls= 21.6%  cos=0.9853  rho=-0.797
+    tau=0.4   calls= 17.0%  cos=0.9831  rho=-0.774
+    tau=0.6   calls= 12.9%  cos=0.9785  rho=-0.763
+    tau=0.9   calls=  9.5%  cos=0.9715  rho=-0.765
+    tau=1.4   calls=  6.7%  cos=0.9595  rho=-0.768
+  L=64 min_k=8:
+    tau=0.15  calls= 13.8%  cos=0.9763  rho=-0.837
+    tau=0.25  calls= 13.6%  cos=0.9763  rho=-0.838
+    tau=0.4   calls= 12.6%  cos=0.9759  rho=-0.828
+    tau=0.6   calls= 11.0%  cos=0.9742  rho=-0.807
+    tau=0.9   calls=  8.9%  cos=0.9689  rho=-0.775
+    tau=1.4   calls=  6.4%  cos=0.9592  rho=-0.773
+  L=128 min_k=0:
+    tau=0.15  calls= 33.3%  cos=0.9935  rho=-0.752
+    tau=0.25  calls= 22.9%  cos=0.9916  rho=-0.762
+    tau=0.4   calls= 15.7%  cos=0.9883  rho=-0.765
+    tau=0.6   calls= 11.1%  cos=0.9841  rho=-0.765
+    tau=0.9   calls=  7.8%  cos=0.9778  rho=-0.778
+    tau=1.4   calls=  5.3%  cos=0.9676  rho=-0.785
+  L=128 min_k=4:
+    tau=0.15  calls= 24.0%  cos=0.9902  rho=-0.834
+    tau=0.25  calls= 20.1%  cos=0.9896  rho=-0.806
+    tau=0.4   calls= 14.9%  cos=0.9876  rho=-0.787
+    tau=0.6   calls= 10.9%  cos=0.9837  rho=-0.772
+    tau=0.9   calls=  7.7%  cos=0.9777  rho=-0.779
+    tau=1.4   calls=  5.3%  cos=0.9676  rho=-0.785
+  L=128 min_k=8:
+    tau=0.15  calls= 13.2%  cos=0.9834  rho=-0.858
+    tau=0.25  calls= 13.0%  cos=0.9835  rho=-0.860
+    tau=0.4   calls= 11.8%  cos=0.9831  rho=-0.841
+    tau=0.6   calls=  9.8%  cos=0.9812  rho=-0.808
+    tau=0.9   calls=  7.4%  cos=0.9764  rho=-0.788
+    tau=1.4   calls=  5.2%  cos=0.9674  rho=-0.788
+  [gated_film_unroll1_seed43]
+  L=32 min_k=0:
+    tau=0.15  calls= 43.1%  cos=0.9879  rho=-0.758
+    tau=0.25  calls= 32.2%  cos=0.9845  rho=-0.739
+    tau=0.4   calls= 22.8%  cos=0.9796  rho=-0.750
+    tau=0.6   calls= 16.8%  cos=0.9730  rho=-0.734
+    tau=0.9   calls= 12.4%  cos=0.9647  rho=-0.760
+    tau=1.4   calls=  8.9%  cos=0.9493  rho=-0.739
+  L=32 min_k=4:
+    tau=0.15  calls= 26.5%  cos=0.9795  rho=-0.806
+    tau=0.25  calls= 24.3%  cos=0.9790  rho=-0.799
+    tau=0.4   calls= 20.5%  cos=0.9767  rho=-0.777
+    tau=0.6   calls= 16.2%  cos=0.9718  rho=-0.752
+    tau=0.9   calls= 12.2%  cos=0.9641  rho=-0.762
+    tau=1.4   calls=  8.8%  cos=0.9489  rho=-0.738
+  L=32 min_k=8:
+    tau=0.15  calls= 15.2%  cos=0.9648  rho=-0.805
+    tau=0.25  calls= 15.2%  cos=0.9648  rho=-0.805
+    tau=0.4   calls= 14.5%  cos=0.9647  rho=-0.805
+    tau=0.6   calls= 13.0%  cos=0.9638  rho=-0.800
+    tau=0.9   calls= 11.2%  cos=0.9588  rho=-0.780
+    tau=1.4   calls=  8.6%  cos=0.9480  rho=-0.745
+  L=64 min_k=0:
+    tau=0.15  calls= 36.6%  cos=0.9910  rho=-0.739
+    tau=0.25  calls= 26.2%  cos=0.9883  rho=-0.739
+    tau=0.4   calls= 18.2%  cos=0.9843  rho=-0.744
+    tau=0.6   calls= 13.0%  cos=0.9789  rho=-0.745
+    tau=0.9   calls=  9.4%  cos=0.9717  rho=-0.762
+    tau=1.4   calls=  6.6%  cos=0.9587  rho=-0.756
+  L=64 min_k=4:
+    tau=0.15  calls= 24.8%  cos=0.9859  rho=-0.817
+    tau=0.25  calls= 21.5%  cos=0.9851  rho=-0.786
+    tau=0.4   calls= 16.9%  cos=0.9828  rho=-0.766
+    tau=0.6   calls= 12.7%  cos=0.9780  rho=-0.756
+    tau=0.9   calls=  9.3%  cos=0.9714  rho=-0.762
+    tau=1.4   calls=  6.5%  cos=0.9586  rho=-0.756
+  L=64 min_k=8:
+    tau=0.15  calls= 13.8%  cos=0.9760  rho=-0.828
+    tau=0.25  calls= 13.6%  cos=0.9760  rho=-0.828
+    tau=0.4   calls= 12.6%  cos=0.9756  rho=-0.817
+    tau=0.6   calls= 11.0%  cos=0.9739  rho=-0.801
+    tau=0.9   calls=  8.8%  cos=0.9686  rho=-0.771
+    tau=1.4   calls=  6.4%  cos=0.9583  rho=-0.765
+  L=128 min_k=0:
+    tau=0.15  calls= 33.1%  cos=0.9934  rho=-0.751
+    tau=0.25  calls= 23.0%  cos=0.9914  rho=-0.761
+    tau=0.4   calls= 15.6%  cos=0.9882  rho=-0.766
+    tau=0.6   calls= 11.0%  cos=0.9839  rho=-0.767
+    tau=0.9   calls=  7.7%  cos=0.9776  rho=-0.783
+    tau=1.4   calls=  5.2%  cos=0.9664  rho=-0.777
+  L=128 min_k=4:
+    tau=0.15  calls= 24.0%  cos=0.9901  rho=-0.833
+    tau=0.25  calls= 20.0%  cos=0.9894  rho=-0.799
+    tau=0.4   calls= 14.8%  cos=0.9873  rho=-0.780
+    tau=0.6   calls= 10.8%  cos=0.9834  rho=-0.776
+    tau=0.9   calls=  7.6%  cos=0.9774  rho=-0.784
+    tau=1.4   calls=  5.2%  cos=0.9664  rho=-0.778
+  L=128 min_k=8:
+    tau=0.15  calls= 13.2%  cos=0.9833  rho=-0.853
+    tau=0.25  calls= 13.0%  cos=0.9833  rho=-0.853
+    tau=0.4   calls= 11.7%  cos=0.9829  rho=-0.834
+    tau=0.6   calls=  9.8%  cos=0.9811  rho=-0.813
+    tau=0.9   calls=  7.3%  cos=0.9761  rho=-0.791
+    tau=1.4   calls=  5.1%  cos=0.9661  rho=-0.781
+>>> tau done
+
+============================================================
+>>> broader_mpnet
+============================================================
+site-packages\requests\__init__.py:113: RequestsDependencyWarning: urllib3 (2.6.2) or chardet (7.4.3)/charset_normalizer (3.4.4) doesn't match a supported version!
+  warnings.warn(
+W0722 09:55:53.783000 33136 site-packages\torch\utils\_pytree.py:630] <enum 'KernelPreference'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+W0722 09:55:53.827000 33136 site-packages\torch\utils\_pytree.py:630] <enum 'ScaleCalculationMode'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+
+MPNetModel LOAD REPORT from: sentence-transformers/all-mpnet-base-v2
+Key                     | Status     |  |
+------------------------+------------+--+-
+embeddings.position_ids | UNEXPECTED |  |
+
+Notes:
+- UNEXPECTED	:can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+  [gated_film_mpnet_unroll1_seed41] STS12    teacher=69.55  ise_n10=49.68  ise_n4=26.73  hybrid8_n4=55.64  static=29.71
+  [gated_film_mpnet_unroll1_seed41] STS13    teacher=85.62  ise_n10=81.51  ise_n4=64.47  hybrid8_n4=69.85  static=47.69
+  [gated_film_mpnet_unroll1_seed41] STS14    teacher=70.56  ise_n10=53.39  ise_n4=23.82  hybrid8_n4=48.35  static=40.62
+  [gated_film_mpnet_unroll1_seed41] STS15    teacher=80.00  ise_n10=74.33  ise_n4=59.03  hybrid8_n4=67.78  static=53.22
+  [gated_film_mpnet_unroll1_seed41] STS16    teacher=77.61  ise_n10=70.82  ise_n4=44.01  hybrid8_n4=53.76  static=39.66
+  [gated_film_mpnet_unroll1_seed41] STS-B    teacher=88.20  ise_n10=86.09  ise_n4=59.24  hybrid8_n4=64.25  static=40.44
+  [gated_film_mpnet_unroll1_seed41] SICK-R   teacher=76.23  ise_n10=74.09  ise_n4=51.47  hybrid8_n4=55.62  static=49.18
+  [gated_film_mpnet_unroll1_seed42] STS12    teacher=69.55  ise_n10=49.14  ise_n4=33.14  hybrid8_n4=54.76  static=29.71
+  [gated_film_mpnet_unroll1_seed42] STS13    teacher=85.62  ise_n10=81.49  ise_n4=65.11  hybrid8_n4=69.11  static=47.69
+  [gated_film_mpnet_unroll1_seed42] STS14    teacher=70.56  ise_n10=52.09  ise_n4=28.76  hybrid8_n4=49.74  static=40.62
+  [gated_film_mpnet_unroll1_seed42] STS15    teacher=80.00  ise_n10=74.70  ise_n4=61.09  hybrid8_n4=66.96  static=53.22
+  [gated_film_mpnet_unroll1_seed42] STS16    teacher=77.61  ise_n10=70.28  ise_n4=46.58  hybrid8_n4=53.94  static=39.66
+  [gated_film_mpnet_unroll1_seed42] STS-B    teacher=88.20  ise_n10=86.10  ise_n4=60.35  hybrid8_n4=64.05  static=40.44
+  [gated_film_mpnet_unroll1_seed42] SICK-R   teacher=76.23  ise_n10=74.12  ise_n4=52.05  hybrid8_n4=55.20  static=49.18
+  [gated_film_mpnet_unroll1_seed43] STS12    teacher=69.55  ise_n10=48.84  ise_n4=28.51  hybrid8_n4=55.41  static=29.71
+  [gated_film_mpnet_unroll1_seed43] STS13    teacher=85.62  ise_n10=82.49  ise_n4=65.11  hybrid8_n4=69.20  static=47.69
+  [gated_film_mpnet_unroll1_seed43] STS14    teacher=70.56  ise_n10=53.54  ise_n4=23.16  hybrid8_n4=48.45  static=40.62
+  [gated_film_mpnet_unroll1_seed43] STS15    teacher=80.00  ise_n10=74.24  ise_n4=62.50  hybrid8_n4=67.82  static=53.22
+  [gated_film_mpnet_unroll1_seed43] STS16    teacher=77.61  ise_n10=70.74  ise_n4=47.00  hybrid8_n4=53.82  static=39.66
+  [gated_film_mpnet_unroll1_seed43] STS-B    teacher=88.20  ise_n10=86.11  ise_n4=58.78  hybrid8_n4=63.33  static=40.44
+  [gated_film_mpnet_unroll1_seed43] SICK-R   teacher=76.23  ise_n10=73.96  ise_n4=53.96  hybrid8_n4=55.37  static=49.18
+  ------------------------------------------------------------
+  AVG      teacher=78.25+-0.00  ise_n10=69.89+-0.13  ise_n4=48.33+-1.07  hybrid8_n4=59.16+-0.11  static=42.93+-0.00
+>>> broader_mpnet done
+
+============================================================
+>>> beir_mpnet
+============================================================
+site-packages\requests\__init__.py:113: RequestsDependencyWarning: urllib3 (2.6.2) or chardet (7.4.3)/charset_normalizer (3.4.4) doesn't match a supported version!
+  warnings.warn(
+W0722 10:27:43.009000 47708 site-packages\torch\utils\_pytree.py:630] <enum 'KernelPreference'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+W0722 10:27:43.055000 47708 site-packages\torch\utils\_pytree.py:630] <enum 'ScaleCalculationMode'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+
+MPNetModel LOAD REPORT from: sentence-transformers/all-mpnet-base-v2
+Key                     | Status     |  |
+------------------------+------------+--+-
+embeddings.position_ids | UNEXPECTED |  |
+
+Notes:
+- UNEXPECTED	:can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+  corpus=5183 docs | queries=300 (of 300 judged)
+  [gated_film_mpnet_unroll1_seed41.pt] teacher=65.57  static=9.46  ise_n10=50.33  hybrid8_n10=61.48  stale8_n10=59.88
+  [gated_film_mpnet_unroll1_seed42.pt] teacher=65.57  static=9.46  ise_n10=51.76  hybrid8_n10=61.87  stale8_n10=59.88
+  [gated_film_mpnet_unroll1_seed43.pt] teacher=65.57  static=9.46  ise_n10=50.57  hybrid8_n10=62.00  stale8_n10=59.88
+  ----------------------------------------------
+  teacher        nDCG@10 = 65.57  retention = 100.0%  (+-0.00)
+  static         nDCG@10 =  9.46  retention =  14.4%  (+-0.00)
+  ise_n10        nDCG@10 = 50.89  retention =  77.6%  (+-0.63)
+  hybrid8_n10    nDCG@10 = 61.78  retention =  94.2%  (+-0.22)
+  stale8_n10     nDCG@10 = 59.88  retention =  91.3%  (+-0.00)
+>>> beir_mpnet done
+
+ALL DOWNSTREAM STAGES COMPLETE

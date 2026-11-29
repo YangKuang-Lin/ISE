@@ -1,0 +1,35 @@
+site-packages\requests\__init__.py:113: RequestsDependencyWarning: urllib3 (2.6.2) or chardet (7.4.3)/charset_normalizer (3.4.4) doesn't match a supported version!
+  warnings.warn(
+W0722 08:28:30.854000 27852 site-packages\torch\utils\_pytree.py:630] <enum 'KernelPreference'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+W0722 08:28:30.924000 27852 site-packages\torch\utils\_pytree.py:630] <enum 'ScaleCalculationMode'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+
+BertModel LOAD REPORT from: sentence-transformers/all-MiniLM-L6-v2
+Key                     | Status     |  |
+------------------------+------------+--+-
+embeddings.position_ids | UNEXPECTED |  |
+
+Notes:
+- UNEXPECTED	:can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+  [gated_film_unroll1_seed41] STS12    teacher=61.87  ise_n10=50.07  ise_n4=41.76  hybrid8_n4=52.64  static=40.08
+  [gated_film_unroll1_seed41] STS13    teacher=81.50  ise_n10=79.97  ise_n4=68.87  hybrid8_n4=71.40  static=64.41
+  [gated_film_unroll1_seed41] STS14    teacher=68.18  ise_n10=57.43  ise_n4=33.83  hybrid8_n4=52.76  static=49.86
+  [gated_film_unroll1_seed41] STS15    teacher=81.91  ise_n10=79.27  ise_n4=71.76  hybrid8_n4=75.94  static=68.82
+  [gated_film_unroll1_seed41] STS16    teacher=76.86  ise_n10=74.07  ise_n4=54.48  hybrid8_n4=60.81  static=53.69
+  [gated_film_unroll1_seed41] STS-B    teacher=87.69  ise_n10=85.72  ise_n4=61.66  hybrid8_n4=66.64  static=56.04
+  [gated_film_unroll1_seed41] SICK-R   teacher=73.03  ise_n10=70.76  ise_n4=55.46  hybrid8_n4=58.81  static=54.76
+  [gated_film_unroll1_seed42] STS12    teacher=61.87  ise_n10=51.56  ise_n4=46.49  hybrid8_n4=52.48  static=40.08
+  [gated_film_unroll1_seed42] STS13    teacher=81.50  ise_n10=79.69  ise_n4=68.36  hybrid8_n4=71.20  static=64.41
+  [gated_film_unroll1_seed42] STS14    teacher=68.18  ise_n10=58.17  ise_n4=36.76  hybrid8_n4=53.57  static=49.86
+  [gated_film_unroll1_seed42] STS15    teacher=81.91  ise_n10=79.02  ise_n4=73.80  hybrid8_n4=76.42  static=68.82
+  [gated_film_unroll1_seed42] STS16    teacher=76.86  ise_n10=73.99  ise_n4=55.91  hybrid8_n4=60.60  static=53.69
+  [gated_film_unroll1_seed42] STS-B    teacher=87.69  ise_n10=85.75  ise_n4=61.53  hybrid8_n4=66.33  static=56.04
+  [gated_film_unroll1_seed42] SICK-R   teacher=73.03  ise_n10=70.69  ise_n4=54.68  hybrid8_n4=58.52  static=54.76
+  [gated_film_unroll1_seed43] STS12    teacher=61.87  ise_n10=51.23  ise_n4=40.61  hybrid8_n4=52.57  static=40.08
+  [gated_film_unroll1_seed43] STS13    teacher=81.50  ise_n10=79.88  ise_n4=68.08  hybrid8_n4=71.32  static=64.41
+  [gated_film_unroll1_seed43] STS14    teacher=68.18  ise_n10=57.65  ise_n4=35.34  hybrid8_n4=53.53  static=49.86
+  [gated_film_unroll1_seed43] STS15    teacher=81.91  ise_n10=78.81  ise_n4=72.39  hybrid8_n4=76.44  static=68.82
+  [gated_film_unroll1_seed43] STS16    teacher=76.86  ise_n10=74.00  ise_n4=54.08  hybrid8_n4=60.75  static=53.69
+  [gated_film_unroll1_seed43] STS-B    teacher=87.69  ise_n10=85.78  ise_n4=62.17  hybrid8_n4=67.12  static=56.04
+  [gated_film_unroll1_seed43] SICK-R   teacher=73.03  ise_n10=70.73  ise_n4=55.13  hybrid8_n4=58.74  static=54.76
+  ------------------------------------------------------------
+  AVG      teacher=75.86+-0.00  ise_n10=71.16+-0.09  ise_n4=55.86+-0.65  hybrid8_n4=62.79+-0.09  static=55.38+-0.00
