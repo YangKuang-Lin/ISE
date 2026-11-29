@@ -19,7 +19,7 @@ as the three-seed downstream evaluation of U=4 training that review round 4
 also requested.
 
 Usage:
-    python bottleneck.py --seeds 41 42 43
+    python bottleneck_probe.py --seeds 41 42 43
 """
 
 from __future__ import annotations
